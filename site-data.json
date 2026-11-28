@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-28T13:27:55.481486+00:00",
- "source_revision": "28d65632f432f90c",
+ "generated_at": "2026-11-28T21:09:57.456287+00:00",
+ "source_revision": "34b3d7bb75648e1e",
  "annotation_revision": "e600bff17d161753",
  "main": {
   "book": [
@@ -10334,6 +10334,516 @@
     "new": false
    },
    {
+    "id": "toppyng-cmup2wiby018a3jpfjo7wl8i4",
+    "t": "롤 플레잉 게임",
+    "a": "마후마후",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmup2wine01b23jpfn4ctj8b1",
+    "t": "Where Is The Justice(reprise)",
+    "a": "데스노트 (뮤지컬) (일본어)",
+    "g": "OTHERS/기타",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmup2wiqz01c13jpftbi01d9e",
+    "t": "꼭두각시卍버스트",
+    "a": "히토시즈쿠x야마",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmup2wjfn01ii3jpfhl09k8jm",
+    "t": "망가진 인형 행진곡",
+    "a": "소녀이론관측소",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmup2wjfz01ik3jpfk7nrtp7s",
+    "t": "망가진 인형 행진곡 (어레인지)",
+    "a": "초코팬",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmup2wjjn01jl3jpfcr4ralin",
+    "t": "무슨 말을 해도 들어주는 아카네쨩",
+    "a": "GYARI",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmup2wk0c01nl3jpfdkrqdn1x",
+    "t": "너를 찾는 하늘",
+    "a": "히토시즈쿠x야마",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmup2wk0h01nm3jpfe9wyaq0q",
+    "t": "빛과 어둠의 낙원",
+    "a": "히토시즈쿠x야마",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmup2wk1s01nw3jpfzkcahmss",
+    "t": "스칼렛 경찰의 게토 패트롤 24 24시",
+    "a": "IOSYS",
+    "g": "OTHERS/기타",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmup2wkkw01ss3jpfb2nzcjmi",
+    "t": "익명 M (유레카.ver)",
+    "a": "피노키오",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-11-18",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmup2wkyg01wf3jpf9uo8t2a5",
+    "t": "햐다인의 최고의 우정",
+    "a": "햐다인",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvb55rin001h01neztb593in",
+    "t": "꼭두각시卍버스트(ver.Shuffle!!)",
+    "a": "히토시즈쿠x야마",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvb6ltb0001m01nexihiyajq",
+    "t": "적과 백과 흑의 계보",
+    "a": "히토시즈쿠x야마",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvb6mtjg001o01neop7p1sgm",
+    "t": "천국과 지옥",
+    "a": "히토시즈쿠x야마",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvbd4c4w001x01ne4bcstgav",
+    "t": "로스트 원의 호곡 짜증유발 MAX",
+    "a": "쿠프라",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 2,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvbdjkm2002001nepuw9terb",
+    "t": "모자이크 롤",
+    "a": "DECO*27",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvf2ia7f000101qyjxsnqfkl",
+    "t": "목격! 테토 31세",
+    "a": "HALLO CELL",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvf2l9yu000401qyythj3njr",
+    "t": "아침까지 할로윈",
+    "a": "Sound Horizon",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvge2ln9000101nx82xcopq1",
+    "t": "길동무",
+    "a": "아마요 리즈",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvksv01a000101lin763hks1",
+    "t": "섬의 노래",
+    "a": "토쿠마루 슈고",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvnhzltm000f01ouagnwue4d",
+    "t": "surges",
+    "a": "Orangestar",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 2,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvotn350000301mfo5n6jawd",
+    "t": "도핑 댄스",
+    "a": "STEAKA",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-10-26",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvqfprhb000101qnp2mtkf4o",
+    "t": "신앙을 만드는 법",
+    "a": "사쿠라 류세이",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-27",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvrfymni000r01ljrr33zn26",
+    "t": "너의 밤하늘 초계반",
+    "a": "Orangestar",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-10-28",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvtwro93000301qkcv44qxxz",
+    "t": "마트료시카 club remix",
+    "a": "Jamie Paige",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-29",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvty615g000701qk75jnzz52",
+    "t": "에일리언 에일리언(보사노바)",
+    "a": "자지P",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-29",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvtynp63000a01qkagi17xg3",
+    "t": "생명에게 미움받고 있어(피아노)",
+    "a": "Fukane",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-10-29",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvtyp6r2000c01qk653ccn5z",
+    "t": "사랑해줘 사랑해줘 사랑해줘",
+    "a": "키쿠오",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 3,
+    "added_at": "2026-10-29",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvtyxvnb000d01qk02bi1y6i",
+    "t": "쇠사슬의 소녀 -Re Alive-",
+    "a": "노보루↑",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-29",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvtzbl98000g01qk7rwbhy91",
+    "t": "숲의 작은 레스토랑(키노피오.ver)",
+    "a": "버?섯",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-10-29",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvu5prbv000r01qkgfey7r6b",
+    "t": "월드 이즈 마인 CPK Remix",
+    "a": "ryo",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-29",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvu6rsw8000u01qkzxuqzvbw",
+    "t": "잊혀지지 못할 언어 (피아노.ver)",
+    "a": "미래고대악단",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-29",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvuyqvl3001301qkdhick1xe",
+    "t": "The World (TV size)",
+    "a": "나이트메어",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-30",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmvuz3zux001501qk6nhhginb",
+    "t": "카사네 테토는 이런 파티를 둘이서 빠져나올 수 있을까 ~Everlasting version~",
+    "a": "카테라자와",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-10-30",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmvuzoq21001b01qk1f9lxxne",
+    "t": "탈옥 (피아노.ver)",
+    "a": "s7musicstudios",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-30",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmvxk90rv003g01qkb6ql5m64",
+    "t": "천성의 약함 (piano.ver)",
+    "a": "164",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 3,
+    "added_at": "2026-11-01",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmvxki21z003j01qk26f710c8",
+    "t": "소녀 레이",
+    "a": "미키토P",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 2,
+    "added_at": "2026-11-01",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmvxo1hyh003p01qkigho4p4n",
+    "t": "노심융해",
+    "a": "iroha",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 2,
+    "added_at": "2026-11-01",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmw2ke1pr000207porctrf3nw",
+    "t": "자코",
+    "a": "히이라기 마그네타이트",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-11-12",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmw2kei54000307potfawxtim",
+    "t": "안녕 또 언젠가!",
+    "a": "요네즈 켄시",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 2,
+    "added_at": "2026-11-12",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmw2kevfm000407pofwkfxu8a",
+    "t": "잠자",
+    "a": "테니오하",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-11-12",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmw2qhnrf000h07pot363svz8",
+    "t": "숨바꼭질",
+    "a": "Alia",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-11-12",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmw2xelwj000x07potqynqvk4",
+    "t": "Hellfire",
+    "a": "앨런 멩컨",
+    "g": "ENGLISH/영어",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-11-12",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmw4qo2rl000a07qm1e7unzqs",
+    "t": "클로버♣클럽 -C♧C- ver.",
+    "a": "유우유P",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-11-12",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmw7ue59t000e07k9tq3efvb0",
+    "t": "Never Be Alone",
+    "a": "Shadrow",
+    "g": "ENGLISH/영어",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-11-12",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmwavp5oa000h06qsur016j45",
+    "t": "45초",
+    "a": "레스폰",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-11-12",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmwc122lk001306qsoch8xvqi",
+    "t": "향기로운 꽃도 언젠간 지는법",
+    "a": "유폐 새틀라이트",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 2,
+    "added_at": "2026-11-12",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmwl49ere000107qcjjz1usy4",
+    "t": "플레이백",
+    "a": "우리집 보카로가 뭔가 이상해",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-11-18",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmwl7uvwi000107qcxvp9vamd",
+    "t": "익명 M (유메카.ver)",
+    "a": "피노키오",
+    "g": "OTHERS/기타",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-11-18",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmwrqnjtf001109pebmn7osx7",
+    "t": "Eclipse Parade",
+    "a": "하츠키 유라",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-11-22",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmx0wm1y8000106mds27mlz9j",
+    "t": "떡상하고 살고싶어",
+    "a": "네무쿠모 츠쿠리",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-11-28",
+    "new": true
+   },
+   {
     "id": "tp853KGvAW4gK4aYp3uH",
     "t": "Villian",
     "a": "Stella Jang",
@@ -11515,506 +12025,6 @@
     ],
     "n": 2,
     "added_at": "2026-08-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmwrqnjtf001109pebmn7osx7",
-    "t": "Eclipse Parade",
-    "a": "하츠키 유라",
-    "g": "J-POP/애니",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-11-22",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmwl7uvwi000107qcxvp9vamd",
-    "t": "익명 M (유메카.ver)",
-    "a": "피노키오",
-    "g": "OTHERS/기타",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-11-18",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmwl49ere000107qcjjz1usy4",
-    "t": "플레이백",
-    "a": "우리집 보카로가 뭔가 이상해",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-11-18",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmwc122lk001306qsoch8xvqi",
-    "t": "향기로운 꽃도 언젠간 지는법",
-    "a": "유폐 새틀라이트",
-    "g": "J-POP/애니",
-    "k": [],
-    "n": 2,
-    "added_at": "2026-11-12",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmwavp5oa000h06qsur016j45",
-    "t": "45초",
-    "a": "레스폰",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-11-12",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmw7ue59t000e07k9tq3efvb0",
-    "t": "Never Be Alone",
-    "a": "Shadrow",
-    "g": "ENGLISH/영어",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-11-12",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmw4qo2rl000a07qm1e7unzqs",
-    "t": "클로버♣클럽 -C♧C- ver.",
-    "a": "유우유P",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-11-12",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmw2xelwj000x07potqynqvk4",
-    "t": "Hellfire",
-    "a": "앨런 멩컨",
-    "g": "ENGLISH/영어",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-11-12",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmw2qhnrf000h07pot363svz8",
-    "t": "숨바꼭질",
-    "a": "Alia",
-    "g": "J-POP/애니",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-11-12",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmw2kevfm000407pofwkfxu8a",
-    "t": "잠자",
-    "a": "테니오하",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-11-12",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmw2kei54000307potfawxtim",
-    "t": "안녕 또 언젠가!",
-    "a": "요네즈 켄시",
-    "g": "J-POP/애니",
-    "k": [],
-    "n": 2,
-    "added_at": "2026-11-12",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmw2ke1pr000207porctrf3nw",
-    "t": "자코",
-    "a": "히이라기 마그네타이트",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-11-12",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmvxo1hyh003p01qkigho4p4n",
-    "t": "노심융해",
-    "a": "iroha",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 2,
-    "added_at": "2026-11-01",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmvxki21z003j01qk26f710c8",
-    "t": "소녀 레이",
-    "a": "미키토P",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 2,
-    "added_at": "2026-11-01",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmvxk90rv003g01qkb6ql5m64",
-    "t": "천성의 약함 (piano.ver)",
-    "a": "164",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 3,
-    "added_at": "2026-11-01",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmvuzoq21001b01qk1f9lxxne",
-    "t": "탈옥 (피아노.ver)",
-    "a": "s7musicstudios",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-30",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmvuz3zux001501qk6nhhginb",
-    "t": "카사네 테토는 이런 파티를 둘이서 빠져나올 수 있을까 ~Everlasting version~",
-    "a": "카테라자와",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-10-30",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmvuyqvl3001301qkdhick1xe",
-    "t": "The World (TV size)",
-    "a": "나이트메어",
-    "g": "J-POP/애니",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-30",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmvu6rsw8000u01qkzxuqzvbw",
-    "t": "잊혀지지 못할 언어 (피아노.ver)",
-    "a": "미래고대악단",
-    "g": "J-POP/애니",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-29",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvu5prbv000r01qkgfey7r6b",
-    "t": "월드 이즈 마인 CPK Remix",
-    "a": "ryo",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-29",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvtzbl98000g01qk7rwbhy91",
-    "t": "숲의 작은 레스토랑(키노피오.ver)",
-    "a": "버?섯",
-    "g": "J-POP/애니",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-10-29",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvtyxvnb000d01qk02bi1y6i",
-    "t": "쇠사슬의 소녀 -Re Alive-",
-    "a": "노보루↑",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-29",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvtyp6r2000c01qk653ccn5z",
-    "t": "사랑해줘 사랑해줘 사랑해줘",
-    "a": "키쿠오",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 3,
-    "added_at": "2026-10-29",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvtynp63000a01qkagi17xg3",
-    "t": "생명에게 미움받고 있어(피아노)",
-    "a": "Fukane",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-10-29",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvty615g000701qk75jnzz52",
-    "t": "에일리언 에일리언(보사노바)",
-    "a": "자지P",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-29",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvtwro93000301qkcv44qxxz",
-    "t": "마트료시카 club remix",
-    "a": "Jamie Paige",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-29",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvrfymni000r01ljrr33zn26",
-    "t": "너의 밤하늘 초계반",
-    "a": "Orangestar",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-10-28",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvqfprhb000101qnp2mtkf4o",
-    "t": "신앙을 만드는 법",
-    "a": "사쿠라 류세이",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-27",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvotn350000301mfo5n6jawd",
-    "t": "도핑 댄스",
-    "a": "STEAKA",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-10-26",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvnhzltm000f01ouagnwue4d",
-    "t": "surges",
-    "a": "Orangestar",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 2,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvksv01a000101lin763hks1",
-    "t": "섬의 노래",
-    "a": "토쿠마루 슈고",
-    "g": "J-POP/애니",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvge2ln9000101nx82xcopq1",
-    "t": "길동무",
-    "a": "아마요 리즈",
-    "g": "J-POP/애니",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvf2l9yu000401qyythj3njr",
-    "t": "아침까지 할로윈",
-    "a": "Sound Horizon",
-    "g": "J-POP/애니",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvf2ia7f000101qyjxsnqfkl",
-    "t": "목격! 테토 31세",
-    "a": "HALLO CELL",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvbdjkm2002001nepuw9terb",
-    "t": "모자이크 롤",
-    "a": "DECO*27",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvbd4c4w001x01ne4bcstgav",
-    "t": "로스트 원의 호곡 짜증유발 MAX",
-    "a": "쿠프라",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 2,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvb6mtjg001o01neop7p1sgm",
-    "t": "천국과 지옥",
-    "a": "히토시즈쿠x야마",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvb6ltb0001m01nexihiyajq",
-    "t": "적과 백과 흑의 계보",
-    "a": "히토시즈쿠x야마",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvb55rin001h01neztb593in",
-    "t": "꼭두각시卍버스트(ver.Shuffle!!)",
-    "a": "히토시즈쿠x야마",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmup2wkyg01wf3jpf9uo8t2a5",
-    "t": "햐다인의 최고의 우정",
-    "a": "햐다인",
-    "g": "J-POP/애니",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmup2wkkw01ss3jpfb2nzcjmi",
-    "t": "익명 M (유레카.ver)",
-    "a": "피노키오",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-11-18",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmup2wk1s01nw3jpfzkcahmss",
-    "t": "스칼렛 경찰의 게토 패트롤 24 24시",
-    "a": "IOSYS",
-    "g": "OTHERS/기타",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmup2wk0h01nm3jpfe9wyaq0q",
-    "t": "빛과 어둠의 낙원",
-    "a": "히토시즈쿠x야마",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmup2wk0c01nl3jpfdkrqdn1x",
-    "t": "너를 찾는 하늘",
-    "a": "히토시즈쿠x야마",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmup2wjjn01jl3jpfcr4ralin",
-    "t": "무슨 말을 해도 들어주는 아카네쨩",
-    "a": "GYARI",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmup2wjfz01ik3jpfk7nrtp7s",
-    "t": "망가진 인형 행진곡 (어레인지)",
-    "a": "초코팬",
-    "g": "J-POP/애니",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmup2wjfn01ii3jpfhl09k8jm",
-    "t": "망가진 인형 행진곡",
-    "a": "소녀이론관측소",
-    "g": "J-POP/애니",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmup2wiqz01c13jpftbi01d9e",
-    "t": "꼭두각시卍버스트",
-    "a": "히토시즈쿠x야마",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmup2wine01b23jpfn4ctj8b1",
-    "t": "Where Is The Justice(reprise)",
-    "a": "데스노트 (뮤지컬) (일본어)",
-    "g": "OTHERS/기타",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmup2wiby018a3jpfjo7wl8i4",
-    "t": "롤 플레잉 게임",
-    "a": "마후마후",
-    "g": "J-POP/애니",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-25",
     "new": false
    }
   ],
@@ -21181,7 +21191,7 @@
     "song_id": "iQlgMtXo8RjrD44g8xPg",
     "title": "괴수의 꽃노래",
     "artist": "Vaundy",
-    "genre": "J-POP/애니",
+    "genre": "OTHERS/기타",
     "tags": [],
     "takes": [
      {
@@ -44831,12 +44841,12 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "28d65632f432f90c",
+   "source_revision": "34b3d7bb75648e1e",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-11-28T13:27:55.481486+00:00",
+   "generated_at": "2026-11-28T21:09:57.456287+00:00",
    "performances": 1030,
-   "songs": 1036,
+   "songs": 1037,
    "articles": 21,
    "articles_enabled": true,
    "thumbnails": 1030
@@ -110957,6 +110967,516 @@
     "new": false
    },
    {
+    "id": "toppyng-cmup2wiby018a3jpfjo7wl8i4",
+    "t": "롤 플레잉 게임",
+    "a": "마후마후",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmup2wine01b23jpfn4ctj8b1",
+    "t": "Where Is The Justice(reprise)",
+    "a": "데스노트 (뮤지컬) (일본어)",
+    "g": "OTHERS/기타",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmup2wiqz01c13jpftbi01d9e",
+    "t": "꼭두각시卍버스트",
+    "a": "히토시즈쿠x야마",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmup2wjfn01ii3jpfhl09k8jm",
+    "t": "망가진 인형 행진곡",
+    "a": "소녀이론관측소",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmup2wjfz01ik3jpfk7nrtp7s",
+    "t": "망가진 인형 행진곡 (어레인지)",
+    "a": "초코팬",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmup2wjjn01jl3jpfcr4ralin",
+    "t": "무슨 말을 해도 들어주는 아카네쨩",
+    "a": "GYARI",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmup2wk0c01nl3jpfdkrqdn1x",
+    "t": "너를 찾는 하늘",
+    "a": "히토시즈쿠x야마",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmup2wk0h01nm3jpfe9wyaq0q",
+    "t": "빛과 어둠의 낙원",
+    "a": "히토시즈쿠x야마",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmup2wk1s01nw3jpfzkcahmss",
+    "t": "스칼렛 경찰의 게토 패트롤 24 24시",
+    "a": "IOSYS",
+    "g": "OTHERS/기타",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmup2wkkw01ss3jpfb2nzcjmi",
+    "t": "익명 M (유레카.ver)",
+    "a": "피노키오",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-11-18",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmup2wkyg01wf3jpf9uo8t2a5",
+    "t": "햐다인의 최고의 우정",
+    "a": "햐다인",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvb55rin001h01neztb593in",
+    "t": "꼭두각시卍버스트(ver.Shuffle!!)",
+    "a": "히토시즈쿠x야마",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvb6ltb0001m01nexihiyajq",
+    "t": "적과 백과 흑의 계보",
+    "a": "히토시즈쿠x야마",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvb6mtjg001o01neop7p1sgm",
+    "t": "천국과 지옥",
+    "a": "히토시즈쿠x야마",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvbd4c4w001x01ne4bcstgav",
+    "t": "로스트 원의 호곡 짜증유발 MAX",
+    "a": "쿠프라",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 2,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvbdjkm2002001nepuw9terb",
+    "t": "모자이크 롤",
+    "a": "DECO*27",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvf2ia7f000101qyjxsnqfkl",
+    "t": "목격! 테토 31세",
+    "a": "HALLO CELL",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvf2l9yu000401qyythj3njr",
+    "t": "아침까지 할로윈",
+    "a": "Sound Horizon",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvge2ln9000101nx82xcopq1",
+    "t": "길동무",
+    "a": "아마요 리즈",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvksv01a000101lin763hks1",
+    "t": "섬의 노래",
+    "a": "토쿠마루 슈고",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvnhzltm000f01ouagnwue4d",
+    "t": "surges",
+    "a": "Orangestar",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 2,
+    "added_at": "2026-10-25",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvotn350000301mfo5n6jawd",
+    "t": "도핑 댄스",
+    "a": "STEAKA",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-10-26",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvqfprhb000101qnp2mtkf4o",
+    "t": "신앙을 만드는 법",
+    "a": "사쿠라 류세이",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-27",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvrfymni000r01ljrr33zn26",
+    "t": "너의 밤하늘 초계반",
+    "a": "Orangestar",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-10-28",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvtwro93000301qkcv44qxxz",
+    "t": "마트료시카 club remix",
+    "a": "Jamie Paige",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-29",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvty615g000701qk75jnzz52",
+    "t": "에일리언 에일리언(보사노바)",
+    "a": "자지P",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-29",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvtynp63000a01qkagi17xg3",
+    "t": "생명에게 미움받고 있어(피아노)",
+    "a": "Fukane",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-10-29",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvtyp6r2000c01qk653ccn5z",
+    "t": "사랑해줘 사랑해줘 사랑해줘",
+    "a": "키쿠오",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 3,
+    "added_at": "2026-10-29",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvtyxvnb000d01qk02bi1y6i",
+    "t": "쇠사슬의 소녀 -Re Alive-",
+    "a": "노보루↑",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-29",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvtzbl98000g01qk7rwbhy91",
+    "t": "숲의 작은 레스토랑(키노피오.ver)",
+    "a": "버?섯",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-10-29",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvu5prbv000r01qkgfey7r6b",
+    "t": "월드 이즈 마인 CPK Remix",
+    "a": "ryo",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-29",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvu6rsw8000u01qkzxuqzvbw",
+    "t": "잊혀지지 못할 언어 (피아노.ver)",
+    "a": "미래고대악단",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-29",
+    "new": false
+   },
+   {
+    "id": "toppyng-cmvuyqvl3001301qkdhick1xe",
+    "t": "The World (TV size)",
+    "a": "나이트메어",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-30",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmvuz3zux001501qk6nhhginb",
+    "t": "카사네 테토는 이런 파티를 둘이서 빠져나올 수 있을까 ~Everlasting version~",
+    "a": "카테라자와",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-10-30",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmvuzoq21001b01qk1f9lxxne",
+    "t": "탈옥 (피아노.ver)",
+    "a": "s7musicstudios",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-10-30",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmvxk90rv003g01qkb6ql5m64",
+    "t": "천성의 약함 (piano.ver)",
+    "a": "164",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 3,
+    "added_at": "2026-11-01",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmvxki21z003j01qk26f710c8",
+    "t": "소녀 레이",
+    "a": "미키토P",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 2,
+    "added_at": "2026-11-01",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmvxo1hyh003p01qkigho4p4n",
+    "t": "노심융해",
+    "a": "iroha",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 2,
+    "added_at": "2026-11-01",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmw2ke1pr000207porctrf3nw",
+    "t": "자코",
+    "a": "히이라기 마그네타이트",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-11-12",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmw2kei54000307potfawxtim",
+    "t": "안녕 또 언젠가!",
+    "a": "요네즈 켄시",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 2,
+    "added_at": "2026-11-12",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmw2kevfm000407pofwkfxu8a",
+    "t": "잠자",
+    "a": "테니오하",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-11-12",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmw2qhnrf000h07pot363svz8",
+    "t": "숨바꼭질",
+    "a": "Alia",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-11-12",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmw2xelwj000x07potqynqvk4",
+    "t": "Hellfire",
+    "a": "앨런 멩컨",
+    "g": "ENGLISH/영어",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-11-12",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmw4qo2rl000a07qm1e7unzqs",
+    "t": "클로버♣클럽 -C♧C- ver.",
+    "a": "유우유P",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-11-12",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmw7ue59t000e07k9tq3efvb0",
+    "t": "Never Be Alone",
+    "a": "Shadrow",
+    "g": "ENGLISH/영어",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-11-12",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmwavp5oa000h06qsur016j45",
+    "t": "45초",
+    "a": "레스폰",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-11-12",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmwc122lk001306qsoch8xvqi",
+    "t": "향기로운 꽃도 언젠간 지는법",
+    "a": "유폐 새틀라이트",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 2,
+    "added_at": "2026-11-12",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmwl49ere000107qcjjz1usy4",
+    "t": "플레이백",
+    "a": "우리집 보카로가 뭔가 이상해",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-11-18",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmwl7uvwi000107qcxvp9vamd",
+    "t": "익명 M (유메카.ver)",
+    "a": "피노키오",
+    "g": "OTHERS/기타",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-11-18",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmwrqnjtf001109pebmn7osx7",
+    "t": "Eclipse Parade",
+    "a": "하츠키 유라",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 1,
+    "added_at": "2026-11-22",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmx0wm1y8000106mds27mlz9j",
+    "t": "떡상하고 살고싶어",
+    "a": "네무쿠모 츠쿠리",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-11-28",
+    "new": true
+   },
+   {
     "id": "tp853KGvAW4gK4aYp3uH",
     "t": "Villian",
     "a": "Stella Jang",
@@ -112139,506 +112659,6 @@
     "n": 2,
     "added_at": "2026-08-25",
     "new": false
-   },
-   {
-    "id": "toppyng-cmwrqnjtf001109pebmn7osx7",
-    "t": "Eclipse Parade",
-    "a": "하츠키 유라",
-    "g": "J-POP/애니",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-11-22",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmwl7uvwi000107qcxvp9vamd",
-    "t": "익명 M (유메카.ver)",
-    "a": "피노키오",
-    "g": "OTHERS/기타",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-11-18",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmwl49ere000107qcjjz1usy4",
-    "t": "플레이백",
-    "a": "우리집 보카로가 뭔가 이상해",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-11-18",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmwc122lk001306qsoch8xvqi",
-    "t": "향기로운 꽃도 언젠간 지는법",
-    "a": "유폐 새틀라이트",
-    "g": "J-POP/애니",
-    "k": [],
-    "n": 2,
-    "added_at": "2026-11-12",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmwavp5oa000h06qsur016j45",
-    "t": "45초",
-    "a": "레스폰",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-11-12",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmw7ue59t000e07k9tq3efvb0",
-    "t": "Never Be Alone",
-    "a": "Shadrow",
-    "g": "ENGLISH/영어",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-11-12",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmw4qo2rl000a07qm1e7unzqs",
-    "t": "클로버♣클럽 -C♧C- ver.",
-    "a": "유우유P",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-11-12",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmw2xelwj000x07potqynqvk4",
-    "t": "Hellfire",
-    "a": "앨런 멩컨",
-    "g": "ENGLISH/영어",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-11-12",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmw2qhnrf000h07pot363svz8",
-    "t": "숨바꼭질",
-    "a": "Alia",
-    "g": "J-POP/애니",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-11-12",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmw2kevfm000407pofwkfxu8a",
-    "t": "잠자",
-    "a": "테니오하",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-11-12",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmw2kei54000307potfawxtim",
-    "t": "안녕 또 언젠가!",
-    "a": "요네즈 켄시",
-    "g": "J-POP/애니",
-    "k": [],
-    "n": 2,
-    "added_at": "2026-11-12",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmw2ke1pr000207porctrf3nw",
-    "t": "자코",
-    "a": "히이라기 마그네타이트",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-11-12",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmvxo1hyh003p01qkigho4p4n",
-    "t": "노심융해",
-    "a": "iroha",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 2,
-    "added_at": "2026-11-01",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmvxki21z003j01qk26f710c8",
-    "t": "소녀 레이",
-    "a": "미키토P",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 2,
-    "added_at": "2026-11-01",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmvxk90rv003g01qkb6ql5m64",
-    "t": "천성의 약함 (piano.ver)",
-    "a": "164",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 3,
-    "added_at": "2026-11-01",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmvuzoq21001b01qk1f9lxxne",
-    "t": "탈옥 (피아노.ver)",
-    "a": "s7musicstudios",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-30",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmvuz3zux001501qk6nhhginb",
-    "t": "카사네 테토는 이런 파티를 둘이서 빠져나올 수 있을까 ~Everlasting version~",
-    "a": "카테라자와",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-10-30",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmvuyqvl3001301qkdhick1xe",
-    "t": "The World (TV size)",
-    "a": "나이트메어",
-    "g": "J-POP/애니",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-30",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmvu6rsw8000u01qkzxuqzvbw",
-    "t": "잊혀지지 못할 언어 (피아노.ver)",
-    "a": "미래고대악단",
-    "g": "J-POP/애니",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-29",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvu5prbv000r01qkgfey7r6b",
-    "t": "월드 이즈 마인 CPK Remix",
-    "a": "ryo",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-29",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvtzbl98000g01qk7rwbhy91",
-    "t": "숲의 작은 레스토랑(키노피오.ver)",
-    "a": "버?섯",
-    "g": "J-POP/애니",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-10-29",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvtyxvnb000d01qk02bi1y6i",
-    "t": "쇠사슬의 소녀 -Re Alive-",
-    "a": "노보루↑",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-29",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvtyp6r2000c01qk653ccn5z",
-    "t": "사랑해줘 사랑해줘 사랑해줘",
-    "a": "키쿠오",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 3,
-    "added_at": "2026-10-29",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvtynp63000a01qkagi17xg3",
-    "t": "생명에게 미움받고 있어(피아노)",
-    "a": "Fukane",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-10-29",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvty615g000701qk75jnzz52",
-    "t": "에일리언 에일리언(보사노바)",
-    "a": "자지P",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-29",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvtwro93000301qkcv44qxxz",
-    "t": "마트료시카 club remix",
-    "a": "Jamie Paige",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-29",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvrfymni000r01ljrr33zn26",
-    "t": "너의 밤하늘 초계반",
-    "a": "Orangestar",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-10-28",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvqfprhb000101qnp2mtkf4o",
-    "t": "신앙을 만드는 법",
-    "a": "사쿠라 류세이",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-27",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvotn350000301mfo5n6jawd",
-    "t": "도핑 댄스",
-    "a": "STEAKA",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-10-26",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvnhzltm000f01ouagnwue4d",
-    "t": "surges",
-    "a": "Orangestar",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 2,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvksv01a000101lin763hks1",
-    "t": "섬의 노래",
-    "a": "토쿠마루 슈고",
-    "g": "J-POP/애니",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvge2ln9000101nx82xcopq1",
-    "t": "길동무",
-    "a": "아마요 리즈",
-    "g": "J-POP/애니",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvf2l9yu000401qyythj3njr",
-    "t": "아침까지 할로윈",
-    "a": "Sound Horizon",
-    "g": "J-POP/애니",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvf2ia7f000101qyjxsnqfkl",
-    "t": "목격! 테토 31세",
-    "a": "HALLO CELL",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvbdjkm2002001nepuw9terb",
-    "t": "모자이크 롤",
-    "a": "DECO*27",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvbd4c4w001x01ne4bcstgav",
-    "t": "로스트 원의 호곡 짜증유발 MAX",
-    "a": "쿠프라",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 2,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvb6mtjg001o01neop7p1sgm",
-    "t": "천국과 지옥",
-    "a": "히토시즈쿠x야마",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvb6ltb0001m01nexihiyajq",
-    "t": "적과 백과 흑의 계보",
-    "a": "히토시즈쿠x야마",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmvb55rin001h01neztb593in",
-    "t": "꼭두각시卍버스트(ver.Shuffle!!)",
-    "a": "히토시즈쿠x야마",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmup2wkyg01wf3jpf9uo8t2a5",
-    "t": "햐다인의 최고의 우정",
-    "a": "햐다인",
-    "g": "J-POP/애니",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmup2wkkw01ss3jpfb2nzcjmi",
-    "t": "익명 M (유레카.ver)",
-    "a": "피노키오",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-11-18",
-    "new": true
-   },
-   {
-    "id": "toppyng-cmup2wk1s01nw3jpfzkcahmss",
-    "t": "스칼렛 경찰의 게토 패트롤 24 24시",
-    "a": "IOSYS",
-    "g": "OTHERS/기타",
-    "k": [],
-    "n": 1,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmup2wk0h01nm3jpfe9wyaq0q",
-    "t": "빛과 어둠의 낙원",
-    "a": "히토시즈쿠x야마",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmup2wk0c01nl3jpfdkrqdn1x",
-    "t": "너를 찾는 하늘",
-    "a": "히토시즈쿠x야마",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmup2wjjn01jl3jpfcr4ralin",
-    "t": "무슨 말을 해도 들어주는 아카네쨩",
-    "a": "GYARI",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmup2wjfz01ik3jpfk7nrtp7s",
-    "t": "망가진 인형 행진곡 (어레인지)",
-    "a": "초코팬",
-    "g": "J-POP/애니",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmup2wjfn01ii3jpfhl09k8jm",
-    "t": "망가진 인형 행진곡",
-    "a": "소녀이론관측소",
-    "g": "J-POP/애니",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmup2wiqz01c13jpftbi01d9e",
-    "t": "꼭두각시卍버스트",
-    "a": "히토시즈쿠x야마",
-    "g": "VOCALOID",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmup2wine01b23jpfn4ctj8b1",
-    "t": "Where Is The Justice(reprise)",
-    "a": "데스노트 (뮤지컬) (일본어)",
-    "g": "OTHERS/기타",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-25",
-    "new": false
-   },
-   {
-    "id": "toppyng-cmup2wiby018a3jpfjo7wl8i4",
-    "t": "롤 플레잉 게임",
-    "a": "마후마후",
-    "g": "J-POP/애니",
-    "k": [],
-    "n": 0,
-    "added_at": "2026-10-25",
-    "new": false
    }
   ],
   "meta": {
@@ -112648,12 +112668,12 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "28d65632f432f90c",
+   "source_revision": "34b3d7bb75648e1e",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-11-28T13:27:55.481486+00:00",
+   "generated_at": "2026-11-28T21:09:57.456287+00:00",
    "performances": 1030,
-   "songs": 1036,
+   "songs": 1037,
    "articles": 21,
    "articles_enabled": true,
    "thumbnails": 1030
@@ -112668,8 +112688,8 @@
    "performances": 1025,
    "performances_excluded": 5,
    "unique_songs": 547,
-   "catalog_songs": 1018,
-   "coverage": 0.5373,
+   "catalog_songs": 1019,
+   "coverage": 0.5368,
    "sing_hours": 61.9,
    "avg_song_seconds": 217.5,
    "unknown_titles": 5,
@@ -112690,7 +112710,7 @@
     "genre": "VOCALOID",
     "color": "#00ffa3",
     "catalog_count": 507,
-    "catalog_share": 0.498,
+    "catalog_share": 0.4975,
     "performed_count": 422,
     "performed_share": 0.4117,
     "unique_songs": 239,
@@ -112699,18 +112719,18 @@
    {
     "genre": "J-POP/애니",
     "color": "#4dd8ff",
-    "catalog_count": 288,
-    "catalog_share": 0.2829,
+    "catalog_count": 289,
+    "catalog_share": 0.2836,
     "performed_count": 354,
     "performed_share": 0.3454,
     "unique_songs": 177,
-    "coverage": 0.6146
+    "coverage": 0.6125
    },
    {
     "genre": "ENGLISH/영어",
     "color": "#c08cff",
     "catalog_count": 149,
-    "catalog_share": 0.1464,
+    "catalog_share": 0.1462,
     "performed_count": 137,
     "performed_share": 0.1337,
     "unique_songs": 75,
@@ -140873,10 +140893,10 @@
   "meta": {
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "28d65632f432f90c",
+   "source_revision": "34b3d7bb75648e1e",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-11-28T13:27:55.481486+00:00",
+   "generated_at": "2026-11-28T21:09:57.456287+00:00",
    "sessions": 39,
    "performances": 1030,
    "songs": 1036,
