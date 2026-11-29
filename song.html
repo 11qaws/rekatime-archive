@@ -3,7 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>노래책 / 레카타임</title>
+<title>레카타임 - 유레카 노래뱅 타임스탬프</title>
+<meta property="og:title" content="레카타임 - 유레카 노래뱅 타임스탬프">
+<meta property="og:site_name" content="레카타임 - 유레카 노래뱅 타임스탬프">
+<meta name="twitter:title" content="레카타임 - 유레카 노래뱅 타임스탬프">
 <link rel="icon" href="favicon.svg?v=1.1.169" type="image/svg+xml">
 <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-jp.min.css">
 <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
@@ -3447,7 +3450,6 @@ function openSong(id, { push = true } = {}) {
     songBack.textContent = from && !history.state?.catalogUrl ? "← 월간 정리로" : "← 노래책으로";
     songBack.removeAttribute("title");
   }
-  document.title = song.title + " / 레카타임";
   if (push) document.getElementById("song-title").focus({preventScroll:true});
   window.scrollTo({top:0}); return true;
 }
@@ -3475,7 +3477,6 @@ function route() {
       link?.focus({preventScroll:true}); window.scrollTo({top:saved.scrollY || 0});
     });
   }
-  document.title = "노래책 / 레카타임";
 }
 document.getElementById("book-list").addEventListener("click", event => {
   const link = event.target.closest("a");
