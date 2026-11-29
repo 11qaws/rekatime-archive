@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-29T21:46:44.913533+00:00",
- "source_revision": "be7cc3597f4d7894",
+ "generated_at": "2026-11-29T22:19:57.658646+00:00",
+ "source_revision": "c878d366c0a094c5",
  "annotation_revision": "e600bff17d161753",
  "main": {
   "book": [
@@ -9971,7 +9971,7 @@
     "id": "qdT4puzjXklqxDKGiWu6",
     "t": "최종귀축 여동생 플랑도르 S",
     "a": "COOL&CREATE",
-    "g": "ENGLISH/영어",
+    "g": "OTHERS/기타",
     "k": [
      "동방 프로젝트"
     ],
@@ -42849,7 +42849,7 @@
     "song_id": "qdT4puzjXklqxDKGiWu6",
     "title": "최종귀축 여동생 플랑도르 S",
     "artist": "COOL&CREATE",
-    "genre": "ENGLISH/영어",
+    "genre": "OTHERS/기타",
     "tags": [
      "동방 프로젝트"
     ],
@@ -45274,7 +45274,7 @@
     "song_id": "uvXZksqq0zuwp5TH56Dn",
     "title": "당신은 그 안에",
     "artist": "드리머",
-    "genre": "KOREAN/한국어",
+    "genre": "OTHERS/기타",
     "tags": [],
     "takes": [
      {
@@ -45325,10 +45325,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "be7cc3597f4d7894",
+   "source_revision": "c878d366c0a094c5",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-11-29T21:46:44.913533+00:00",
+   "generated_at": "2026-11-29T22:19:57.658646+00:00",
    "performances": 1046,
    "songs": 1035,
    "articles": 21,
@@ -111936,7 +111936,7 @@
     "id": "qdT4puzjXklqxDKGiWu6",
     "t": "최종귀축 여동생 플랑도르 S",
     "a": "COOL&CREATE",
-    "g": "ENGLISH/영어",
+    "g": "OTHERS/기타",
     "k": [
      "동방 프로젝트"
     ],
@@ -114020,10 +114020,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "be7cc3597f4d7894",
+   "source_revision": "c878d366c0a094c5",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-11-29T21:46:44.913533+00:00",
+   "generated_at": "2026-11-29T22:19:57.658646+00:00",
    "performances": 1046,
    "songs": 1035,
    "articles": 21,
@@ -114081,22 +114081,22 @@
    {
     "genre": "ENGLISH/영어",
     "color": "#c08cff",
-    "catalog_count": 149,
-    "catalog_share": 0.1459,
+    "catalog_count": 148,
+    "catalog_share": 0.145,
     "performed_count": 138,
     "performed_share": 0.1327,
     "unique_songs": 75,
-    "coverage": 0.5034
+    "coverage": 0.5068
    },
    {
     "genre": "OTHERS/기타",
     "color": "#94a3b8",
-    "catalog_count": 51,
-    "catalog_share": 0.05,
+    "catalog_count": 52,
+    "catalog_share": 0.0509,
     "performed_count": 65,
     "performed_share": 0.0625,
     "unique_songs": 30,
-    "coverage": 0.5882
+    "coverage": 0.5769
    },
    {
     "genre": "KOREAN/한국어",
@@ -130537,7 +130537,7 @@
     "song_id": "qdT4puzjXklqxDKGiWu6",
     "title": "최종귀축 여동생 플랑도르 S",
     "artist": "COOL&CREATE",
-    "genre": "ENGLISH/영어",
+    "genre": "OTHERS/기타",
     "tags": [
      "동방 프로젝트"
     ],
@@ -142629,10 +142629,10 @@
   "meta": {
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "be7cc3597f4d7894",
+   "source_revision": "c878d366c0a094c5",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-11-29T21:46:44.913533+00:00",
+   "generated_at": "2026-11-29T22:19:57.658646+00:00",
    "sessions": 40,
    "performances": 1046,
    "songs": 1029,
