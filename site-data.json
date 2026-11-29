@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-29T22:19:57.658646+00:00",
- "source_revision": "c878d366c0a094c5",
+ "generated_at": "2026-11-29T23:48:57.718211+00:00",
+ "source_revision": "90ca611adb4ef005",
  "annotation_revision": "e600bff17d161753",
  "main": {
   "book": [
@@ -4771,7 +4771,7 @@
     "id": "Pv8r9hnERY2HqJebxBe0",
     "t": "숲의 작은 레스토랑",
     "a": "모리야마 나오타로",
-    "g": "J-POP/애니",
+    "g": "OTHERS/기타",
     "k": [],
     "n": 1,
     "added_at": "2026-08-12",
@@ -42812,7 +42812,7 @@
     "song_id": "Pv8r9hnERY2HqJebxBe0",
     "title": "숲의 작은 레스토랑",
     "artist": "모리야마 나오타로",
-    "genre": "J-POP/애니",
+    "genre": "OTHERS/기타",
     "tags": [],
     "takes": [
      {
@@ -45325,10 +45325,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "c878d366c0a094c5",
+   "source_revision": "90ca611adb4ef005",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-11-29T22:19:57.658646+00:00",
+   "generated_at": "2026-11-29T23:48:57.718211+00:00",
    "performances": 1046,
    "songs": 1035,
    "articles": 21,
@@ -106736,7 +106736,7 @@
     "id": "Pv8r9hnERY2HqJebxBe0",
     "t": "숲의 작은 레스토랑",
     "a": "모리야마 나오타로",
-    "g": "J-POP/애니",
+    "g": "OTHERS/기타",
     "k": [],
     "n": 1,
     "added_at": "2026-08-12",
@@ -114020,10 +114020,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "c878d366c0a094c5",
+   "source_revision": "90ca611adb4ef005",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-11-29T22:19:57.658646+00:00",
+   "generated_at": "2026-11-29T23:48:57.718211+00:00",
    "performances": 1046,
    "songs": 1035,
    "articles": 21,
@@ -114071,12 +114071,12 @@
    {
     "genre": "J-POP/애니",
     "color": "#4dd8ff",
-    "catalog_count": 290,
-    "catalog_share": 0.284,
+    "catalog_count": 289,
+    "catalog_share": 0.2831,
     "performed_count": 361,
     "performed_share": 0.3471,
     "unique_songs": 178,
-    "coverage": 0.6138
+    "coverage": 0.6159
    },
    {
     "genre": "ENGLISH/영어",
@@ -114091,12 +114091,12 @@
    {
     "genre": "OTHERS/기타",
     "color": "#94a3b8",
-    "catalog_count": 52,
-    "catalog_share": 0.0509,
+    "catalog_count": 53,
+    "catalog_share": 0.0519,
     "performed_count": 65,
     "performed_share": 0.0625,
     "unique_songs": 30,
-    "coverage": 0.5769
+    "coverage": 0.566
    },
    {
     "genre": "KOREAN/한국어",
@@ -128723,7 +128723,7 @@
     "song_id": "Pv8r9hnERY2HqJebxBe0",
     "title": "숲의 작은 레스토랑",
     "artist": "모리야마 나오타로",
-    "genre": "J-POP/애니",
+    "genre": "OTHERS/기타",
     "tags": [],
     "count": 1,
     "first_date": "2026-11-01",
@@ -142629,10 +142629,10 @@
   "meta": {
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "c878d366c0a094c5",
+   "source_revision": "90ca611adb4ef005",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-11-29T22:19:57.658646+00:00",
+   "generated_at": "2026-11-29T23:48:57.718211+00:00",
    "sessions": 40,
    "performances": 1046,
    "songs": 1029,
