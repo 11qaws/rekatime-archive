@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-30T00:13:57.196243+00:00",
- "source_revision": "84edfcd13c78af78",
+ "generated_at": "2026-11-30T01:29:01.677465+00:00",
+ "source_revision": "4cd888419c747b0c",
  "annotation_revision": "e600bff17d161753",
  "main": {
   "book": [
@@ -343,7 +343,7 @@
     "id": "1kUzDeF4G10QwLzArCKi",
     "t": "한국을 빛낸 100명의 위인들",
     "a": "박인호",
-    "g": "KOREAN/한국어",
+    "g": "OTHERS/기타",
     "k": [],
     "n": 3,
     "added_at": "2026-08-12",
@@ -24401,7 +24401,7 @@
     "song_id": "1kUzDeF4G10QwLzArCKi",
     "title": "한국을 빛낸 100명의 위인들",
     "artist": "박인호",
-    "genre": "KOREAN/한국어",
+    "genre": "OTHERS/기타",
     "tags": [],
     "takes": [
      {
@@ -45335,10 +45335,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "84edfcd13c78af78",
+   "source_revision": "4cd888419c747b0c",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-11-30T00:13:57.196243+00:00",
+   "generated_at": "2026-11-30T01:29:01.677465+00:00",
    "performances": 1046,
    "songs": 1036,
    "articles": 21,
@@ -102318,7 +102318,7 @@
     "id": "1kUzDeF4G10QwLzArCKi",
     "t": "한국을 빛낸 100명의 위인들",
     "a": "박인호",
-    "g": "KOREAN/한국어",
+    "g": "OTHERS/기타",
     "k": [],
     "n": 3,
     "added_at": "2026-08-12",
@@ -114040,10 +114040,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "84edfcd13c78af78",
+   "source_revision": "4cd888419c747b0c",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-11-30T00:13:57.196243+00:00",
+   "generated_at": "2026-11-30T01:29:01.677465+00:00",
    "performances": 1046,
    "songs": 1036,
    "articles": 21,
@@ -114111,22 +114111,22 @@
    {
     "genre": "OTHERS/기타",
     "color": "#94a3b8",
-    "catalog_count": 53,
-    "catalog_share": 0.0519,
+    "catalog_count": 54,
+    "catalog_share": 0.0528,
     "performed_count": 65,
     "performed_share": 0.0625,
     "unique_songs": 30,
-    "coverage": 0.566
+    "coverage": 0.5556
    },
    {
     "genre": "KOREAN/한국어",
     "color": "#ffcc4d",
-    "catalog_count": 23,
-    "catalog_share": 0.0225,
+    "catalog_count": 22,
+    "catalog_share": 0.0215,
     "performed_count": 41,
     "performed_share": 0.0394,
     "unique_songs": 20,
-    "coverage": 0.8696
+    "coverage": 0.9091
    },
    {
     "genre": "미분류",
@@ -117877,7 +117877,7 @@
     "song_id": "1kUzDeF4G10QwLzArCKi",
     "title": "한국을 빛낸 100명의 위인들",
     "artist": "박인호",
-    "genre": "KOREAN/한국어",
+    "genre": "OTHERS/기타",
     "tags": [],
     "count": 4,
     "first_date": "2026-08-30",
@@ -142649,10 +142649,10 @@
   "meta": {
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "84edfcd13c78af78",
+   "source_revision": "4cd888419c747b0c",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-11-30T00:13:57.196243+00:00",
+   "generated_at": "2026-11-30T01:29:01.677465+00:00",
    "sessions": 40,
    "performances": 1046,
    "songs": 1029,
