@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-11-29T23:48:57.718211+00:00",
- "source_revision": "90ca611adb4ef005",
+ "generated_at": "2026-11-30T00:13:57.196243+00:00",
+ "source_revision": "84edfcd13c78af78",
  "annotation_revision": "e600bff17d161753",
  "main": {
   "book": [
@@ -10861,6 +10861,16 @@
     "k": [],
     "n": 0,
     "added_at": "2026-11-29",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmx2ilhs1001206mdz6xcc6sw",
+    "t": "오토나 블루",
+    "a": "새로운 학교의 리더즈",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-11-30",
     "new": true
    },
    {
@@ -45325,12 +45335,12 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "90ca611adb4ef005",
+   "source_revision": "84edfcd13c78af78",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-11-29T23:48:57.718211+00:00",
+   "generated_at": "2026-11-30T00:13:57.196243+00:00",
    "performances": 1046,
-   "songs": 1035,
+   "songs": 1036,
    "articles": 21,
    "articles_enabled": true,
    "thumbnails": 1046
@@ -112829,6 +112839,16 @@
     "new": true
    },
    {
+    "id": "toppyng-cmx2ilhs1001206mdz6xcc6sw",
+    "t": "오토나 블루",
+    "a": "새로운 학교의 리더즈",
+    "g": "J-POP/애니",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-11-30",
+    "new": true
+   },
+   {
     "id": "tp853KGvAW4gK4aYp3uH",
     "t": "Villian",
     "a": "Stella Jang",
@@ -114020,12 +114040,12 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "90ca611adb4ef005",
+   "source_revision": "84edfcd13c78af78",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-11-29T23:48:57.718211+00:00",
+   "generated_at": "2026-11-30T00:13:57.196243+00:00",
    "performances": 1046,
-   "songs": 1035,
+   "songs": 1036,
    "articles": 21,
    "articles_enabled": true,
    "thumbnails": 1046
@@ -114040,8 +114060,8 @@
    "performances": 1040,
    "performances_excluded": 6,
    "unique_songs": 552,
-   "catalog_songs": 1021,
-   "coverage": 0.5406,
+   "catalog_songs": 1022,
+   "coverage": 0.5401,
    "sing_hours": 63.0,
    "avg_song_seconds": 218.1,
    "unknown_titles": 6,
@@ -114062,7 +114082,7 @@
     "genre": "VOCALOID",
     "color": "#00ffa3",
     "catalog_count": 508,
-    "catalog_share": 0.4976,
+    "catalog_share": 0.4971,
     "performed_count": 427,
     "performed_share": 0.4106,
     "unique_songs": 241,
@@ -114071,18 +114091,18 @@
    {
     "genre": "J-POP/애니",
     "color": "#4dd8ff",
-    "catalog_count": 289,
-    "catalog_share": 0.2831,
+    "catalog_count": 290,
+    "catalog_share": 0.2838,
     "performed_count": 361,
     "performed_share": 0.3471,
     "unique_songs": 178,
-    "coverage": 0.6159
+    "coverage": 0.6138
    },
    {
     "genre": "ENGLISH/영어",
     "color": "#c08cff",
     "catalog_count": 148,
-    "catalog_share": 0.145,
+    "catalog_share": 0.1448,
     "performed_count": 138,
     "performed_share": 0.1327,
     "unique_songs": 75,
@@ -142629,10 +142649,10 @@
   "meta": {
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "90ca611adb4ef005",
+   "source_revision": "84edfcd13c78af78",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-11-29T23:48:57.718211+00:00",
+   "generated_at": "2026-11-30T00:13:57.196243+00:00",
    "sessions": 40,
    "performances": 1046,
    "songs": 1029,
