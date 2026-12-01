@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T21:12:57.080108+00:00",
- "source_revision": "632bdf1f7893b9fc",
+ "generated_at": "2026-12-01T21:26:57.123876+00:00",
+ "source_revision": "77d18212303b4b67",
  "annotation_revision": "e600bff17d161753",
  "main": {
   "book": [
@@ -34,7 +34,7 @@
     "id": "0Kuwie6ZpvLDisLoRA0b",
     "t": "Ark",
     "a": "Sound Horizon",
-    "g": "J-POP/애니",
+    "g": "OTHERS/기타",
     "k": [
      "낙원으로의 전주곡",
      "엘리시온"
@@ -38341,7 +38341,7 @@
     "song_id": "0Kuwie6ZpvLDisLoRA0b",
     "title": "Ark",
     "artist": "Sound Horizon",
-    "genre": "J-POP/애니",
+    "genre": "OTHERS/기타",
     "tags": [
      "낙원으로의 전주곡",
      "엘리시온"
@@ -48567,10 +48567,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "632bdf1f7893b9fc",
+   "source_revision": "77d18212303b4b67",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-12-01T21:12:57.080108+00:00",
+   "generated_at": "2026-12-01T21:26:57.123876+00:00",
    "performances": 1164,
    "songs": 1036,
    "articles": 21,
@@ -111409,7 +111409,7 @@
     "id": "0Kuwie6ZpvLDisLoRA0b",
     "t": "Ark",
     "a": "Sound Horizon",
-    "g": "J-POP/애니",
+    "g": "OTHERS/기타",
     "k": [
      "낙원으로의 전주곡",
      "엘리시온"
@@ -123440,10 +123440,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "632bdf1f7893b9fc",
+   "source_revision": "77d18212303b4b67",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-12-01T21:12:57.080108+00:00",
+   "generated_at": "2026-12-01T21:26:57.123876+00:00",
    "performances": 1164,
    "songs": 1036,
    "articles": 21,
@@ -123491,12 +123491,12 @@
    {
     "genre": "J-POP/애니",
     "color": "#4dd8ff",
-    "catalog_count": 290,
-    "catalog_share": 0.2838,
+    "catalog_count": 289,
+    "catalog_share": 0.2828,
     "performed_count": 410,
     "performed_share": 0.3541,
     "unique_songs": 185,
-    "coverage": 0.6379
+    "coverage": 0.6401
    },
    {
     "genre": "ENGLISH/영어",
@@ -123511,12 +123511,12 @@
    {
     "genre": "OTHERS/기타",
     "color": "#94a3b8",
-    "catalog_count": 57,
-    "catalog_share": 0.0558,
+    "catalog_count": 58,
+    "catalog_share": 0.0568,
     "performed_count": 79,
     "performed_share": 0.0682,
     "unique_songs": 35,
-    "coverage": 0.614
+    "coverage": 0.6034
    },
    {
     "genre": "KOREAN/한국어",
@@ -134930,7 +134930,7 @@
     "song_id": "0Kuwie6ZpvLDisLoRA0b",
     "title": "Ark",
     "artist": "Sound Horizon",
-    "genre": "J-POP/애니",
+    "genre": "OTHERS/기타",
     "tags": [
      "낙원으로의 전주곡",
      "엘리시온"
@@ -154721,10 +154721,10 @@
   "meta": {
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "632bdf1f7893b9fc",
+   "source_revision": "77d18212303b4b67",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-12-01T21:12:57.080108+00:00",
+   "generated_at": "2026-12-01T21:26:57.123876+00:00",
    "sessions": 42,
    "performances": 1164,
    "songs": 1030,
