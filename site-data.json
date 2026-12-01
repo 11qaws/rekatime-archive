@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T21:26:57.123876+00:00",
- "source_revision": "77d18212303b4b67",
+ "generated_at": "2026-12-01T22:02:57.438051+00:00",
+ "source_revision": "a99b7380f233ee45",
  "annotation_revision": "e600bff17d161753",
  "main": {
   "book": [
@@ -10637,7 +10637,7 @@
     "id": "toppyng-cmvu5prbv000r01qkgfey7r6b",
     "t": "월드 이즈 마인 CPK Remix",
     "a": "ryo",
-    "g": "VOCALOID",
+    "g": "OTHERS/기타",
     "k": [],
     "n": 0,
     "added_at": "2026-10-29",
@@ -48567,10 +48567,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "77d18212303b4b67",
+   "source_revision": "a99b7380f233ee45",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-12-01T21:26:57.123876+00:00",
+   "generated_at": "2026-12-01T22:02:57.438051+00:00",
    "performances": 1164,
    "songs": 1036,
    "articles": 21,
@@ -122012,7 +122012,7 @@
     "id": "toppyng-cmvu5prbv000r01qkgfey7r6b",
     "t": "월드 이즈 마인 CPK Remix",
     "a": "ryo",
-    "g": "VOCALOID",
+    "g": "OTHERS/기타",
     "k": [],
     "n": 0,
     "added_at": "2026-10-29",
@@ -123440,10 +123440,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "77d18212303b4b67",
+   "source_revision": "a99b7380f233ee45",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-12-01T21:26:57.123876+00:00",
+   "generated_at": "2026-12-01T22:02:57.438051+00:00",
    "performances": 1164,
    "songs": 1036,
    "articles": 21,
@@ -123481,12 +123481,12 @@
    {
     "genre": "VOCALOID",
     "color": "#00ffa3",
-    "catalog_count": 507,
-    "catalog_share": 0.4961,
+    "catalog_count": 506,
+    "catalog_share": 0.4951,
     "performed_count": 472,
     "performed_share": 0.4076,
     "unique_songs": 256,
-    "coverage": 0.5049
+    "coverage": 0.5059
    },
    {
     "genre": "J-POP/애니",
@@ -123511,12 +123511,12 @@
    {
     "genre": "OTHERS/기타",
     "color": "#94a3b8",
-    "catalog_count": 58,
-    "catalog_share": 0.0568,
+    "catalog_count": 59,
+    "catalog_share": 0.0577,
     "performed_count": 79,
     "performed_share": 0.0682,
     "unique_songs": 35,
-    "coverage": 0.6034
+    "coverage": 0.5932
    },
    {
     "genre": "KOREAN/한국어",
@@ -154721,10 +154721,10 @@
   "meta": {
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "77d18212303b4b67",
+   "source_revision": "a99b7380f233ee45",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-12-01T21:26:57.123876+00:00",
+   "generated_at": "2026-12-01T22:02:57.438051+00:00",
    "sessions": 42,
    "performances": 1164,
    "songs": 1030,
