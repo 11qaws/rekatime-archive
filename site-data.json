@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T13:02:50.132932+00:00",
- "source_revision": "647426d73cb58439",
+ "generated_at": "2026-12-01T21:12:57.080108+00:00",
+ "source_revision": "632bdf1f7893b9fc",
  "annotation_revision": "e600bff17d161753",
  "main": {
   "book": [
@@ -10537,7 +10537,7 @@
     "id": "toppyng-cmvnhzltm000f01ouagnwue4d",
     "t": "surges",
     "a": "Orangestar",
-    "g": "VOCALOID",
+    "g": "OTHERS/기타",
     "k": [],
     "n": 2,
     "added_at": "2026-10-25",
@@ -31671,7 +31671,7 @@
     "song_id": "toppyng-cmvnhzltm000f01ouagnwue4d",
     "title": "surges",
     "artist": "Orangestar",
-    "genre": "VOCALOID",
+    "genre": "OTHERS/기타",
     "tags": [],
     "takes": [
      {
@@ -48321,7 +48321,7 @@
     "song_id": "TPzvpBt2P6EgmcIVzh55",
     "title": "Queen of Mean",
     "artist": "Descendants",
-    "genre": "ENGLISH/영어",
+    "genre": "OTHERS/기타",
     "tags": [],
     "takes": [
      {
@@ -48567,10 +48567,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "647426d73cb58439",
+   "source_revision": "632bdf1f7893b9fc",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-12-01T13:02:50.132932+00:00",
+   "generated_at": "2026-12-01T21:12:57.080108+00:00",
    "performances": 1164,
    "songs": 1036,
    "articles": 21,
@@ -121912,7 +121912,7 @@
     "id": "toppyng-cmvnhzltm000f01ouagnwue4d",
     "t": "surges",
     "a": "Orangestar",
-    "g": "VOCALOID",
+    "g": "OTHERS/기타",
     "k": [],
     "n": 2,
     "added_at": "2026-10-25",
@@ -123440,10 +123440,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "647426d73cb58439",
+   "source_revision": "632bdf1f7893b9fc",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-12-01T13:02:50.132932+00:00",
+   "generated_at": "2026-12-01T21:12:57.080108+00:00",
    "performances": 1164,
    "songs": 1036,
    "articles": 21,
@@ -123481,12 +123481,12 @@
    {
     "genre": "VOCALOID",
     "color": "#00ffa3",
-    "catalog_count": 508,
-    "catalog_share": 0.4971,
+    "catalog_count": 507,
+    "catalog_share": 0.4961,
     "performed_count": 472,
     "performed_share": 0.4076,
     "unique_songs": 256,
-    "coverage": 0.5039
+    "coverage": 0.5049
    },
    {
     "genre": "J-POP/애니",
@@ -123511,12 +123511,12 @@
    {
     "genre": "OTHERS/기타",
     "color": "#94a3b8",
-    "catalog_count": 56,
-    "catalog_share": 0.0548,
+    "catalog_count": 57,
+    "catalog_share": 0.0558,
     "performed_count": 79,
     "performed_share": 0.0682,
     "unique_songs": 35,
-    "coverage": 0.625
+    "coverage": 0.614
    },
    {
     "genre": "KOREAN/한국어",
@@ -132050,7 +132050,7 @@
     "song_id": "toppyng-cmvnhzltm000f01ouagnwue4d",
     "title": "surges",
     "artist": "Orangestar",
-    "genre": "VOCALOID",
+    "genre": "OTHERS/기타",
     "tags": [],
     "count": 2,
     "first_date": "2026-10-11",
@@ -154721,10 +154721,10 @@
   "meta": {
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "647426d73cb58439",
+   "source_revision": "632bdf1f7893b9fc",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-12-01T13:02:50.132932+00:00",
+   "generated_at": "2026-12-01T21:12:57.080108+00:00",
    "sessions": 42,
    "performances": 1164,
    "songs": 1030,
