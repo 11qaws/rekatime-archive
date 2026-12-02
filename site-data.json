@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-01T22:02:57.438051+00:00",
- "source_revision": "a99b7380f233ee45",
+ "generated_at": "2026-12-02T03:15:57.016647+00:00",
+ "source_revision": "0664e45673a468d2",
  "annotation_revision": "e600bff17d161753",
  "main": {
   "book": [
@@ -10587,7 +10587,7 @@
     "id": "toppyng-cmvty615g000701qk75jnzz52",
     "t": "에일리언 에일리언(보사노바)",
     "a": "자지P",
-    "g": "VOCALOID",
+    "g": "OTHERS/기타",
     "k": [],
     "n": 0,
     "added_at": "2026-10-29",
@@ -48567,10 +48567,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "a99b7380f233ee45",
+   "source_revision": "0664e45673a468d2",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-12-01T22:02:57.438051+00:00",
+   "generated_at": "2026-12-02T03:15:57.016647+00:00",
    "performances": 1164,
    "songs": 1036,
    "articles": 21,
@@ -121962,7 +121962,7 @@
     "id": "toppyng-cmvty615g000701qk75jnzz52",
     "t": "에일리언 에일리언(보사노바)",
     "a": "자지P",
-    "g": "VOCALOID",
+    "g": "OTHERS/기타",
     "k": [],
     "n": 0,
     "added_at": "2026-10-29",
@@ -123440,10 +123440,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "a99b7380f233ee45",
+   "source_revision": "0664e45673a468d2",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-12-01T22:02:57.438051+00:00",
+   "generated_at": "2026-12-02T03:15:57.016647+00:00",
    "performances": 1164,
    "songs": 1036,
    "articles": 21,
@@ -123481,12 +123481,12 @@
    {
     "genre": "VOCALOID",
     "color": "#00ffa3",
-    "catalog_count": 506,
-    "catalog_share": 0.4951,
+    "catalog_count": 505,
+    "catalog_share": 0.4941,
     "performed_count": 472,
     "performed_share": 0.4076,
     "unique_songs": 256,
-    "coverage": 0.5059
+    "coverage": 0.5069
    },
    {
     "genre": "J-POP/애니",
@@ -123511,12 +123511,12 @@
    {
     "genre": "OTHERS/기타",
     "color": "#94a3b8",
-    "catalog_count": 59,
-    "catalog_share": 0.0577,
+    "catalog_count": 60,
+    "catalog_share": 0.0587,
     "performed_count": 79,
     "performed_share": 0.0682,
     "unique_songs": 35,
-    "coverage": 0.5932
+    "coverage": 0.5833
    },
    {
     "genre": "KOREAN/한국어",
@@ -154721,10 +154721,10 @@
   "meta": {
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "a99b7380f233ee45",
+   "source_revision": "0664e45673a468d2",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-12-01T22:02:57.438051+00:00",
+   "generated_at": "2026-12-02T03:15:57.016647+00:00",
    "sessions": 42,
    "performances": 1164,
    "songs": 1030,
