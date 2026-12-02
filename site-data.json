@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T03:15:57.016647+00:00",
- "source_revision": "0664e45673a468d2",
+ "generated_at": "2026-12-02T03:49:57.207295+00:00",
+ "source_revision": "ec2beb0c20daa516",
  "annotation_revision": "e600bff17d161753",
  "main": {
   "book": [
@@ -7201,7 +7201,7 @@
     "id": "d8PbVHRB8Xk0fYppKXtR",
     "t": "뇌내혁명걸",
     "a": "MARETU",
-    "g": "VOCALOID",
+    "g": "OTHERS/기타",
     "k": [
      "하츠네 미쿠"
     ],
@@ -25039,7 +25039,7 @@
     "song_id": "d8PbVHRB8Xk0fYppKXtR",
     "title": "뇌내혁명걸",
     "artist": "MARETU",
-    "genre": "VOCALOID",
+    "genre": "OTHERS/기타",
     "tags": [
      "하츠네 미쿠"
     ],
@@ -48567,10 +48567,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "0664e45673a468d2",
+   "source_revision": "ec2beb0c20daa516",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-12-02T03:15:57.016647+00:00",
+   "generated_at": "2026-12-02T03:49:57.207295+00:00",
    "performances": 1164,
    "songs": 1036,
    "articles": 21,
@@ -118576,7 +118576,7 @@
     "id": "d8PbVHRB8Xk0fYppKXtR",
     "t": "뇌내혁명걸",
     "a": "MARETU",
-    "g": "VOCALOID",
+    "g": "OTHERS/기타",
     "k": [
      "하츠네 미쿠"
     ],
@@ -123440,10 +123440,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "0664e45673a468d2",
+   "source_revision": "ec2beb0c20daa516",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-12-02T03:15:57.016647+00:00",
+   "generated_at": "2026-12-02T03:49:57.207295+00:00",
    "performances": 1164,
    "songs": 1036,
    "articles": 21,
@@ -123481,12 +123481,12 @@
    {
     "genre": "VOCALOID",
     "color": "#00ffa3",
-    "catalog_count": 505,
-    "catalog_share": 0.4941,
+    "catalog_count": 504,
+    "catalog_share": 0.4932,
     "performed_count": 472,
     "performed_share": 0.4076,
     "unique_songs": 256,
-    "coverage": 0.5069
+    "coverage": 0.5079
    },
    {
     "genre": "J-POP/애니",
@@ -123511,12 +123511,12 @@
    {
     "genre": "OTHERS/기타",
     "color": "#94a3b8",
-    "catalog_count": 60,
-    "catalog_share": 0.0587,
+    "catalog_count": 61,
+    "catalog_share": 0.0597,
     "performed_count": 79,
     "performed_share": 0.0682,
     "unique_songs": 35,
-    "coverage": 0.5833
+    "coverage": 0.5738
    },
    {
     "genre": "KOREAN/한국어",
@@ -129165,7 +129165,7 @@
     "song_id": "d8PbVHRB8Xk0fYppKXtR",
     "title": "뇌내혁명걸",
     "artist": "MARETU",
-    "genre": "VOCALOID",
+    "genre": "OTHERS/기타",
     "tags": [
      "하츠네 미쿠"
     ],
@@ -154721,10 +154721,10 @@
   "meta": {
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "0664e45673a468d2",
+   "source_revision": "ec2beb0c20daa516",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-12-02T03:15:57.016647+00:00",
+   "generated_at": "2026-12-02T03:49:57.207295+00:00",
    "sessions": 42,
    "performances": 1164,
    "songs": 1030,
