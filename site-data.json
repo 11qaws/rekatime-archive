@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T18:41:57.195637+00:00",
- "source_revision": "410a561ee2e63ca6",
+ "generated_at": "2026-12-02T18:45:57.281934+00:00",
+ "source_revision": "ab1c6e7c36dd3052",
  "annotation_revision": "e600bff17d161753",
  "main": {
   "book": [
@@ -10877,7 +10877,7 @@
     "id": "toppyng-cmx6h2tm8000e07p8bwiac23w",
     "t": "사쿠란보",
     "a": "오오츠카 아이",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [],
     "n": 0,
     "added_at": "2026-12-02",
@@ -50885,10 +50885,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "410a561ee2e63ca6",
+   "source_revision": "ab1c6e7c36dd3052",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-12-02T18:41:57.195637+00:00",
+   "generated_at": "2026-12-02T18:45:57.281934+00:00",
    "performances": 1249,
    "songs": 1037,
    "articles": 21,
@@ -129006,7 +129006,7 @@
     "id": "toppyng-cmx6h2tm8000e07p8bwiac23w",
     "t": "사쿠란보",
     "a": "오오츠카 아이",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [],
     "n": 0,
     "added_at": "2026-12-02",
@@ -130204,10 +130204,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "410a561ee2e63ca6",
+   "source_revision": "ab1c6e7c36dd3052",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-12-02T18:41:57.195637+00:00",
+   "generated_at": "2026-12-02T18:45:57.281934+00:00",
    "performances": 1249,
    "songs": 1037,
    "articles": 21,
@@ -130255,12 +130255,12 @@
    {
     "genre": "J-POP/애니",
     "color": "#4dd8ff",
-    "catalog_count": 289,
-    "catalog_share": 0.2825,
+    "catalog_count": 290,
+    "catalog_share": 0.2835,
     "performed_count": 450,
     "performed_share": 0.362,
     "unique_songs": 194,
-    "coverage": 0.6713
+    "coverage": 0.669
    },
    {
     "genre": "ENGLISH/영어",
@@ -130275,12 +130275,12 @@
    {
     "genre": "OTHERS/기타",
     "color": "#94a3b8",
-    "catalog_count": 62,
-    "catalog_share": 0.0606,
+    "catalog_count": 61,
+    "catalog_share": 0.0596,
     "performed_count": 91,
     "performed_share": 0.0732,
     "unique_songs": 40,
-    "coverage": 0.6452
+    "coverage": 0.6557
    },
    {
     "genre": "KOREAN/한국어",
@@ -163383,10 +163383,10 @@
   "meta": {
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "410a561ee2e63ca6",
+   "source_revision": "ab1c6e7c36dd3052",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-12-02T18:41:57.195637+00:00",
+   "generated_at": "2026-12-02T18:45:57.281934+00:00",
    "sessions": 43,
    "performances": 1249,
    "songs": 1030,
