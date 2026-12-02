@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-02T18:59:57.187742+00:00",
- "source_revision": "794ca3179af3ccac",
+ "generated_at": "2026-12-02T19:20:57.431748+00:00",
+ "source_revision": "c47f260a5ee74a45",
  "annotation_revision": "e600bff17d161753",
  "main": {
   "book": [
@@ -8440,7 +8440,7 @@
     "id": "j4l0DulOpePbP4D0JYP1",
     "t": "있지 윌리엄 (어레인지)",
     "a": "Omoi",
-    "g": "VOCALOID",
+    "g": "OTHERS/기타",
     "k": [
      "하츠네 미쿠"
     ],
@@ -10431,6 +10431,16 @@
     "k": [],
     "n": 0,
     "added_at": "2026-11-18",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmup2wkn101te3jpfy9c009vt",
+    "t": "신역 있지 윌리엄",
+    "a": "Omoi",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-12-02",
     "new": true
    },
    {
@@ -50905,12 +50915,12 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "794ca3179af3ccac",
+   "source_revision": "c47f260a5ee74a45",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-12-02T18:59:57.187742+00:00",
+   "generated_at": "2026-12-02T19:20:57.431748+00:00",
    "performances": 1249,
-   "songs": 1039,
+   "songs": 1040,
    "articles": 21,
    "articles_enabled": true,
    "thumbnails": 1249
@@ -126589,7 +126599,7 @@
     "id": "j4l0DulOpePbP4D0JYP1",
     "t": "있지 윌리엄 (어레인지)",
     "a": "Omoi",
-    "g": "VOCALOID",
+    "g": "OTHERS/기타",
     "k": [
      "하츠네 미쿠"
     ],
@@ -128583,6 +128593,16 @@
     "new": true
    },
    {
+    "id": "toppyng-cmup2wkn101te3jpfy9c009vt",
+    "t": "신역 있지 윌리엄",
+    "a": "Omoi",
+    "g": "VOCALOID",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-12-02",
+    "new": true
+   },
+   {
     "id": "toppyng-cmup2wkyg01wf3jpf9uo8t2a5",
     "t": "햐다인의 최고의 우정",
     "a": "햐다인",
@@ -130244,12 +130264,12 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "794ca3179af3ccac",
+   "source_revision": "c47f260a5ee74a45",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-12-02T18:59:57.187742+00:00",
+   "generated_at": "2026-12-02T19:20:57.431748+00:00",
    "performances": 1249,
-   "songs": 1039,
+   "songs": 1040,
    "articles": 21,
    "articles_enabled": true,
    "thumbnails": 1249
@@ -130264,8 +130284,8 @@
    "performances": 1243,
    "performances_excluded": 6,
    "unique_songs": 597,
-   "catalog_songs": 1025,
-   "coverage": 0.5824,
+   "catalog_songs": 1026,
+   "coverage": 0.5819,
    "sing_hours": 65.7,
    "avg_song_seconds": 190.2,
    "unknown_titles": 6,
@@ -130286,7 +130306,7 @@
     "genre": "VOCALOID",
     "color": "#00ffa3",
     "catalog_count": 505,
-    "catalog_share": 0.4927,
+    "catalog_share": 0.4922,
     "performed_count": 501,
     "performed_share": 0.4031,
     "unique_songs": 260,
@@ -130296,7 +130316,7 @@
     "genre": "J-POP/애니",
     "color": "#4dd8ff",
     "catalog_count": 291,
-    "catalog_share": 0.2839,
+    "catalog_share": 0.2836,
     "performed_count": 450,
     "performed_share": 0.362,
     "unique_songs": 194,
@@ -130306,7 +130326,7 @@
     "genre": "ENGLISH/영어",
     "color": "#c08cff",
     "catalog_count": 146,
-    "catalog_share": 0.1424,
+    "catalog_share": 0.1423,
     "performed_count": 151,
     "performed_share": 0.1215,
     "unique_songs": 76,
@@ -130315,18 +130335,18 @@
    {
     "genre": "OTHERS/기타",
     "color": "#94a3b8",
-    "catalog_count": 61,
-    "catalog_share": 0.0595,
+    "catalog_count": 62,
+    "catalog_share": 0.0604,
     "performed_count": 91,
     "performed_share": 0.0732,
     "unique_songs": 40,
-    "coverage": 0.6557
+    "coverage": 0.6452
    },
    {
     "genre": "KOREAN/한국어",
     "color": "#ffcc4d",
     "catalog_count": 22,
-    "catalog_share": 0.0215,
+    "catalog_share": 0.0214,
     "performed_count": 42,
     "performed_share": 0.0338,
     "unique_songs": 19,
@@ -163423,10 +163443,10 @@
   "meta": {
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "794ca3179af3ccac",
+   "source_revision": "c47f260a5ee74a45",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-12-02T18:59:57.187742+00:00",
+   "generated_at": "2026-12-02T19:20:57.431748+00:00",
    "sessions": 43,
    "performances": 1249,
    "songs": 1030,
