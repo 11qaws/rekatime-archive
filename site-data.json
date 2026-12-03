@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-03T11:51:22.718090+00:00",
- "source_revision": "c41d1b54f44944a0",
+ "generated_at": "2026-12-03T12:03:53.947067+00:00",
+ "source_revision": "6b13db99ad975037",
  "annotation_revision": "e600bff17d161753",
  "main": {
   "book": [
@@ -1848,7 +1848,7 @@
     "a": "돌카스",
     "g": "KOREAN/한국어",
     "k": [],
-    "n": 4,
+    "n": 5,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -9372,7 +9372,7 @@
     "k": [
      "하츠네 미쿠"
     ],
-    "n": 2,
+    "n": 1,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -10649,7 +10649,7 @@
     "a": "ryo",
     "g": "OTHERS/기타",
     "k": [],
-    "n": 1,
+    "n": 2,
     "added_at": "2026-10-29",
     "new": false
    },
@@ -20141,6 +20141,139 @@
     "duration": 198.5
    },
    {
+    "song_id": "9wP20haFy7euilbxqVgw",
+    "title": "고추참치",
+    "artist": "돌카스",
+    "genre": "KOREAN/한국어",
+    "tags": [],
+    "takes": [
+     {
+      "session_id": "chzzk-16451052",
+      "perf_id": "chzzk:16451052#19917",
+      "song_num": null,
+      "date": "2026-12-01",
+      "start_time": "05:31:57",
+      "s": 19917,
+      "duration": 98.4,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://youtu.be/PiN_61Mumyk?t=19913",
+      "embed": "https://www.youtube.com/embed/PiN_61Mumyk?start=19913",
+      "embed_kind": "youtube",
+      "youtube_offset_seconds": 1.519,
+      "youtube_offset_source": "precise_audio_anchors",
+      "youtube_offset_score": 0.662505,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "youtube_media_minus_chzzk_player",
+      "youtube_offset_anchor_count": 5,
+      "youtube_offset_anchor_spread_seconds": 0.008562,
+      "youtube_offset_min_score": 0.599177,
+      "thumb": "chzzk-16451052-19917.webp"
+     },
+     {
+      "session_id": "chzzk-15856482",
+      "perf_id": "chzzk:15856482#4013",
+      "song_num": 5,
+      "date": "2026-10-25",
+      "start_time": "01:06:53",
+      "s": 4013,
+      "duration": 140.9,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://youtu.be/_S6jVb5RSNI?t=4008",
+      "embed": "https://www.youtube.com/embed/_S6jVb5RSNI?start=4008",
+      "embed_kind": "youtube",
+      "youtube_offset_seconds": 0.499,
+      "youtube_offset_source": "precise_audio_anchors",
+      "youtube_offset_score": 0.861146,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "youtube_media_minus_broadcast_source_pts",
+      "youtube_offset_anchor_count": 5,
+      "youtube_offset_anchor_spread_seconds": 0.0,
+      "youtube_offset_min_score": 0.834924,
+      "thumb": "chzzk-15856482-4013.webp"
+     },
+     {
+      "session_id": "chzzk-15555655",
+      "perf_id": "chzzk:15555655#22928",
+      "song_num": 1,
+      "date": "2026-10-06",
+      "start_time": "06:22:08",
+      "s": 22928,
+      "duration": 100.0,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/15555655?currentTime=22928",
+      "embed": "https://chzzk.naver.com/video/15555655?currentTime=22928",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-15555655-22928.webp"
+     },
+     {
+      "session_id": "chzzk-15426167",
+      "perf_id": "chzzk:15426167#28564",
+      "song_num": 1,
+      "date": "2026-09-28",
+      "start_time": "07:56:04",
+      "s": 28564,
+      "duration": 100.6,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://youtu.be/JGHZV6YxLHA?t=28559",
+      "embed": "https://www.youtube.com/embed/JGHZV6YxLHA?start=28559",
+      "embed_kind": "youtube",
+      "youtube_offset_seconds": 0.117,
+      "youtube_offset_source": "precise_audio_anchors",
+      "youtube_offset_score": 0.874225,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "youtube_audio_minus_chzzk_normalized_audio",
+      "youtube_offset_anchor_count": 5,
+      "youtube_offset_anchor_spread_seconds": 0.0,
+      "youtube_offset_min_score": 0.862118,
+      "thumb": "chzzk-15426167-28564.webp"
+     },
+     {
+      "session_id": "youtube-UBCB2e0Aik4",
+      "perf_id": "youtube:UBCB2e0Aik4#12547",
+      "song_num": 21,
+      "date": "2026-07-20",
+      "start_time": "03:29:07",
+      "s": 12547,
+      "duration": 99.48,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://youtu.be/UBCB2e0Aik4?t=12546",
+      "embed": "https://www.youtube.com/embed/UBCB2e0Aik4?start=12546",
+      "embed_kind": "youtube",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "youtube-UBCB2e0Aik4-12547.webp"
+     }
+    ],
+    "session_count": 5,
+    "first_date": "2026-07-20",
+    "last_date": "2026-12-01",
+    "duration": 107.9
+   },
+   {
     "song_id": "0MvCyF5Zwgf9FznBNHQE",
     "title": "언노운 마더 구스",
     "artist": "wowaka",
@@ -22532,115 +22665,6 @@
     "first_date": "2026-08-01",
     "last_date": "2026-12-01",
     "duration": 261.9
-   },
-   {
-    "song_id": "9wP20haFy7euilbxqVgw",
-    "title": "고추참치",
-    "artist": "돌카스",
-    "genre": "KOREAN/한국어",
-    "tags": [],
-    "takes": [
-     {
-      "session_id": "chzzk-16451052",
-      "perf_id": "chzzk:16451052#19917",
-      "song_num": null,
-      "date": "2026-12-01",
-      "start_time": "05:31:57",
-      "s": 19917,
-      "duration": 98.4,
-      "performance_type": "vocal",
-      "improvised": false,
-      "url": "https://youtu.be/PiN_61Mumyk?t=19913",
-      "embed": "https://www.youtube.com/embed/PiN_61Mumyk?start=19913",
-      "embed_kind": "youtube",
-      "youtube_offset_seconds": 1.519,
-      "youtube_offset_source": "precise_audio_anchors",
-      "youtube_offset_score": 0.662505,
-      "youtube_offset_coverage_ratio": null,
-      "youtube_offset_chzzk_anchor": null,
-      "youtube_offset_timebase": "youtube_media_minus_chzzk_player",
-      "youtube_offset_anchor_count": 5,
-      "youtube_offset_anchor_spread_seconds": 0.008562,
-      "youtube_offset_min_score": 0.599177,
-      "thumb": "chzzk-16451052-19917.webp"
-     },
-     {
-      "session_id": "chzzk-15856482",
-      "perf_id": "chzzk:15856482#4013",
-      "song_num": 5,
-      "date": "2026-10-25",
-      "start_time": "01:06:53",
-      "s": 4013,
-      "duration": 140.9,
-      "performance_type": "vocal",
-      "improvised": false,
-      "url": "https://youtu.be/_S6jVb5RSNI?t=4008",
-      "embed": "https://www.youtube.com/embed/_S6jVb5RSNI?start=4008",
-      "embed_kind": "youtube",
-      "youtube_offset_seconds": 0.499,
-      "youtube_offset_source": "precise_audio_anchors",
-      "youtube_offset_score": 0.861146,
-      "youtube_offset_coverage_ratio": null,
-      "youtube_offset_chzzk_anchor": null,
-      "youtube_offset_timebase": "youtube_media_minus_broadcast_source_pts",
-      "youtube_offset_anchor_count": 5,
-      "youtube_offset_anchor_spread_seconds": 0.0,
-      "youtube_offset_min_score": 0.834924,
-      "thumb": "chzzk-15856482-4013.webp"
-     },
-     {
-      "session_id": "chzzk-15426167",
-      "perf_id": "chzzk:15426167#28564",
-      "song_num": 1,
-      "date": "2026-09-28",
-      "start_time": "07:56:04",
-      "s": 28564,
-      "duration": 100.6,
-      "performance_type": "vocal",
-      "improvised": false,
-      "url": "https://youtu.be/JGHZV6YxLHA?t=28559",
-      "embed": "https://www.youtube.com/embed/JGHZV6YxLHA?start=28559",
-      "embed_kind": "youtube",
-      "youtube_offset_seconds": 0.117,
-      "youtube_offset_source": "precise_audio_anchors",
-      "youtube_offset_score": 0.874225,
-      "youtube_offset_coverage_ratio": null,
-      "youtube_offset_chzzk_anchor": null,
-      "youtube_offset_timebase": "youtube_audio_minus_chzzk_normalized_audio",
-      "youtube_offset_anchor_count": 5,
-      "youtube_offset_anchor_spread_seconds": 0.0,
-      "youtube_offset_min_score": 0.862118,
-      "thumb": "chzzk-15426167-28564.webp"
-     },
-     {
-      "session_id": "youtube-UBCB2e0Aik4",
-      "perf_id": "youtube:UBCB2e0Aik4#12547",
-      "song_num": 21,
-      "date": "2026-07-20",
-      "start_time": "03:29:07",
-      "s": 12547,
-      "duration": 99.48,
-      "performance_type": "vocal",
-      "improvised": false,
-      "url": "https://youtu.be/UBCB2e0Aik4?t=12546",
-      "embed": "https://www.youtube.com/embed/UBCB2e0Aik4?start=12546",
-      "embed_kind": "youtube",
-      "youtube_offset_seconds": 0.0,
-      "youtube_offset_source": "",
-      "youtube_offset_score": null,
-      "youtube_offset_coverage_ratio": null,
-      "youtube_offset_chzzk_anchor": null,
-      "youtube_offset_timebase": "",
-      "youtube_offset_anchor_count": null,
-      "youtube_offset_anchor_spread_seconds": null,
-      "youtube_offset_min_score": null,
-      "thumb": "youtube-UBCB2e0Aik4-12547.webp"
-     }
-    ],
-    "session_count": 4,
-    "first_date": "2026-07-20",
-    "last_date": "2026-12-01",
-    "duration": 109.8
    },
    {
     "song_id": "toppyng-cmvtyp6r2000c01qk653ccn5z",
@@ -37675,93 +37699,6 @@
     "duration": 200.7
    },
    {
-    "song_id": "mt5obqltClwi882YykXa",
-    "title": "월드 이즈 마인",
-    "artist": "supercell",
-    "genre": "VOCALOID",
-    "tags": [
-     "하츠네 미쿠"
-    ],
-    "takes": [
-     {
-      "session_id": "chzzk-16467608",
-      "perf_id": "chzzk:16467608#6135",
-      "song_num": null,
-      "date": "2026-12-02",
-      "start_time": "01:42:15",
-      "s": 6135,
-      "duration": 259.7,
-      "performance_type": "vocal",
-      "improvised": false,
-      "url": "https://youtu.be/-vfM59hu5eU?t=6132",
-      "embed": "https://www.youtube.com/embed/-vfM59hu5eU?start=6132",
-      "embed_kind": "youtube",
-      "youtube_offset_seconds": 2.591,
-      "youtube_offset_source": "precise_audio_anchors",
-      "youtube_offset_score": 0.99431,
-      "youtube_offset_coverage_ratio": null,
-      "youtube_offset_chzzk_anchor": null,
-      "youtube_offset_timebase": "youtube_media_minus_chzzk_player",
-      "youtube_offset_anchor_count": 5,
-      "youtube_offset_anchor_spread_seconds": 0.0,
-      "youtube_offset_min_score": 0.985452,
-      "thumb": "chzzk-16467608-6135.webp"
-     },
-     {
-      "session_id": "chzzk-16467608",
-      "perf_id": "chzzk:16467608#31628",
-      "song_num": null,
-      "date": "2026-12-02",
-      "start_time": "08:47:08",
-      "s": 31628,
-      "duration": 252.6,
-      "performance_type": "vocal",
-      "improvised": false,
-      "url": "https://youtu.be/-vfM59hu5eU?t=31625",
-      "embed": "https://www.youtube.com/embed/-vfM59hu5eU?start=31625",
-      "embed_kind": "youtube",
-      "youtube_offset_seconds": 2.591,
-      "youtube_offset_source": "precise_audio_anchors",
-      "youtube_offset_score": 0.99431,
-      "youtube_offset_coverage_ratio": null,
-      "youtube_offset_chzzk_anchor": null,
-      "youtube_offset_timebase": "youtube_media_minus_chzzk_player",
-      "youtube_offset_anchor_count": 5,
-      "youtube_offset_anchor_spread_seconds": 0.0,
-      "youtube_offset_min_score": 0.985452,
-      "thumb": "chzzk-16467608-31628.webp"
-     },
-     {
-      "session_id": "chzzk-14805053",
-      "perf_id": "chzzk:14805053#8029",
-      "song_num": 10,
-      "date": "2026-08-21",
-      "start_time": "02:13:45",
-      "s": 8029,
-      "duration": 223.8,
-      "performance_type": "vocal",
-      "improvised": false,
-      "url": "https://youtu.be/trHphc3aY2g?t=8024",
-      "embed": "https://www.youtube.com/embed/trHphc3aY2g?start=8024",
-      "embed_kind": "youtube",
-      "youtube_offset_seconds": 0.489,
-      "youtube_offset_source": "precise_audio_anchors",
-      "youtube_offset_score": 0.830911,
-      "youtube_offset_coverage_ratio": null,
-      "youtube_offset_chzzk_anchor": null,
-      "youtube_offset_timebase": "youtube_media_minus_broadcast_source_pts",
-      "youtube_offset_anchor_count": 5,
-      "youtube_offset_anchor_spread_seconds": 0.0,
-      "youtube_offset_min_score": 0.769111,
-      "thumb": "chzzk-14805053-8029.webp"
-     }
-    ],
-    "session_count": 2,
-    "first_date": "2026-08-21",
-    "last_date": "2026-12-02",
-    "duration": 245.4
-   },
-   {
     "song_id": "WWT9lzVxWqOfJcWphJDL",
     "title": "히비카세 SCREAMO REMIX",
     "artist": "쇼텐 타로",
@@ -38327,6 +38264,67 @@
     "first_date": "2026-11-22",
     "last_date": "2026-12-02",
     "duration": 228.2
+   },
+   {
+    "song_id": "toppyng-cmvu5prbv000r01qkgfey7r6b",
+    "title": "월드 이즈 마인 CPK Remix",
+    "artist": "ryo",
+    "genre": "OTHERS/기타",
+    "tags": [],
+    "takes": [
+     {
+      "session_id": "chzzk-16467608",
+      "perf_id": "chzzk:16467608#3688",
+      "song_num": null,
+      "date": "2026-12-02",
+      "start_time": "01:01:28",
+      "s": 3688,
+      "duration": 225.6,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://youtu.be/-vfM59hu5eU?t=3685",
+      "embed": "https://www.youtube.com/embed/-vfM59hu5eU?start=3685",
+      "embed_kind": "youtube",
+      "youtube_offset_seconds": 2.591,
+      "youtube_offset_source": "precise_audio_anchors",
+      "youtube_offset_score": 0.99431,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "youtube_media_minus_chzzk_player",
+      "youtube_offset_anchor_count": 5,
+      "youtube_offset_anchor_spread_seconds": 0.0,
+      "youtube_offset_min_score": 0.985452,
+      "thumb": "chzzk-16467608-3688.webp"
+     },
+     {
+      "session_id": "chzzk-14805053",
+      "perf_id": "chzzk:14805053#8029",
+      "song_num": 10,
+      "date": "2026-08-21",
+      "start_time": "02:13:45",
+      "s": 8029,
+      "duration": 223.8,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://youtu.be/trHphc3aY2g?t=8024",
+      "embed": "https://www.youtube.com/embed/trHphc3aY2g?start=8024",
+      "embed_kind": "youtube",
+      "youtube_offset_seconds": 0.489,
+      "youtube_offset_source": "precise_audio_anchors",
+      "youtube_offset_score": 0.830911,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "youtube_media_minus_broadcast_source_pts",
+      "youtube_offset_anchor_count": 5,
+      "youtube_offset_anchor_spread_seconds": 0.0,
+      "youtube_offset_min_score": 0.769111,
+      "thumb": "chzzk-14805053-8029.webp"
+     }
+    ],
+    "session_count": 2,
+    "first_date": "2026-08-21",
+    "last_date": "2026-12-02",
+    "duration": 224.7
    },
    {
     "song_id": "4LBOUeNB5Mm7OQSSxDKh",
@@ -50726,24 +50724,26 @@
     "duration": 539.9
    },
    {
-    "song_id": "toppyng-cmvu5prbv000r01qkgfey7r6b",
-    "title": "월드 이즈 마인 CPK Remix",
-    "artist": "ryo",
-    "genre": "OTHERS/기타",
-    "tags": [],
+    "song_id": "mt5obqltClwi882YykXa",
+    "title": "월드 이즈 마인",
+    "artist": "supercell",
+    "genre": "VOCALOID",
+    "tags": [
+     "하츠네 미쿠"
+    ],
     "takes": [
      {
       "session_id": "chzzk-16467608",
-      "perf_id": "chzzk:16467608#3688",
+      "perf_id": "chzzk:16467608#6135",
       "song_num": null,
       "date": "2026-12-02",
-      "start_time": "01:01:28",
-      "s": 3688,
-      "duration": 225.6,
+      "start_time": "01:42:15",
+      "s": 6135,
+      "duration": 259.7,
       "performance_type": "vocal",
       "improvised": false,
-      "url": "https://youtu.be/-vfM59hu5eU?t=3685",
-      "embed": "https://www.youtube.com/embed/-vfM59hu5eU?start=3685",
+      "url": "https://youtu.be/-vfM59hu5eU?t=6132",
+      "embed": "https://www.youtube.com/embed/-vfM59hu5eU?start=6132",
       "embed_kind": "youtube",
       "youtube_offset_seconds": 2.591,
       "youtube_offset_source": "precise_audio_anchors",
@@ -50754,13 +50754,37 @@
       "youtube_offset_anchor_count": 5,
       "youtube_offset_anchor_spread_seconds": 0.0,
       "youtube_offset_min_score": 0.985452,
-      "thumb": "chzzk-16467608-3688.webp"
+      "thumb": "chzzk-16467608-6135.webp"
+     },
+     {
+      "session_id": "chzzk-16467608",
+      "perf_id": "chzzk:16467608#31628",
+      "song_num": null,
+      "date": "2026-12-02",
+      "start_time": "08:47:08",
+      "s": 31628,
+      "duration": 252.6,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://youtu.be/-vfM59hu5eU?t=31625",
+      "embed": "https://www.youtube.com/embed/-vfM59hu5eU?start=31625",
+      "embed_kind": "youtube",
+      "youtube_offset_seconds": 2.591,
+      "youtube_offset_source": "precise_audio_anchors",
+      "youtube_offset_score": 0.99431,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "youtube_media_minus_chzzk_player",
+      "youtube_offset_anchor_count": 5,
+      "youtube_offset_anchor_spread_seconds": 0.0,
+      "youtube_offset_min_score": 0.985452,
+      "thumb": "chzzk-16467608-31628.webp"
      }
     ],
     "session_count": 1,
     "first_date": "2026-12-02",
     "last_date": "2026-12-02",
-    "duration": 225.6
+    "duration": 256.1
    },
    {
     "song_id": "aBHSAiymeaGIZdup47Rb",
@@ -51625,21 +51649,21 @@
    }
   ],
   "meta": {
-   "sessions": 44,
+   "sessions": 45,
    "date_first": "2026-07-14",
    "date_last": "2026-12-03",
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "c41d1b54f44944a0",
+   "source_revision": "6b13db99ad975037",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-12-03T11:51:22.718090+00:00",
-   "performances": 1276,
+   "generated_at": "2026-12-03T12:03:53.947067+00:00",
+   "performances": 1277,
    "songs": 1040,
    "articles": 21,
    "articles_enabled": true,
-   "thumbnails": 1276
+   "thumbnails": 1277
   },
   "sessions": [
    {
@@ -61721,6 +61745,38 @@
     ]
    },
    {
+    "session_id": "chzzk-15555655",
+    "video_id": "15555655",
+    "date": "2026-10-06",
+    "platform": "chzzk",
+    "title": "🍋각시탈의 깨개갱 월드컵🍋",
+    "song_count": 1,
+    "url": "https://chzzk.naver.com/video/15555655",
+    "youtube_url": "",
+    "duration": 31168.0,
+    "hls": "",
+    "hls_exp": 0,
+    "gone": false,
+    "blocks": [
+     {
+      "perf_id": "chzzk:15555655#22928",
+      "song_id": "9wP20haFy7euilbxqVgw",
+      "t": "고추참치",
+      "a": "돌카스",
+      "g": "KOREAN/한국어",
+      "s": 22928,
+      "d": 100,
+      "u": "https://chzzk.naver.com/video/15555655?currentTime=22928",
+      "thumb": "chzzk-15555655-22928.webp",
+      "performance_type": "vocal",
+      "improvised": false,
+      "embed_kind": "chzzk",
+      "youtube_url": "",
+      "youtube_offset_seconds": 0.0
+     }
+    ]
+   },
+   {
     "session_id": "chzzk-15522591",
     "video_id": "15522591",
     "date": "2026-10-04",
@@ -64448,10 +64504,10 @@
      },
      {
       "perf_id": "chzzk:14805053#8029",
-      "song_id": "mt5obqltClwi882YykXa",
-      "t": "월드 이즈 마인",
-      "a": "supercell",
-      "g": "VOCALOID",
+      "song_id": "toppyng-cmvu5prbv000r01qkgfey7r6b",
+      "t": "월드 이즈 마인 CPK Remix",
+      "a": "ryo",
+      "g": "OTHERS/기타",
       "s": 8029,
       "d": 224,
       "u": "https://youtu.be/trHphc3aY2g?t=8024",
@@ -74916,8 +74972,8 @@
     "embed": "https://www.youtube.com/embed/UBCB2e0Aik4?start=12546",
     "embed_kind": "youtube",
     "thumb": "youtube-UBCB2e0Aik4-12547.webp",
-    "session_count": 4,
-    "take_count": 4,
+    "session_count": 5,
+    "take_count": 5,
     "is_first": true,
     "gap_days": null,
     "is_retry": false
@@ -90361,10 +90417,10 @@
     "perf_id": "chzzk:14805053#8029",
     "session_id": "chzzk-14805053",
     "song_num": 10,
-    "title": "월드 이즈 마인",
-    "artist": "supercell",
-    "genre": "VOCALOID",
-    "song_id": "mt5obqltClwi882YykXa",
+    "title": "월드 이즈 마인 CPK Remix",
+    "artist": "ryo",
+    "genre": "OTHERS/기타",
+    "song_id": "toppyng-cmvu5prbv000r01qkgfey7r6b",
     "performance_type": "vocal",
     "improvised": false,
     "date": "2026-08-21",
@@ -90387,8 +90443,8 @@
     "embed_kind": "youtube",
     "thumb": "chzzk-14805053-8029.webp",
     "session_count": 2,
-    "take_count": 3,
-    "is_first": true,
+    "take_count": 2,
+    "is_first": false,
     "gap_days": null,
     "is_retry": false
    },
@@ -95566,8 +95622,8 @@
     "embed": "https://www.youtube.com/embed/JGHZV6YxLHA?start=28559",
     "embed_kind": "youtube",
     "thumb": "chzzk-15426167-28564.webp",
-    "session_count": 4,
-    "take_count": 4,
+    "session_count": 5,
+    "take_count": 5,
     "is_first": false,
     "gap_days": 70,
     "is_retry": false
@@ -100256,8 +100312,8 @@
     "embed": "https://www.youtube.com/embed/_S6jVb5RSNI?start=4008",
     "embed_kind": "youtube",
     "thumb": "chzzk-15856482-4013.webp",
-    "session_count": 4,
-    "take_count": 4,
+    "session_count": 5,
+    "take_count": 5,
     "is_first": false,
     "gap_days": 27,
     "is_retry": false
@@ -112716,8 +112772,8 @@
     "embed": "https://www.youtube.com/embed/PiN_61Mumyk?start=19913",
     "embed_kind": "youtube",
     "thumb": "chzzk-16451052-19917.webp",
-    "session_count": 4,
-    "take_count": 4,
+    "session_count": 5,
+    "take_count": 5,
     "is_first": false,
     "gap_days": 37,
     "is_retry": false
@@ -113836,10 +113892,10 @@
     "embed": "https://www.youtube.com/embed/-vfM59hu5eU?start=3685",
     "embed_kind": "youtube",
     "thumb": "chzzk-16467608-3688.webp",
-    "session_count": 1,
-    "take_count": 1,
-    "is_first": true,
-    "gap_days": null,
+    "session_count": 2,
+    "take_count": 2,
+    "is_first": false,
+    "gap_days": 103,
     "is_retry": false
    },
    {
@@ -114046,10 +114102,10 @@
     "embed": "https://www.youtube.com/embed/-vfM59hu5eU?start=6132",
     "embed_kind": "youtube",
     "thumb": "chzzk-16467608-6135.webp",
-    "session_count": 2,
-    "take_count": 3,
+    "session_count": 1,
+    "take_count": 2,
     "is_first": false,
-    "gap_days": 103,
+    "gap_days": null,
     "is_retry": false
    },
    {
@@ -116076,10 +116132,10 @@
     "embed": "https://www.youtube.com/embed/-vfM59hu5eU?start=31625",
     "embed_kind": "youtube",
     "thumb": "chzzk-16467608-31628.webp",
-    "session_count": 2,
-    "take_count": 3,
+    "session_count": 1,
+    "take_count": 2,
     "is_first": false,
-    "gap_days": 103,
+    "gap_days": null,
     "is_retry": false
    },
    {
@@ -117481,6 +117537,41 @@
     "is_first": false,
     "gap_days": 25,
     "is_retry": false
+   },
+   {
+    "perf_id": "chzzk:15555655#22928",
+    "session_id": "chzzk-15555655",
+    "song_num": 1,
+    "title": "고추참치",
+    "artist": "돌카스",
+    "genre": "KOREAN/한국어",
+    "song_id": "9wP20haFy7euilbxqVgw",
+    "performance_type": "vocal",
+    "improvised": false,
+    "date": "2026-10-06",
+    "start_time": "06:22:08",
+    "song_start": 22928.5,
+    "duration": 100.0,
+    "url": "https://chzzk.naver.com/video/15555655?currentTime=22928",
+    "youtube_url": "",
+    "youtube_offset_seconds": 0.0,
+    "youtube_offset_source": "",
+    "youtube_offset_score": null,
+    "youtube_offset_coverage_ratio": null,
+    "youtube_offset_chzzk_anchor": null,
+    "youtube_offset_timebase": "",
+    "youtube_offset_anchor_count": null,
+    "youtube_offset_anchor_spread_seconds": null,
+    "youtube_offset_min_score": null,
+    "seek_reliable": true,
+    "embed": "https://chzzk.naver.com/video/15555655?currentTime=22928",
+    "embed_kind": "chzzk",
+    "thumb": "chzzk-15555655-22928.webp",
+    "session_count": 5,
+    "take_count": 5,
+    "is_first": false,
+    "gap_days": 8,
+    "is_retry": false
    }
   ],
   "thumbs": {
@@ -118759,7 +118850,8 @@
    "chzzk-16481863-3154.webp": "thumbs/chzzk-16481863-3154.webp",
    "chzzk-16481863-4623.webp": "thumbs/chzzk-16481863-4623.webp",
    "chzzk-16481863-1545.webp": "thumbs/chzzk-16481863-1545.webp",
-   "chzzk-16481863-4124.webp": "thumbs/chzzk-16481863-4124.webp"
+   "chzzk-16481863-4124.webp": "thumbs/chzzk-16481863-4124.webp",
+   "chzzk-15555655-22928.webp": "thumbs/chzzk-15555655-22928.webp"
   },
   "placeholder": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='180'><rect width='320' height='180' fill='%231D2024'/></svg>",
   "articles": {
@@ -122143,7 +122235,7 @@
     "a": "돌카스",
     "g": "KOREAN/한국어",
     "k": [],
-    "n": 4,
+    "n": 5,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -129667,7 +129759,7 @@
     "k": [
      "하츠네 미쿠"
     ],
-    "n": 2,
+    "n": 1,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -130944,7 +131036,7 @@
     "a": "ryo",
     "g": "OTHERS/기타",
     "k": [],
-    "n": 1,
+    "n": 2,
     "added_at": "2026-10-29",
     "new": false
    },
@@ -132394,36 +132486,36 @@
    }
   ],
   "meta": {
-   "sessions": 44,
+   "sessions": 45,
    "date_first": "2026-07-14",
    "date_last": "2026-12-03",
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "c41d1b54f44944a0",
+   "source_revision": "6b13db99ad975037",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-12-03T11:51:22.718090+00:00",
-   "performances": 1276,
+   "generated_at": "2026-12-03T12:03:53.947067+00:00",
+   "performances": 1277,
    "songs": 1040,
    "articles": 21,
    "articles_enabled": true,
-   "thumbnails": 1276
+   "thumbnails": 1277
   }
  },
  "stats": {
   "overview": {
-   "sessions": 44,
+   "sessions": 45,
    "date_first": "2026-07-14",
    "date_last": "2026-12-03",
-   "broadcast_hours": 358.6,
-   "performances": 1270,
+   "broadcast_hours": 367.3,
+   "performances": 1271,
    "performances_excluded": 6,
    "unique_songs": 602,
    "catalog_songs": 1026,
    "coverage": 0.5867,
    "sing_hours": 76.9,
-   "avg_song_seconds": 218.0,
+   "avg_song_seconds": 217.9,
    "unknown_titles": 6,
    "unmeasured_count": 0
   },
@@ -132443,8 +132535,8 @@
     "color": "#00ffa3",
     "catalog_count": 505,
     "catalog_share": 0.4922,
-    "performed_count": 509,
-    "performed_share": 0.4008,
+    "performed_count": 508,
+    "performed_share": 0.3997,
     "unique_songs": 261,
     "coverage": 0.5168
    },
@@ -132454,7 +132546,7 @@
     "catalog_count": 291,
     "catalog_share": 0.2836,
     "performed_count": 464,
-    "performed_share": 0.3654,
+    "performed_share": 0.3651,
     "unique_songs": 198,
     "coverage": 0.6804
    },
@@ -132473,8 +132565,8 @@
     "color": "#94a3b8",
     "catalog_count": 62,
     "catalog_share": 0.0604,
-    "performed_count": 92,
-    "performed_share": 0.0724,
+    "performed_count": 93,
+    "performed_share": 0.0732,
     "unique_songs": 40,
     "coverage": 0.6452
    },
@@ -132483,8 +132575,8 @@
     "color": "#ffcc4d",
     "catalog_count": 22,
     "catalog_share": 0.0214,
-    "performed_count": 42,
-    "performed_share": 0.0331,
+    "performed_count": 43,
+    "performed_share": 0.0338,
     "unique_songs": 19,
     "coverage": 0.8636
    },
@@ -135569,6 +135661,64 @@
     ]
    },
    {
+    "song_id": "9wP20haFy7euilbxqVgw",
+    "title": "고추참치",
+    "artist": "돌카스",
+    "genre": "KOREAN/한국어",
+    "tags": [],
+    "count": 5,
+    "first_date": "2026-07-20",
+    "last_date": "2026-12-01",
+    "avg_duration": 107.9,
+    "performances": [
+     {
+      "perf_id": "youtube:UBCB2e0Aik4#12547",
+      "session_id": "youtube-UBCB2e0Aik4",
+      "date": "2026-07-20",
+      "start_time": "03:29:07",
+      "url": "https://youtu.be/UBCB2e0Aik4?t=12546",
+      "duration": 99.48,
+      "confidence": "high"
+     },
+     {
+      "perf_id": "chzzk:15426167#28564",
+      "session_id": "chzzk-15426167",
+      "date": "2026-09-28",
+      "start_time": "07:56:04",
+      "url": "https://youtu.be/JGHZV6YxLHA?t=28559",
+      "duration": 100.6,
+      "confidence": "high"
+     },
+     {
+      "perf_id": "chzzk:15555655#22928",
+      "session_id": "chzzk-15555655",
+      "date": "2026-10-06",
+      "start_time": "06:22:08",
+      "url": "https://chzzk.naver.com/video/15555655?currentTime=22928",
+      "duration": 100.0,
+      "confidence": "high"
+     },
+     {
+      "perf_id": "chzzk:15856482#4013",
+      "session_id": "chzzk-15856482",
+      "date": "2026-10-25",
+      "start_time": "01:06:53",
+      "url": "https://youtu.be/_S6jVb5RSNI?t=4008",
+      "duration": 140.9,
+      "confidence": "high"
+     },
+     {
+      "perf_id": "chzzk:16451052#19917",
+      "session_id": "chzzk-16451052",
+      "date": "2026-12-01",
+      "start_time": "05:31:57",
+      "url": "https://youtu.be/PiN_61Mumyk?t=19913",
+      "duration": 98.4,
+      "confidence": "reference"
+     }
+    ]
+   },
+   {
     "song_id": "iQlgMtXo8RjrD44g8xPg",
     "title": "괴수의 꽃노래",
     "artist": "Vaundy",
@@ -136844,55 +136994,6 @@
       "url": "https://youtu.be/_S6jVb5RSNI?t=5285",
       "duration": 247.7,
       "confidence": "high"
-     }
-    ]
-   },
-   {
-    "song_id": "9wP20haFy7euilbxqVgw",
-    "title": "고추참치",
-    "artist": "돌카스",
-    "genre": "KOREAN/한국어",
-    "tags": [],
-    "count": 4,
-    "first_date": "2026-07-20",
-    "last_date": "2026-12-01",
-    "avg_duration": 109.8,
-    "performances": [
-     {
-      "perf_id": "youtube:UBCB2e0Aik4#12547",
-      "session_id": "youtube-UBCB2e0Aik4",
-      "date": "2026-07-20",
-      "start_time": "03:29:07",
-      "url": "https://youtu.be/UBCB2e0Aik4?t=12546",
-      "duration": 99.48,
-      "confidence": "high"
-     },
-     {
-      "perf_id": "chzzk:15426167#28564",
-      "session_id": "chzzk-15426167",
-      "date": "2026-09-28",
-      "start_time": "07:56:04",
-      "url": "https://youtu.be/JGHZV6YxLHA?t=28559",
-      "duration": 100.6,
-      "confidence": "high"
-     },
-     {
-      "perf_id": "chzzk:15856482#4013",
-      "session_id": "chzzk-15856482",
-      "date": "2026-10-25",
-      "start_time": "01:06:53",
-      "url": "https://youtu.be/_S6jVb5RSNI?t=4008",
-      "duration": 140.9,
-      "confidence": "high"
-     },
-     {
-      "perf_id": "chzzk:16451052#19917",
-      "session_id": "chzzk-16451052",
-      "date": "2026-12-01",
-      "start_time": "05:31:57",
-      "url": "https://youtu.be/PiN_61Mumyk?t=19913",
-      "duration": 98.4,
-      "confidence": "reference"
      }
     ]
    },
@@ -140188,48 +140289,6 @@
       "start_time": "06:39:45",
       "url": "https://youtu.be/lFGqJ4we-rI?t=23982",
       "duration": 222.0,
-      "confidence": "reference"
-     }
-    ]
-   },
-   {
-    "song_id": "mt5obqltClwi882YykXa",
-    "title": "월드 이즈 마인",
-    "artist": "supercell",
-    "genre": "VOCALOID",
-    "tags": [
-     "하츠네 미쿠"
-    ],
-    "count": 3,
-    "first_date": "2026-08-21",
-    "last_date": "2026-12-02",
-    "avg_duration": 245.4,
-    "performances": [
-     {
-      "perf_id": "chzzk:14805053#8029",
-      "session_id": "chzzk-14805053",
-      "date": "2026-08-21",
-      "start_time": "02:13:45",
-      "url": "https://youtu.be/trHphc3aY2g?t=8024",
-      "duration": 223.8,
-      "confidence": "high"
-     },
-     {
-      "perf_id": "chzzk:16467608#6135",
-      "session_id": "chzzk-16467608",
-      "date": "2026-12-02",
-      "start_time": "01:42:15",
-      "url": "https://youtu.be/-vfM59hu5eU?t=6132",
-      "duration": 259.7,
-      "confidence": "reference"
-     },
-     {
-      "perf_id": "chzzk:16467608#31628",
-      "session_id": "chzzk-16467608",
-      "date": "2026-12-02",
-      "start_time": "08:47:08",
-      "url": "https://youtu.be/-vfM59hu5eU?t=31625",
-      "duration": 252.6,
       "confidence": "reference"
      }
     ]
@@ -144311,6 +144370,70 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=12957",
       "duration": 252.7,
       "confidence": "high"
+     }
+    ]
+   },
+   {
+    "song_id": "mt5obqltClwi882YykXa",
+    "title": "월드 이즈 마인",
+    "artist": "supercell",
+    "genre": "VOCALOID",
+    "tags": [
+     "하츠네 미쿠"
+    ],
+    "count": 2,
+    "first_date": "2026-12-02",
+    "last_date": "2026-12-02",
+    "avg_duration": 256.1,
+    "performances": [
+     {
+      "perf_id": "chzzk:16467608#6135",
+      "session_id": "chzzk-16467608",
+      "date": "2026-12-02",
+      "start_time": "01:42:15",
+      "url": "https://youtu.be/-vfM59hu5eU?t=6132",
+      "duration": 259.7,
+      "confidence": "reference"
+     },
+     {
+      "perf_id": "chzzk:16467608#31628",
+      "session_id": "chzzk-16467608",
+      "date": "2026-12-02",
+      "start_time": "08:47:08",
+      "url": "https://youtu.be/-vfM59hu5eU?t=31625",
+      "duration": 252.6,
+      "confidence": "reference"
+     }
+    ]
+   },
+   {
+    "song_id": "toppyng-cmvu5prbv000r01qkgfey7r6b",
+    "title": "월드 이즈 마인 CPK Remix",
+    "artist": "ryo",
+    "genre": "OTHERS/기타",
+    "tags": [],
+    "count": 2,
+    "first_date": "2026-08-21",
+    "last_date": "2026-12-02",
+    "avg_duration": 224.7,
+    "performances": [
+     {
+      "perf_id": "chzzk:14805053#8029",
+      "session_id": "chzzk-14805053",
+      "date": "2026-08-21",
+      "start_time": "02:13:45",
+      "url": "https://youtu.be/trHphc3aY2g?t=8024",
+      "duration": 223.8,
+      "confidence": "high"
+     },
+     {
+      "perf_id": "chzzk:16467608#3688",
+      "session_id": "chzzk-16467608",
+      "date": "2026-12-02",
+      "start_time": "01:01:28",
+      "url": "https://youtu.be/-vfM59hu5eU?t=3685",
+      "duration": 225.6,
+      "confidence": "reference"
      }
     ]
    },
@@ -150884,28 +151007,6 @@
       "url": "https://youtu.be/UBCB2e0Aik4?t=10081",
       "duration": 108.34,
       "confidence": "high"
-     }
-    ]
-   },
-   {
-    "song_id": "toppyng-cmvu5prbv000r01qkgfey7r6b",
-    "title": "월드 이즈 마인 CPK Remix",
-    "artist": "ryo",
-    "genre": "OTHERS/기타",
-    "tags": [],
-    "count": 1,
-    "first_date": "2026-12-02",
-    "last_date": "2026-12-02",
-    "avg_duration": 225.6,
-    "performances": [
-     {
-      "perf_id": "chzzk:16467608#3688",
-      "session_id": "chzzk-16467608",
-      "date": "2026-12-02",
-      "start_time": "01:01:28",
-      "url": "https://youtu.be/-vfM59hu5eU?t=3685",
-      "duration": 225.6,
-      "confidence": "reference"
      }
     ]
    },
@@ -157894,13 +157995,13 @@
       "d": 249
      },
      {
-      "t": "월드 이즈 마인",
-      "a": "supercell",
+      "t": "월드 이즈 마인 CPK Remix",
+      "a": "ryo",
       "s": "02:13:45",
       "u": "https://youtu.be/trHphc3aY2g?t=8024",
       "x": false,
-      "id": "mt5obqltClwi882YykXa",
-      "g": "VOCALOID",
+      "id": "toppyng-cmvu5prbv000r01qkgfey7r6b",
+      "g": "OTHERS/기타",
       "d": 223
      },
      {
@@ -159755,6 +159856,31 @@
      }
     ],
     "session_id": "chzzk-15522591",
+    "unmeasured_count": 0
+   },
+   {
+    "date": "2026-10-06",
+    "platform": "chzzk",
+    "title": "🍋각시탈의 깨개갱 월드컵🍋",
+    "url": "https://chzzk.naver.com/video/15555655",
+    "song_count": 1,
+    "unmatched": 0,
+    "hours": 8.7,
+    "secs": 31168,
+    "sing_ratio": 0.003,
+    "setlist": [
+     {
+      "t": "고추참치",
+      "a": "돌카스",
+      "s": "06:22:08",
+      "u": "https://chzzk.naver.com/video/15555655?currentTime=22928",
+      "x": false,
+      "id": "9wP20haFy7euilbxqVgw",
+      "g": "KOREAN/한국어",
+      "d": 100
+     }
+    ],
+    "session_id": "chzzk-15555655",
     "unmeasured_count": 0
    },
    {
@@ -166175,16 +166301,16 @@
   "meta": {
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "c41d1b54f44944a0",
+   "source_revision": "6b13db99ad975037",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "7603f4c09adc634d",
-   "generated_at": "2026-12-03T11:51:22.718090+00:00",
-   "sessions": 44,
-   "performances": 1276,
+   "generated_at": "2026-12-03T12:03:53.947067+00:00",
+   "sessions": 45,
+   "performances": 1277,
    "songs": 1034,
    "articles": 21,
    "articles_enabled": true,
-   "thumbnails": 1276
+   "thumbnails": 1277
   }
  }
 }
