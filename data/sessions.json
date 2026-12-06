@@ -1,6 +1,14 @@
 {
  "sessions": [
   {
+   "date": "2026-07-04",
+   "platform": "chzzk",
+   "video_id": "14026205",
+   "video_ids": [
+    "14026205"
+   ]
+  },
+  {
    "date": "2026-07-14",
    "platform": "youtube",
    "video_id": "YzJm-mk52WM",
@@ -226,6 +234,14 @@
    ]
   },
   {
+   "date": "2026-10-06",
+   "platform": "chzzk",
+   "video_id": "15555655",
+   "video_ids": [
+    "15555655"
+   ]
+  },
+  {
    "date": "2026-10-11",
    "platform": "chzzk",
    "video_id": "15631910",
@@ -351,14 +367,6 @@
    "video_id": "16481863",
    "video_ids": [
     "16481863"
-   ]
-  },
-  {
-   "date": "2026-10-06",
-   "platform": "chzzk",
-   "video_id": "15555655",
-   "video_ids": [
-    "15555655"
    ]
   }
  ]
