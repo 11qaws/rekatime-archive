@@ -1,19 +1,13 @@
 name: HLS 주소 갱신
 
-# 치지직 다시보기 주소의 서명 토큰은 약 17시간 뒤 만료된다.
-# 12시간마다 다시 받아 두면 한 번 걸러도 만료 전에 다음 기회가 온다.
-#
-# 페이지를 다시 굽지 않고 hls.json 하나만 바꾼다. 폰트도 썸네일도 건드리지 않으므로
-# 러너에서 몇 초면 끝나고, 보는 사람은 갱신을 눈치채지 못한다.
-# (수집·분석은 GPU와 원본 영상이 필요해 로컬에서만 돈다.)
-
+# 17시간 만료 전 여러 번 갱신한다. 예약 지연 시 로컬 감시기가 같은 작업을 호출한다.
 on:
   push:
     branches: [main]
     paths:
       - "data/sessions.json"
   schedule:
-    - cron: "0 1,13 * * *"      # UTC 01·13시 = 한국 10·22시
+    - cron: "17 2,6,10,14,18,22 * * *"  # KST 03:17, 07:17, 11:17, 15:17, 19:17, 23:17
   workflow_dispatch:
 
 permissions:
@@ -25,7 +19,9 @@ concurrency:
 
 jobs:
   refresh:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
 
@@ -33,8 +29,11 @@ jobs:
         with:
           python-version: "3.12"
 
-      # 표준 라이브러리만 쓴다 — 설치할 의존성이 없다.
+      - name: 갱신 규칙 검사
+        run: python -m unittest discover -s scripts -p test_refresh_hls.py
+
       - name: 주소 갱신
+        id: refresh
         run: python scripts/refresh_hls.py --force --data data --out hls.json
 
       - name: 바뀐 것만 커밋
@@ -46,5 +45,12 @@ jobs:
             echo "바뀐 내용이 없습니다."
           else
             git commit -m "chore: HLS 주소 갱신 $(date -u +'%Y-%m-%d %H:%M UTC')"
-            git push
+            git push origin HEAD:main
           fi
+
+      # 다른 방송의 정상 갱신을 먼저 반영한 뒤 부분 실패도 운영자에게 알린다.
+      - name: 부분 실패 알림
+        if: steps.refresh.outputs.pending != ''
+        run: |
+          echo "::error::HLS 갱신 재시도 필요 ${{ steps.refresh.outputs.pending }}건"
+          exit 1

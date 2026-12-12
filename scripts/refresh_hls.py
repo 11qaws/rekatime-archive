@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""소리만 듣기용 HLS 주소를 갱신합니다.
+"""영상과 소리 재생용 HLS 주소를 갱신합니다.
 
 CHZZK 다시보기의 HLS 주소에는 서명 토큰이 붙어 약 17시간 뒤 만료됩니다.
-서버를 두지 않는 대신 이 스크립트를 12시간마다 돌립니다.
+서버를 두지 않는 대신 이 스크립트를 4시간마다 돌립니다.
 
 페이지 전체를 다시 굽지 않고 **주소만 담은 artifacts/hls.json 하나**를 새로 씁니다.
 폰트도 썸네일도 건드리지 않으므로 GitHub Actions 러너에서 몇 초면 끝나고,
@@ -16,10 +16,12 @@ CHZZK 다시보기의 HLS 주소에는 서명 토큰이 붙어 약 17시간 뒤 
 
 import argparse
 import json
+import os
 import pathlib
 import re
 import sys
 import time
+from urllib.parse import urlsplit
 
 if hasattr(sys.stdout, "reconfigure"):
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -34,9 +36,8 @@ WORKSPACE = HERE.parent
 DATA = WORKSPACE / "data"
 OUT = WORKSPACE.parent / "artifacts" / "hls.json"
 
-# 남은 시간이 이보다 적으면 갱신합니다. 12시간 주기에서 한 번 걸러도
-# 만료(약 17시간) 전에 다음 기회가 오도록 잡았습니다.
-RENEW_BELOW_HOURS = 13.0
+# 정기 작업은 --force를 쓴다. 수동 점검의 갱신 기준도 보조 점검과 맞춘다.
+RENEW_BELOW_HOURS = 8.0
 
 
 def expires_at(url):
@@ -72,7 +73,7 @@ def chzzk_hls(video_id):
     request = urllib.request.Request(url, headers={
         "User-Agent": "Mozilla/5.0", "Referer": "https://chzzk.naver.com/"})
     try:
-        with urllib.request.urlopen(request, timeout=20) as response:
+        with urllib.request.urlopen(request, timeout=10) as response:
             content = json.loads(response.read().decode("utf-8")).get("content") or {}
         raw = content.get("liveRewindPlaybackJson")
         if not raw:
@@ -87,7 +88,7 @@ def chzzk_hls(video_id):
             return "", "gone"
         print("  ! %s 주소를 못 받았습니다: HTTP %d" % (video_id, exc.code))
     except Exception as exc:
-        print("  ! %s 주소를 못 받았습니다: %s" % (video_id, exc))
+        print("  ! %s 주소를 못 받았습니다: %s" % (video_id, type(exc).__name__))
     return "", "fail"
 
 
@@ -128,14 +129,61 @@ def alternate_video_ids(sessions):
 def load_current():
     if not OUT.exists():
         return {"sessions": {}, "videos": {}}
+    payload = json.loads(OUT.read_text(encoding="utf-8"))
+    if not isinstance(payload.get("sessions"), dict) or not isinstance(payload.get("videos", {}), dict):
+        raise ValueError("invalid HLS snapshot")
+    payload.setdefault("videos", {})
+    return payload
+
+
+def usable(url, now):
+    if not isinstance(url, str):
+        return False
     try:
-        payload = json.loads(OUT.read_text(encoding="utf-8"))
-        return {
-            "sessions": payload.get("sessions", {}),
-            "videos": payload.get("videos", {}),
-        }
-    except (json.JSONDecodeError, OSError):
-        return {"sessions": {}, "videos": {}}
+        parts = urlsplit(url)
+    except ValueError:
+        return False
+    return parts.scheme == "https" and bool(parts.hostname) and expires_at(url) > now
+
+
+def refresh(sessions, alternate_ids, current, lookup, now):
+    """Retain each valid fallback independently. Never publish a failed batch."""
+    by_date = {s["date"]: str(s["video_id"]) for s in sessions}
+    if len(by_date) != len(sessions):
+        raise ValueError("ambiguous CHZZK session date")
+    targets = [("sessions", date, video_id) for date, video_id in by_date.items()]
+    targets += [("videos", video_id, video_id) for video_id in alternate_ids]
+    previous_gone = {(item.get("date"), str(item["video_id"])) for item in current.get("gone", [])}
+    output = {"sessions": {}, "videos": {}, "gone": []}
+    failed = []
+    renewed = 0
+    for section, key, video_id in targets:
+        if not video_id.isdigit():
+            raise ValueError("invalid CHZZK video ID")
+        date = key if section == "sessions" else None
+        old = current.get(section, {}).get(key, {})
+        url, why = lookup(video_id)
+        if why != "gone" and not usable(url, now + RENEW_BELOW_HOURS * 3600):
+            time.sleep(1)
+            url, why = lookup(video_id)
+        if why == "gone" or (not usable(url, now) and (date, video_id) in previous_gone):
+            output["gone"].append({"video_id": video_id, **({"date": date} if date else {})})
+            continue
+        if not usable(url, now + RENEW_BELOW_HOURS * 3600):
+            failed.append(video_id)
+        else:
+            renewed += 1
+        # Reject a stale response, including one with a plausible but incorrect exp field.
+        old_url = old.get("url", "")
+        if usable(old_url, now) and (not usable(url, now) or expires_at(old_url) > expires_at(url)):
+            url = old_url
+        if usable(url, now):
+            output[section][key] = {"url": url, "exp": expires_at(url)}
+    if not renewed or not output["sessions"]:
+        raise RuntimeError("갱신 가능한 방송이 없어 기존 파일을 보존합니다.")
+    if failed:
+        output["pending"] = failed
+    return output
 
 
 def main():
@@ -156,73 +204,38 @@ def main():
     current_videos = current["videos"]
     alternate_ids = alternate_video_ids(sessions)
 
-    print("현재 상태 (치지직 %d개 방송)" % len(sessions))
-    worst = 99.0
-    for s in sessions:
-        entry = current_sessions.get(s["date"]) or {}
-        text, left = describe(entry.get("url"))
-        worst = min(worst, left)
-        print("  %s  %s" % (s["date"], text))
-    for video_id in alternate_ids:
-        entry = current_videos.get(video_id) or {}
-        text, left = describe(entry.get("url"))
-        worst = min(worst, left)
-        print("  보조 원본 %s  %s" % (video_id, text))
-
-    if args.check:
+    entries = list(current_sessions.values()) + list(current_videos.values())
+    now = int(time.time())
+    minimum = min((expires_at(e.get("url")) for e in entries), default=0)
+    known = set(current_sessions) | {g.get("date") for g in current.get("gone", [])}
+    known_videos = set(current_videos) | {g.get("video_id") for g in current.get("gone", [])}
+    incomplete = (current.get("pending") or set(alternate_ids) - known_videos
+                  or any(s["date"] not in known for s in sessions))
+    print("치지직 방송 %d개 · 주소 %d개 · 최소 잔여 %.1f시간" %
+          (len(sessions), len(entries), max(0, minimum - now) / 3600))
+    if args.check or (not args.force and not incomplete and minimum > now + RENEW_BELOW_HOURS * 3600):
         return
-    if worst > RENEW_BELOW_HOURS and not args.force:
-        print("\n아직 %.1f시간 남아 갱신하지 않았습니다 (기준 %.0f시간)." % (worst, RENEW_BELOW_HOURS))
-        return
-
-    print("\n주소를 다시 받는 중…")
-    fresh, fresh_videos, failed, gone = {}, {}, 0, []
-    for s in sessions:
-        url, why = chzzk_hls(s["video_id"])
-        if not url:
-            if why == "gone":
-                # 사라진 영상은 기존 주소를 남겨 둘 이유가 없다 — 눌러도 죽은 페이지다.
-                gone.append({"date": s["date"], "video_id": s["video_id"]})
-                continue
-            failed += 1
-            keep = current_sessions.get(s["date"])
-            if keep:
-                fresh[s["date"]] = keep       # 일시적 실패면 기존 값을 지우지 않는다
-            continue
-        fresh[s["date"]] = {"url": url, "exp": expires_at(url)}
-        text, _ = describe(url)
-        print("  %s  %s" % (s["date"], text))
-
-    for video_id in alternate_ids:
-        url, why = chzzk_hls(video_id)
-        if not url:
-            if why == "gone":
-                gone.append({"video_id": video_id})
-                continue
-            failed += 1
-            keep = current_videos.get(video_id)
-            if keep:
-                fresh_videos[video_id] = keep
-            continue
-        fresh_videos[video_id] = {"url": url, "exp": expires_at(url)}
-        text, _ = describe(url)
-        print("  보조 원본 %s  %s" % (video_id, text))
-
-    if not fresh:
-        raise SystemExit("한 건도 받지 못했습니다. 기존 파일을 그대로 둡니다.")
-
+    payload = refresh(sessions, alternate_ids, current, chzzk_hls, now)
+    payload["generated_at"] = int(time.time())
+    failed = len(payload.get("pending", []))
+    for section in ("sessions", "videos"):
+        for key, entry in list(payload[section].items()):
+            if entry["exp"] <= payload["generated_at"]:
+                del payload[section][key]
+    if not payload["sessions"]:
+        raise RuntimeError("유효한 주소가 없어 기존 파일을 보존합니다.")
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps(
-        {"generated_at": int(time.time()), "sessions": fresh,
-         "videos": fresh_videos, "gone": gone},
-        ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-
-    left = min((describe(v["url"])[1] for v in fresh.values()), default=0.0)
-    print("\n%s 갱신 · %d개 방송%s" % (OUT.name, len(fresh),
-                                    (" · 실패 %d개" % failed) if failed else ""))
-    print("만료까지 %.0f시간 — 12시간 주기면 %.0f시간 여유입니다." % (left, max(0.0, left - 12)))
+    temp = OUT.with_suffix(OUT.suffix + ".tmp")
+    temp.write_text(json.dumps(payload, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
+    temp.replace(OUT)
+    print("hls.json 갱신 · 방송 %d개 · 보조 %d개 · 재시도 필요 %d개" %
+          (len(payload["sessions"]), len(payload["videos"]), failed))
     if failed:
-        sys.exit(1)
+        if os.environ.get("GITHUB_OUTPUT"):
+            with open(os.environ["GITHUB_OUTPUT"], "a", encoding="utf-8") as output:
+                print("pending=%d" % failed, file=output)
+        else:
+            raise SystemExit(1)
 
 
 if __name__ == "__main__":
