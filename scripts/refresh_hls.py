@@ -157,6 +157,7 @@ def refresh(sessions, alternate_ids, current, lookup, now):
     output = {"sessions": {}, "videos": {}, "gone": []}
     failed = []
     renewed = 0
+    confirmed_gone = 0
     for section, key, video_id in targets:
         if not video_id.isdigit():
             raise ValueError("invalid CHZZK video ID")
@@ -166,6 +167,8 @@ def refresh(sessions, alternate_ids, current, lookup, now):
         if why != "gone" and not usable(url, now + RENEW_BELOW_HOURS * 3600):
             time.sleep(1)
             url, why = lookup(video_id)
+        if why == "gone":
+            confirmed_gone += 1
         if why == "gone" or (not usable(url, now) and (date, video_id) in previous_gone):
             output["gone"].append({"video_id": video_id, **({"date": date} if date else {})})
             continue
@@ -179,6 +182,8 @@ def refresh(sessions, alternate_ids, current, lookup, now):
             url = old_url
         if usable(url, now):
             output[section][key] = {"url": url, "exp": expires_at(url)}
+    if targets and confirmed_gone == len(targets):
+        return output
     if not renewed or not output["sessions"]:
         raise RuntimeError("갱신 가능한 방송이 없어 기존 파일을 보존합니다.")
     if failed:
@@ -216,13 +221,17 @@ def main():
     if args.check or (not args.force and not incomplete and minimum > now + RENEW_BELOW_HOURS * 3600):
         return
     payload = refresh(sessions, alternate_ids, current, chzzk_hls, now)
+    no_targets = not payload["sessions"]
+    if no_targets and payload == {key: value for key, value in current.items() if key != "generated_at"}:
+        print("모든 치지직 영상이 404입니다. 갱신할 주소가 없습니다.")
+        return
     payload["generated_at"] = int(time.time())
     failed = len(payload.get("pending", []))
     for section in ("sessions", "videos"):
         for key, entry in list(payload[section].items()):
             if entry["exp"] <= payload["generated_at"]:
                 del payload[section][key]
-    if not payload["sessions"]:
+    if not no_targets and not payload["sessions"]:
         raise RuntimeError("유효한 주소가 없어 기존 파일을 보존합니다.")
     OUT.parent.mkdir(parents=True, exist_ok=True)
     temp = OUT.with_suffix(OUT.suffix + ".tmp")

@@ -70,9 +70,36 @@ class Renewal(unittest.TestCase):
             h.refresh([ROWS[0], ROWS[0]], [], {}, Mock(), NOW)
 
     def test_total_failure_never_changes_prior_file(self, _):
-        for answer in (FAIL, GONE):
+        for answers in ([FAIL, FAIL, FAIL, FAIL], [GONE, FAIL, FAIL]):
             with self.assertRaises(RuntimeError):
-                h.refresh(ROWS, [], {"sessions": {D2: link(7)}}, Mock(return_value=answer), NOW)
+                h.refresh(ROWS, [], {"sessions": {D2: link(7)}}, Mock(side_effect=answers), NOW)
+
+    def test_all_targets_404_publishes_gone_once(self, _):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            (folder / "sessions.json").write_text(json.dumps(ROWS), encoding="utf-8")
+            path = folder / "hls.json"
+            path.write_text(json.dumps({"sessions": {D2: link(6)}}), encoding="utf-8")
+            args = ["refresh_hls.py", "--force"]
+            with patch.object(h, "DATA", folder), patch.object(h, "OUT", path), \
+                    patch.object(sys, "argv", args), patch.object(h, "alternate_video_ids", return_value=["103"]), \
+                    patch.object(h, "chzzk_hls", return_value=GONE) as lookup:
+                with patch.object(h.time, "time", return_value=NOW):
+                    h.main()
+                first = path.read_bytes()
+                self.assertEqual(json.loads(first), {
+                    "sessions": {}, "videos": {}, "generated_at": NOW,
+                    "gone": [{"date": D1, "video_id": "101"}, {"date": D2, "video_id": "102"},
+                             {"video_id": "103"}],
+                })
+                with patch.object(h.time, "time", return_value=NOW + 4 * 3600):
+                    h.main()
+                self.assertEqual(path.read_bytes(), first)
+                self.assertEqual(lookup.call_count, 6)
+                lookup.side_effect = [GONE, GONE, FAIL, FAIL]
+                with self.assertRaises(RuntimeError):
+                    h.main()
+                self.assertEqual(path.read_bytes(), first)
 
     def test_cli_commits_healthy_entries_before_reporting_partial_failure(self, _):
         with tempfile.TemporaryDirectory() as tmp:
