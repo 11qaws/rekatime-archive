@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-23T22:19:57.984800+00:00",
- "source_revision": "c0fb6db6fb0a5cf3",
+ "generated_at": "2026-12-24T02:25:10.937393+00:00",
+ "source_revision": "9c7b4aad6282f983",
  "annotation_revision": "e600bff17d161753",
  "main": {
   "book": [
@@ -11833,7 +11833,7 @@
     "k": [
      "하츠네 미쿠"
     ],
-    "n": 12,
+    "n": 13,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -12648,6 +12648,30 @@
     ],
     "takes": [
      {
+      "session_id": "chzzk-16815161",
+      "perf_id": "chzzk:16815161#11661",
+      "song_num": 1,
+      "date": "2026-12-23",
+      "start_time": "03:14:21",
+      "s": 11661,
+      "duration": 308.5,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/16815161?currentTime=11660",
+      "embed": "https://chzzk.naver.com/video/16815161?currentTime=11660",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-16815161-11661.webp"
+     },
+     {
       "session_id": "chzzk-16467608",
       "perf_id": "chzzk:16467608#1935",
       "song_num": null,
@@ -12936,10 +12960,10 @@
       "thumb": "chzzk-14411850-3923.webp"
      }
     ],
-    "session_count": 12,
+    "session_count": 13,
     "first_date": "2026-07-28",
-    "last_date": "2026-12-02",
-    "duration": 292.0
+    "last_date": "2026-12-23",
+    "duration": 293.3
    },
    {
     "song_id": "YaFlCc7U1QOzHEgUnPRq",
@@ -52101,23 +52125,55 @@
    }
   ],
   "meta": {
-   "sessions": 47,
+   "sessions": 48,
    "date_first": "2026-07-04",
-   "date_last": "2026-12-08",
+   "date_last": "2026-12-23",
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "c0fb6db6fb0a5cf3",
+   "source_revision": "9c7b4aad6282f983",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-23T22:19:57.984800+00:00",
-   "performances": 1293,
+   "generated_at": "2026-12-24T02:25:10.937393+00:00",
+   "performances": 1294,
    "songs": 1043,
    "articles": 21,
    "articles_enabled": true,
-   "thumbnails": 1293
+   "thumbnails": 1294
   },
   "sessions": [
+   {
+    "session_id": "chzzk-16815161",
+    "video_id": "16815161",
+    "date": "2026-12-23",
+    "platform": "chzzk",
+    "title": "🍋예에? 어재 들어온 뮤크타애서 제가 컨서트를 나가라구야?🍋",
+    "song_count": 1,
+    "url": "https://chzzk.naver.com/video/16815161",
+    "youtube_url": "",
+    "duration": 21346.0,
+    "hls": "",
+    "hls_exp": 0,
+    "gone": false,
+    "blocks": [
+     {
+      "perf_id": "chzzk:16815161#11661",
+      "song_id": "yns1rwZPYRmnCpl1GxXh",
+      "t": "새벽과 반딧불이",
+      "a": "n-buna",
+      "g": "VOCALOID",
+      "s": 11661,
+      "d": 308,
+      "u": "https://chzzk.naver.com/video/16815161?currentTime=11660",
+      "thumb": "chzzk-16815161-11661.webp",
+      "performance_type": "vocal",
+      "improvised": false,
+      "embed_kind": "chzzk",
+      "youtube_url": "",
+      "youtube_offset_seconds": 0.0
+     }
+    ]
+   },
    {
     "session_id": "chzzk-16567353",
     "video_id": "16567353",
@@ -77227,8 +77283,8 @@
     "embed": "https://chzzk.naver.com/video/14411850?currentTime=3922",
     "embed_kind": "chzzk",
     "thumb": "chzzk-14411850-3923.webp",
-    "session_count": 12,
-    "take_count": 12,
+    "session_count": 13,
+    "take_count": 13,
     "is_first": true,
     "gap_days": null,
     "is_retry": false
@@ -78417,8 +78473,8 @@
     "embed": "https://www.youtube.com/embed/ZFMg5irJJU8?start=6197",
     "embed_kind": "youtube",
     "thumb": "youtube-ZFMg5irJJU8-6197.webp",
-    "session_count": 12,
-    "take_count": 12,
+    "session_count": 13,
+    "take_count": 13,
     "is_first": false,
     "gap_days": 1,
     "is_retry": false
@@ -82827,8 +82883,8 @@
     "embed": "https://chzzk.naver.com/video/14524675?currentTime=20211",
     "embed_kind": "chzzk",
     "thumb": "chzzk-14524675-20211.webp",
-    "session_count": 12,
-    "take_count": 12,
+    "session_count": 13,
+    "take_count": 13,
     "is_first": false,
     "gap_days": 6,
     "is_retry": false
@@ -84367,8 +84423,8 @@
     "embed": "https://chzzk.naver.com/video/14575080?currentTime=13696",
     "embed_kind": "chzzk",
     "thumb": "chzzk-14575080-13696.webp",
-    "session_count": 12,
-    "take_count": 12,
+    "session_count": 13,
+    "take_count": 13,
     "is_first": false,
     "gap_days": 3,
     "is_retry": false
@@ -88742,8 +88798,8 @@
     "embed": "https://www.youtube.com/embed/bUH3GDvbGWY?start=12711",
     "embed_kind": "youtube",
     "thumb": "chzzk-14693102-12716.webp",
-    "session_count": 12,
-    "take_count": 12,
+    "session_count": 13,
+    "take_count": 13,
     "is_first": false,
     "gap_days": 7,
     "is_retry": false
@@ -91927,8 +91983,8 @@
     "embed": "https://www.youtube.com/embed/uOxdIC2jryM?start=4721",
     "embed_kind": "youtube",
     "thumb": "chzzk-14953860-4726.webp",
-    "session_count": 12,
-    "take_count": 12,
+    "session_count": 13,
+    "take_count": 13,
     "is_first": false,
     "gap_days": 16,
     "is_retry": false
@@ -94587,8 +94643,8 @@
     "embed": "https://www.youtube.com/embed/GVM_pfr3cQ0?start=17825",
     "embed_kind": "youtube",
     "thumb": "chzzk-15069207-17828.webp",
-    "session_count": 12,
-    "take_count": 12,
+    "session_count": 13,
+    "take_count": 13,
     "is_first": false,
     "gap_days": 7,
     "is_retry": false
@@ -95042,8 +95098,8 @@
     "embed": "https://www.youtube.com/embed/IYC2d0VZnRU?start=15407",
     "embed_kind": "youtube",
     "thumb": "chzzk-15084319-15412.webp",
-    "session_count": 12,
-    "take_count": 12,
+    "session_count": 13,
+    "take_count": 13,
     "is_first": false,
     "gap_days": 1,
     "is_retry": false
@@ -98332,8 +98388,8 @@
     "embed": "https://www.youtube.com/embed/FdfKDsJQFYg?start=7781",
     "embed_kind": "youtube",
     "thumb": "chzzk-15691598-7786.webp",
-    "session_count": 12,
-    "take_count": 12,
+    "session_count": 13,
+    "take_count": 13,
     "is_first": false,
     "gap_days": 38,
     "is_retry": false
@@ -109567,8 +109623,8 @@
     "embed": "https://www.youtube.com/embed/lFGqJ4we-rI?start=33128",
     "embed_kind": "youtube",
     "thumb": "chzzk-16315070-33131.webp",
-    "session_count": 12,
-    "take_count": 12,
+    "session_count": 13,
+    "take_count": 13,
     "is_first": false,
     "gap_days": 38,
     "is_retry": false
@@ -112017,8 +112073,8 @@
     "embed": "https://www.youtube.com/embed/PiN_61Mumyk?start=1763",
     "embed_kind": "youtube",
     "thumb": "chzzk-16451052-1767.webp",
-    "session_count": 12,
-    "take_count": 12,
+    "session_count": 13,
+    "take_count": 13,
     "is_first": false,
     "gap_days": 9,
     "is_retry": false
@@ -114607,8 +114663,8 @@
     "embed": "https://www.youtube.com/embed/-vfM59hu5eU?start=1932",
     "embed_kind": "youtube",
     "thumb": "chzzk-16467608-1935.webp",
-    "session_count": 12,
-    "take_count": 12,
+    "session_count": 13,
+    "take_count": 13,
     "is_first": false,
     "gap_days": 1,
     "is_retry": false
@@ -118882,6 +118938,41 @@
     "is_first": true,
     "gap_days": null,
     "is_retry": false
+   },
+   {
+    "perf_id": "chzzk:16815161#11661",
+    "session_id": "chzzk-16815161",
+    "song_num": 1,
+    "title": "새벽과 반딧불이",
+    "artist": "n-buna",
+    "genre": "VOCALOID",
+    "song_id": "yns1rwZPYRmnCpl1GxXh",
+    "performance_type": "vocal",
+    "improvised": false,
+    "date": "2026-12-23",
+    "start_time": "03:14:21",
+    "song_start": 11660.7,
+    "duration": 308.5,
+    "url": "https://chzzk.naver.com/video/16815161?currentTime=11660",
+    "youtube_url": "",
+    "youtube_offset_seconds": 0.0,
+    "youtube_offset_source": "",
+    "youtube_offset_score": null,
+    "youtube_offset_coverage_ratio": null,
+    "youtube_offset_chzzk_anchor": null,
+    "youtube_offset_timebase": "",
+    "youtube_offset_anchor_count": null,
+    "youtube_offset_anchor_spread_seconds": null,
+    "youtube_offset_min_score": null,
+    "seek_reliable": true,
+    "embed": "https://chzzk.naver.com/video/16815161?currentTime=11660",
+    "embed_kind": "chzzk",
+    "thumb": "chzzk-16815161-11661.webp",
+    "session_count": 13,
+    "take_count": 13,
+    "is_first": false,
+    "gap_days": 21,
+    "is_retry": false
    }
   ],
   "thumbs": {
@@ -120177,7 +120268,8 @@
    "chzzk-16567353-3893.webp": "thumbs/chzzk-16567353-3893.webp",
    "chzzk-16567353-5754.webp": "thumbs/chzzk-16567353-5754.webp",
    "chzzk-16567353-1242.webp": "thumbs/chzzk-16567353-1242.webp",
-   "chzzk-16567353-2833.webp": "thumbs/chzzk-16567353-2833.webp"
+   "chzzk-16567353-2833.webp": "thumbs/chzzk-16567353-2833.webp",
+   "chzzk-16815161-11661.webp": "thumbs/chzzk-16815161-11661.webp"
   },
   "placeholder": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='180'><rect width='320' height='180' fill='%231D2024'/></svg>",
   "articles": {
@@ -133546,7 +133638,7 @@
     "k": [
      "하츠네 미쿠"
     ],
-    "n": 12,
+    "n": 13,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -133832,36 +133924,36 @@
    }
   ],
   "meta": {
-   "sessions": 47,
+   "sessions": 48,
    "date_first": "2026-07-04",
-   "date_last": "2026-12-08",
+   "date_last": "2026-12-23",
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "c0fb6db6fb0a5cf3",
+   "source_revision": "9c7b4aad6282f983",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-23T22:19:57.984800+00:00",
-   "performances": 1293,
+   "generated_at": "2026-12-24T02:25:10.937393+00:00",
+   "performances": 1294,
    "songs": 1043,
    "articles": 21,
    "articles_enabled": true,
-   "thumbnails": 1293
+   "thumbnails": 1294
   }
  },
  "stats": {
   "overview": {
-   "sessions": 47,
+   "sessions": 48,
    "date_first": "2026-07-04",
-   "date_last": "2026-12-08",
-   "broadcast_hours": 370.6,
-   "performances": 1287,
+   "date_last": "2026-12-23",
+   "broadcast_hours": 376.6,
+   "performances": 1288,
    "performances_excluded": 6,
    "unique_songs": 605,
    "catalog_songs": 1028,
    "coverage": 0.5885,
-   "sing_hours": 77.9,
-   "avg_song_seconds": 218.0,
+   "sing_hours": 78.0,
+   "avg_song_seconds": 218.1,
    "unknown_titles": 6,
    "unmeasured_count": 0
   },
@@ -133881,8 +133973,8 @@
     "color": "#00ffa3",
     "catalog_count": 507,
     "catalog_share": 0.4932,
-    "performed_count": 513,
-    "performed_share": 0.3986,
+    "performed_count": 514,
+    "performed_share": 0.3991,
     "unique_songs": 263,
     "coverage": 0.5187
    },
@@ -133892,7 +133984,7 @@
     "catalog_count": 291,
     "catalog_share": 0.2831,
     "performed_count": 473,
-    "performed_share": 0.3675,
+    "performed_share": 0.3672,
     "unique_songs": 198,
     "coverage": 0.6804
    },
@@ -133902,7 +133994,7 @@
     "catalog_count": 146,
     "catalog_share": 0.142,
     "performed_count": 156,
-    "performed_share": 0.1212,
+    "performed_share": 0.1211,
     "unique_songs": 76,
     "coverage": 0.5205
    },
@@ -133912,7 +134004,7 @@
     "catalog_count": 62,
     "catalog_share": 0.0603,
     "performed_count": 93,
-    "performed_share": 0.0723,
+    "performed_share": 0.0722,
     "unique_songs": 40,
     "coverage": 0.6452
    },
@@ -134150,10 +134242,10 @@
     "tags": [
      "하츠네 미쿠"
     ],
-    "count": 12,
+    "count": 13,
     "first_date": "2026-07-28",
-    "last_date": "2026-12-02",
-    "avg_duration": 292.0,
+    "last_date": "2026-12-23",
+    "avg_duration": 293.3,
     "performances": [
      {
       "perf_id": "chzzk:14411850#3923",
@@ -134262,6 +134354,15 @@
       "url": "https://youtu.be/-vfM59hu5eU?t=1932",
       "duration": 312.7,
       "confidence": "reference"
+     },
+     {
+      "perf_id": "chzzk:16815161#11661",
+      "session_id": "chzzk-16815161",
+      "date": "2026-12-23",
+      "start_time": "03:14:21",
+      "url": "https://chzzk.naver.com/video/16815161?currentTime=11660",
+      "duration": 308.5,
+      "confidence": "high"
      }
     ]
    },
@@ -167974,6 +168075,31 @@
     ],
     "session_id": "chzzk-16567353",
     "unmeasured_count": 0
+   },
+   {
+    "date": "2026-12-23",
+    "platform": "chzzk",
+    "title": "🍋예에? 어재 들어온 뮤크타애서 제가 컨서트를 나가라구야?🍋",
+    "url": "https://chzzk.naver.com/video/16815161",
+    "song_count": 1,
+    "unmatched": 0,
+    "hours": 5.9,
+    "secs": 21346,
+    "sing_ratio": 0.014,
+    "setlist": [
+     {
+      "t": "새벽과 반딧불이",
+      "a": "n-buna",
+      "s": "03:14:21",
+      "u": "https://chzzk.naver.com/video/16815161?currentTime=11660",
+      "x": false,
+      "id": "yns1rwZPYRmnCpl1GxXh",
+      "g": "VOCALOID",
+      "d": 308
+     }
+    ],
+    "session_id": "chzzk-16815161",
+    "unmeasured_count": 0
    }
   ],
   "unknowns": [
@@ -168023,16 +168149,16 @@
   "meta": {
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "c0fb6db6fb0a5cf3",
+   "source_revision": "9c7b4aad6282f983",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-23T22:19:57.984800+00:00",
-   "sessions": 47,
-   "performances": 1293,
-   "songs": 1035,
+   "generated_at": "2026-12-24T02:25:10.937393+00:00",
+   "sessions": 48,
+   "performances": 1294,
+   "songs": 1037,
    "articles": 21,
    "articles_enabled": true,
-   "thumbnails": 1293
+   "thumbnails": 1294
   }
  }
 }
