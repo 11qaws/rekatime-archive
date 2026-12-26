@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T01:11:31.268523+00:00",
- "source_revision": "92b0f52335fdcbc5",
+ "generated_at": "2026-12-26T01:21:57.843120+00:00",
+ "source_revision": "ee50957a9a7c36ea",
  "annotation_revision": "e600bff17d161753",
  "main": {
   "book": [
@@ -52857,10 +52857,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "92b0f52335fdcbc5",
+   "source_revision": "ee50957a9a7c36ea",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-26T01:11:31.268523+00:00",
+   "generated_at": "2026-12-26T01:21:57.843120+00:00",
    "performances": 1315,
    "songs": 1045,
    "articles": 21,
@@ -123644,8 +123644,36 @@
     "publication_status": "publication-ready",
     "privacy": "passed",
     "kicker": "2026-12-25 · 방송 뉴스",
-    "headline": "크리스마스 메들리에서 다시 튼 ‘잼민레카’ 녹음 두 편",
+    "headline": "성탄 인사에 크툴루까지…유레카의 기묘한 크리스마스",
     "sections": [
+     {
+      "id": "chzzk-16856404-christmas-medley-setlist",
+      "type": "크리스마스 메들리 선곡",
+      "title": "성탄 인사에 크툴루까지…유레카의 기묘한 크리스마스",
+      "summary": "유레카가 12월 25일 치지직 크리스마스 방송에서 21곡을 불렀다. 초반에는 익숙한 영어 캐럴을 잇달아 불렀고, 노래 코너의 끝에는 크툴루 신화를 소재로 한 캐럴과 후지와라 하가네의 〈뉴 지배자의 캐롤〉을 배치했다.\n\n첫 곡 〈여기는 리얼충박멸위원회입니다〉에 이어 〈God Rest Ye Merry Gentlemen〉, 〈We Wish You a Merry Christmas〉, 〈Let It Snow! Let It Snow! Let It Snow!〉가 차례로 나왔다. 이후 영화 《크리스마스 악몽》 속 악당의 노래 〈Oogie Boogie’s Song〉으로 분위기가 바뀌었다. 중반에는 Neru의 〈뒈져버리자〉와 〈병명은 사랑이었다〉가 연달아 이어졌다.\n\n캐럴은 마지막 두 곡에서 다시 등장했다. 먼저 부른 〈구 지배자의 캐롤〉은 〈Carol of the Bells〉에 크툴루 신화의 공포를 덧입힌 패러디다. 3분 40초 뒤 〈뉴 지배자의 캐롤〉이 이어지면서 이날 노래 코너는 ‘지배자’라는 이름을 나눠 가진 두 곡으로 막을 내렸다.",
+      "image": "thumbs/chzzk-16856404-5415.webp",
+      "hero": {
+       "title": "〈We Wish You a Merry Christmas〉",
+       "at": 5415
+      },
+      "moments": [
+       {
+        "title": "〈God Rest Ye Merry Gentlemen〉",
+        "at": 5127,
+        "label": "초반 캐럴 세 곡"
+       },
+       {
+        "title": "〈Oogie Boogie’s Song〉",
+        "at": 6076,
+        "label": "크리스마스 악몽"
+       },
+       {
+        "title": "〈구 지배자의 캐롤〉과 〈뉴 지배자의 캐롤〉",
+        "at": 14501,
+        "label": "마지막 두 캐럴"
+       }
+      ]
+     },
      {
       "id": "chzzk-16856404-old-recordings",
       "type": "예전 녹음 다시 듣기",
@@ -135800,10 +135828,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "92b0f52335fdcbc5",
+   "source_revision": "ee50957a9a7c36ea",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-26T01:11:31.268523+00:00",
+   "generated_at": "2026-12-26T01:21:57.843120+00:00",
    "performances": 1315,
    "songs": 1045,
    "articles": 21,
@@ -170643,10 +170671,10 @@
   "meta": {
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "92b0f52335fdcbc5",
+   "source_revision": "ee50957a9a7c36ea",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-26T01:11:31.268523+00:00",
+   "generated_at": "2026-12-26T01:21:57.843120+00:00",
    "sessions": 49,
    "performances": 1315,
    "songs": 1039,
