@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-25T03:53:57.333198+00:00",
- "source_revision": "4dbb12a77087388a",
+ "generated_at": "2026-12-26T00:49:47.615408+00:00",
+ "source_revision": "07d60a7bdf1a5fb9",
  "annotation_revision": "e600bff17d161753",
  "main": {
   "book": [
@@ -1962,7 +1962,7 @@
      "에빌리오스",
      "카가미네 렌"
     ],
-    "n": 0,
+    "n": 1,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -2352,7 +2352,7 @@
      "카가미네 린",
      "카가미네 렌"
     ],
-    "n": 0,
+    "n": 1,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -2549,7 +2549,7 @@
      "Disney",
      "할로윈"
     ],
-    "n": 1,
+    "n": 2,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -2970,7 +2970,7 @@
     "k": [
      "Fukase"
     ],
-    "n": 0,
+    "n": 1,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -3338,7 +3338,7 @@
     "k": [
      "하츠네 미쿠"
     ],
-    "n": 0,
+    "n": 1,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -3372,7 +3372,7 @@
     "k": [
      "Chistmas"
     ],
-    "n": 0,
+    "n": 1,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -3441,7 +3441,7 @@
     "k": [
      "Dex"
     ],
-    "n": 0,
+    "n": 1,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -3578,7 +3578,7 @@
     "k": [
      "하츠네 미쿠"
     ],
-    "n": 0,
+    "n": 1,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -4510,7 +4510,7 @@
      "사토이시 유카",
      "할로윈"
     ],
-    "n": 1,
+    "n": 2,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -4879,7 +4879,7 @@
     "k": [
      "카가미네 린"
     ],
-    "n": 0,
+    "n": 1,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -5891,7 +5891,7 @@
     "a": "M!LK",
     "g": "J-POP/애니",
     "k": [],
-    "n": 1,
+    "n": 2,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -7437,7 +7437,7 @@
      "카가미네 렌",
      "카가미네 린"
     ],
-    "n": 2,
+    "n": 3,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -7531,7 +7531,7 @@
     "k": [
      "카가미네 렌"
     ],
-    "n": 0,
+    "n": 1,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -8683,7 +8683,7 @@
     "k": [
      "할로윈"
     ],
-    "n": 2,
+    "n": 3,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -8732,7 +8732,7 @@
     "k": [
      "카가미네 린"
     ],
-    "n": 7,
+    "n": 8,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -9324,7 +9324,7 @@
     "k": [
      "오소마츠상"
     ],
-    "n": 1,
+    "n": 2,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -9858,7 +9858,7 @@
      "VY1",
      "포요로이드"
     ],
-    "n": 0,
+    "n": 1,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -9927,7 +9927,7 @@
     "k": [
      "아마츠키"
     ],
-    "n": 0,
+    "n": 1,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -11611,7 +11611,7 @@
     "k": [
      "하츠네 미쿠"
     ],
-    "n": 0,
+    "n": 1,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -15039,6 +15039,213 @@
     "duration": 125.5
    },
    {
+    "song_id": "kIelvPoIRED1HqH6Y4Q1",
+    "title": "로스트 원의 호곡",
+    "artist": "Neru",
+    "genre": "VOCALOID",
+    "tags": [
+     "카가미네 린"
+    ],
+    "takes": [
+     {
+      "session_id": "chzzk-16856404",
+      "perf_id": "chzzk:16856404#13215",
+      "song_num": 17,
+      "date": "2026-12-25",
+      "start_time": "03:40:15",
+      "s": 13215,
+      "duration": 211.6,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=13215",
+      "embed": "https://chzzk.naver.com/video/16856404?currentTime=13215",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-16856404-13215.webp"
+     },
+     {
+      "session_id": "chzzk-16451052",
+      "perf_id": "chzzk:16451052#20152",
+      "song_num": null,
+      "date": "2026-12-01",
+      "start_time": "05:35:52",
+      "s": 20152,
+      "duration": 229.0,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://youtu.be/PiN_61Mumyk?t=20148",
+      "embed": "https://www.youtube.com/embed/PiN_61Mumyk?start=20148",
+      "embed_kind": "youtube",
+      "youtube_offset_seconds": 1.519,
+      "youtube_offset_source": "precise_audio_anchors",
+      "youtube_offset_score": 0.821477,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "youtube_media_minus_chzzk_player",
+      "youtube_offset_anchor_count": 5,
+      "youtube_offset_anchor_spread_seconds": 0.0,
+      "youtube_offset_min_score": 0.795998,
+      "thumb": "chzzk-16451052-20152.webp"
+     },
+     {
+      "session_id": "chzzk-16121644",
+      "perf_id": "chzzk:16121644#28990",
+      "song_num": null,
+      "date": "2026-11-10",
+      "start_time": "08:03:10",
+      "s": 28990,
+      "duration": 242.0,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://youtu.be/A6Yfpw3mUpI?t=28988",
+      "embed": "https://www.youtube.com/embed/A6Yfpw3mUpI?start=28988",
+      "embed_kind": "youtube",
+      "youtube_offset_seconds": 3.46,
+      "youtube_offset_source": "precise_audio_anchors",
+      "youtube_offset_score": 0.976878,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "youtube_media_minus_chzzk_player",
+      "youtube_offset_anchor_count": 5,
+      "youtube_offset_anchor_spread_seconds": 0.0,
+      "youtube_offset_min_score": 0.967651,
+      "thumb": "chzzk-16121644-28990.webp"
+     },
+     {
+      "session_id": "chzzk-15691598",
+      "perf_id": "chzzk:15691598#14968",
+      "song_num": 20,
+      "date": "2026-10-15",
+      "start_time": "04:09:26",
+      "s": 14968,
+      "duration": 233.0,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://youtu.be/FdfKDsJQFYg?t=14963",
+      "embed": "https://www.youtube.com/embed/FdfKDsJQFYg?start=14963",
+      "embed_kind": "youtube",
+      "youtube_offset_seconds": 0.347,
+      "youtube_offset_source": "precise_audio_anchors",
+      "youtube_offset_score": 0.97356,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "youtube_media_minus_broadcast_source_pts",
+      "youtube_offset_anchor_count": 3,
+      "youtube_offset_anchor_spread_seconds": 0.0,
+      "youtube_offset_min_score": 0.970245,
+      "thumb": "chzzk-15691598-14968.webp"
+     },
+     {
+      "session_id": "chzzk-15631910",
+      "perf_id": "chzzk:15631910#23487",
+      "song_num": 31,
+      "date": "2026-10-11",
+      "start_time": "06:31:26",
+      "s": 23487,
+      "duration": 127.2,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://youtu.be/vZ6ClYOvhJs?t=23482",
+      "embed": "https://www.youtube.com/embed/vZ6ClYOvhJs?start=23482",
+      "embed_kind": "youtube",
+      "youtube_offset_seconds": 0.408,
+      "youtube_offset_source": "precise_audio_anchors",
+      "youtube_offset_score": 0.977059,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "youtube_media_minus_broadcast_source_pts",
+      "youtube_offset_anchor_count": 5,
+      "youtube_offset_anchor_spread_seconds": 0.0,
+      "youtube_offset_min_score": 0.958028,
+      "thumb": "chzzk-15631910-23487.webp"
+     },
+     {
+      "session_id": "chzzk-15051325",
+      "perf_id": "chzzk:15051325#15614",
+      "song_num": 18,
+      "date": "2026-09-05",
+      "start_time": "04:20:08",
+      "s": 15614,
+      "duration": 215.4,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://youtu.be/dD6Q0TTXg8s?t=15609",
+      "embed": "https://www.youtube.com/embed/dD6Q0TTXg8s?start=15609",
+      "embed_kind": "youtube",
+      "youtube_offset_seconds": 0.675,
+      "youtube_offset_source": "precise_audio_anchors",
+      "youtube_offset_score": 0.860721,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "youtube_media_minus_broadcast_source_pts",
+      "youtube_offset_anchor_count": 5,
+      "youtube_offset_anchor_spread_seconds": 0.0,
+      "youtube_offset_min_score": 0.846121,
+      "thumb": "chzzk-15051325-15614.webp"
+     },
+     {
+      "session_id": "chzzk-14489268",
+      "perf_id": "chzzk:14489268#12485",
+      "song_num": 13,
+      "date": "2026-08-01",
+      "start_time": "03:28:02",
+      "s": 12485,
+      "duration": 217.48,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/14489268?currentTime=12484",
+      "embed": "https://chzzk.naver.com/video/14489268?currentTime=12484",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-14489268-12485.webp"
+     },
+     {
+      "session_id": "chzzk-14411850",
+      "perf_id": "chzzk:14411850#8150",
+      "song_num": 20,
+      "date": "2026-07-28",
+      "start_time": "02:15:51",
+      "s": 8150,
+      "duration": 212.2,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/14411850?currentTime=8150",
+      "embed": "https://chzzk.naver.com/video/14411850?currentTime=8150",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-14411850-8150.webp"
+     }
+    ],
+    "session_count": 8,
+    "first_date": "2026-07-28",
+    "last_date": "2026-12-25",
+    "duration": 211.0
+   },
+   {
     "song_id": "24D9PDz2zWFn0r9wz0BK",
     "title": "Victim",
     "artist": "Mili",
@@ -15218,189 +15425,6 @@
     "first_date": "2026-08-01",
     "last_date": "2026-11-30",
     "duration": 216.5
-   },
-   {
-    "song_id": "kIelvPoIRED1HqH6Y4Q1",
-    "title": "로스트 원의 호곡",
-    "artist": "Neru",
-    "genre": "VOCALOID",
-    "tags": [
-     "카가미네 린"
-    ],
-    "takes": [
-     {
-      "session_id": "chzzk-16451052",
-      "perf_id": "chzzk:16451052#20152",
-      "song_num": null,
-      "date": "2026-12-01",
-      "start_time": "05:35:52",
-      "s": 20152,
-      "duration": 229.0,
-      "performance_type": "vocal",
-      "improvised": false,
-      "url": "https://youtu.be/PiN_61Mumyk?t=20148",
-      "embed": "https://www.youtube.com/embed/PiN_61Mumyk?start=20148",
-      "embed_kind": "youtube",
-      "youtube_offset_seconds": 1.519,
-      "youtube_offset_source": "precise_audio_anchors",
-      "youtube_offset_score": 0.821477,
-      "youtube_offset_coverage_ratio": null,
-      "youtube_offset_chzzk_anchor": null,
-      "youtube_offset_timebase": "youtube_media_minus_chzzk_player",
-      "youtube_offset_anchor_count": 5,
-      "youtube_offset_anchor_spread_seconds": 0.0,
-      "youtube_offset_min_score": 0.795998,
-      "thumb": "chzzk-16451052-20152.webp"
-     },
-     {
-      "session_id": "chzzk-16121644",
-      "perf_id": "chzzk:16121644#28990",
-      "song_num": null,
-      "date": "2026-11-10",
-      "start_time": "08:03:10",
-      "s": 28990,
-      "duration": 242.0,
-      "performance_type": "vocal",
-      "improvised": false,
-      "url": "https://youtu.be/A6Yfpw3mUpI?t=28988",
-      "embed": "https://www.youtube.com/embed/A6Yfpw3mUpI?start=28988",
-      "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.46,
-      "youtube_offset_source": "precise_audio_anchors",
-      "youtube_offset_score": 0.976878,
-      "youtube_offset_coverage_ratio": null,
-      "youtube_offset_chzzk_anchor": null,
-      "youtube_offset_timebase": "youtube_media_minus_chzzk_player",
-      "youtube_offset_anchor_count": 5,
-      "youtube_offset_anchor_spread_seconds": 0.0,
-      "youtube_offset_min_score": 0.967651,
-      "thumb": "chzzk-16121644-28990.webp"
-     },
-     {
-      "session_id": "chzzk-15691598",
-      "perf_id": "chzzk:15691598#14968",
-      "song_num": 20,
-      "date": "2026-10-15",
-      "start_time": "04:09:26",
-      "s": 14968,
-      "duration": 233.0,
-      "performance_type": "vocal",
-      "improvised": false,
-      "url": "https://youtu.be/FdfKDsJQFYg?t=14963",
-      "embed": "https://www.youtube.com/embed/FdfKDsJQFYg?start=14963",
-      "embed_kind": "youtube",
-      "youtube_offset_seconds": 0.347,
-      "youtube_offset_source": "precise_audio_anchors",
-      "youtube_offset_score": 0.97356,
-      "youtube_offset_coverage_ratio": null,
-      "youtube_offset_chzzk_anchor": null,
-      "youtube_offset_timebase": "youtube_media_minus_broadcast_source_pts",
-      "youtube_offset_anchor_count": 3,
-      "youtube_offset_anchor_spread_seconds": 0.0,
-      "youtube_offset_min_score": 0.970245,
-      "thumb": "chzzk-15691598-14968.webp"
-     },
-     {
-      "session_id": "chzzk-15631910",
-      "perf_id": "chzzk:15631910#23487",
-      "song_num": 31,
-      "date": "2026-10-11",
-      "start_time": "06:31:26",
-      "s": 23487,
-      "duration": 127.2,
-      "performance_type": "vocal",
-      "improvised": false,
-      "url": "https://youtu.be/vZ6ClYOvhJs?t=23482",
-      "embed": "https://www.youtube.com/embed/vZ6ClYOvhJs?start=23482",
-      "embed_kind": "youtube",
-      "youtube_offset_seconds": 0.408,
-      "youtube_offset_source": "precise_audio_anchors",
-      "youtube_offset_score": 0.977059,
-      "youtube_offset_coverage_ratio": null,
-      "youtube_offset_chzzk_anchor": null,
-      "youtube_offset_timebase": "youtube_media_minus_broadcast_source_pts",
-      "youtube_offset_anchor_count": 5,
-      "youtube_offset_anchor_spread_seconds": 0.0,
-      "youtube_offset_min_score": 0.958028,
-      "thumb": "chzzk-15631910-23487.webp"
-     },
-     {
-      "session_id": "chzzk-15051325",
-      "perf_id": "chzzk:15051325#15614",
-      "song_num": 18,
-      "date": "2026-09-05",
-      "start_time": "04:20:08",
-      "s": 15614,
-      "duration": 215.4,
-      "performance_type": "vocal",
-      "improvised": false,
-      "url": "https://youtu.be/dD6Q0TTXg8s?t=15609",
-      "embed": "https://www.youtube.com/embed/dD6Q0TTXg8s?start=15609",
-      "embed_kind": "youtube",
-      "youtube_offset_seconds": 0.675,
-      "youtube_offset_source": "precise_audio_anchors",
-      "youtube_offset_score": 0.860721,
-      "youtube_offset_coverage_ratio": null,
-      "youtube_offset_chzzk_anchor": null,
-      "youtube_offset_timebase": "youtube_media_minus_broadcast_source_pts",
-      "youtube_offset_anchor_count": 5,
-      "youtube_offset_anchor_spread_seconds": 0.0,
-      "youtube_offset_min_score": 0.846121,
-      "thumb": "chzzk-15051325-15614.webp"
-     },
-     {
-      "session_id": "chzzk-14489268",
-      "perf_id": "chzzk:14489268#12485",
-      "song_num": 13,
-      "date": "2026-08-01",
-      "start_time": "03:28:02",
-      "s": 12485,
-      "duration": 217.48,
-      "performance_type": "vocal",
-      "improvised": false,
-      "url": "https://chzzk.naver.com/video/14489268?currentTime=12484",
-      "embed": "https://chzzk.naver.com/video/14489268?currentTime=12484",
-      "embed_kind": "chzzk",
-      "youtube_offset_seconds": 0.0,
-      "youtube_offset_source": "",
-      "youtube_offset_score": null,
-      "youtube_offset_coverage_ratio": null,
-      "youtube_offset_chzzk_anchor": null,
-      "youtube_offset_timebase": "",
-      "youtube_offset_anchor_count": null,
-      "youtube_offset_anchor_spread_seconds": null,
-      "youtube_offset_min_score": null,
-      "thumb": "chzzk-14489268-12485.webp"
-     },
-     {
-      "session_id": "chzzk-14411850",
-      "perf_id": "chzzk:14411850#8150",
-      "song_num": 20,
-      "date": "2026-07-28",
-      "start_time": "02:15:51",
-      "s": 8150,
-      "duration": 212.2,
-      "performance_type": "vocal",
-      "improvised": false,
-      "url": "https://chzzk.naver.com/video/14411850?currentTime=8150",
-      "embed": "https://chzzk.naver.com/video/14411850?currentTime=8150",
-      "embed_kind": "chzzk",
-      "youtube_offset_seconds": 0.0,
-      "youtube_offset_source": "",
-      "youtube_offset_score": null,
-      "youtube_offset_coverage_ratio": null,
-      "youtube_offset_chzzk_anchor": null,
-      "youtube_offset_timebase": "",
-      "youtube_offset_anchor_count": null,
-      "youtube_offset_anchor_spread_seconds": null,
-      "youtube_offset_min_score": null,
-      "thumb": "chzzk-14411850-8150.webp"
-     }
-    ],
-    "session_count": 7,
-    "first_date": "2026-07-28",
-    "last_date": "2026-12-01",
-    "duration": 210.9
    },
    {
     "song_id": "n1fHCWsT5EXxSIHKAAsM",
@@ -30533,6 +30557,181 @@
     "duration": 235.3
    },
    {
+    "song_id": "dxF1NE5RuOFrYtWrZUcm",
+    "title": "병명은 사랑이었다",
+    "artist": "Neru",
+    "genre": "VOCALOID",
+    "tags": [
+     "카가미네 렌",
+     "카가미네 린"
+    ],
+    "takes": [
+     {
+      "session_id": "chzzk-16856404",
+      "perf_id": "chzzk:16856404#7230",
+      "song_num": 9,
+      "date": "2026-12-25",
+      "start_time": "02:00:30",
+      "s": 7230,
+      "duration": 228.65,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=7230",
+      "embed": "https://chzzk.naver.com/video/16856404?currentTime=7230",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-16856404-7230.webp"
+     },
+     {
+      "session_id": "chzzk-14617716",
+      "perf_id": "chzzk:14617716#18002",
+      "song_num": 39,
+      "date": "2026-08-09",
+      "start_time": "05:00:02",
+      "s": 18002,
+      "duration": 260.5,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/14617716?currentTime=18001",
+      "embed": "https://chzzk.naver.com/video/14617716?currentTime=18001",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-14617716-18002.webp"
+     },
+     {
+      "session_id": "chzzk-14575080",
+      "perf_id": "chzzk:14575080#12511",
+      "song_num": 31,
+      "date": "2026-08-07",
+      "start_time": "03:28:31",
+      "s": 12511,
+      "duration": 231.76,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/14575080?currentTime=12511",
+      "embed": "https://chzzk.naver.com/video/14575080?currentTime=12511",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-14575080-12511.webp"
+     }
+    ],
+    "session_count": 3,
+    "first_date": "2026-08-07",
+    "last_date": "2026-12-25",
+    "duration": 240.3
+   },
+   {
+    "song_id": "k51GTGYixHjnocRtyVMw",
+    "title": "구 지배자의 캐롤",
+    "artist": "크툴루",
+    "genre": "J-POP/애니",
+    "tags": [
+     "할로윈"
+    ],
+    "takes": [
+     {
+      "session_id": "chzzk-16856404",
+      "perf_id": "chzzk:16856404#14501",
+      "song_num": 20,
+      "date": "2026-12-25",
+      "start_time": "04:01:41",
+      "s": 14501,
+      "duration": 72.3,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=14501",
+      "embed": "https://chzzk.naver.com/video/16856404?currentTime=14501",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-16856404-14501.webp"
+     },
+     {
+      "session_id": "chzzk-15954222",
+      "perf_id": "chzzk:15954222#7113",
+      "song_num": null,
+      "date": "2026-10-31",
+      "start_time": "01:58:33",
+      "s": 7113,
+      "duration": 102.0,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://youtu.be/by5gO3_jhCM?t=7111",
+      "embed": "https://www.youtube.com/embed/by5gO3_jhCM?start=7111",
+      "embed_kind": "youtube",
+      "youtube_offset_seconds": 3.433,
+      "youtube_offset_source": "precise_audio_anchors",
+      "youtube_offset_score": 0.971326,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "youtube_audio_minus_chzzk_normalized_audio",
+      "youtube_offset_anchor_count": 5,
+      "youtube_offset_anchor_spread_seconds": 1e-06,
+      "youtube_offset_min_score": 0.960636,
+      "thumb": "chzzk-15954222-7113.webp"
+     },
+     {
+      "session_id": "chzzk-15728020",
+      "perf_id": "chzzk:15728020#28614",
+      "song_num": 55,
+      "date": "2026-10-17",
+      "start_time": "07:56:54",
+      "s": 28614,
+      "duration": 70.6,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://youtu.be/vB3isf8kHW0?t=28609",
+      "embed": "https://www.youtube.com/embed/vB3isf8kHW0?start=28609",
+      "embed_kind": "youtube",
+      "youtube_offset_seconds": 0.482,
+      "youtube_offset_source": "precise_audio_anchors",
+      "youtube_offset_score": 0.975992,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "youtube_media_minus_broadcast_source_pts",
+      "youtube_offset_anchor_count": 5,
+      "youtube_offset_anchor_spread_seconds": 0.0,
+      "youtube_offset_min_score": 0.9627,
+      "thumb": "chzzk-15728020-28614.webp"
+     }
+    ],
+    "session_count": 3,
+    "first_date": "2026-10-17",
+    "last_date": "2026-12-25",
+    "duration": 81.6
+   },
+   {
     "song_id": "4FhpW3YP2PQzGXmATCKU",
     "title": "Pretender",
     "artist": "오피셜히게단디즘",
@@ -31607,70 +31806,6 @@
     "first_date": "2026-08-01",
     "last_date": "2026-08-09",
     "duration": 224.0
-   },
-   {
-    "song_id": "dxF1NE5RuOFrYtWrZUcm",
-    "title": "병명은 사랑이었다",
-    "artist": "Neru",
-    "genre": "VOCALOID",
-    "tags": [
-     "카가미네 렌",
-     "카가미네 린"
-    ],
-    "takes": [
-     {
-      "session_id": "chzzk-14617716",
-      "perf_id": "chzzk:14617716#18002",
-      "song_num": 39,
-      "date": "2026-08-09",
-      "start_time": "05:00:02",
-      "s": 18002,
-      "duration": 260.5,
-      "performance_type": "vocal",
-      "improvised": false,
-      "url": "https://chzzk.naver.com/video/14617716?currentTime=18001",
-      "embed": "https://chzzk.naver.com/video/14617716?currentTime=18001",
-      "embed_kind": "chzzk",
-      "youtube_offset_seconds": 0.0,
-      "youtube_offset_source": "",
-      "youtube_offset_score": null,
-      "youtube_offset_coverage_ratio": null,
-      "youtube_offset_chzzk_anchor": null,
-      "youtube_offset_timebase": "",
-      "youtube_offset_anchor_count": null,
-      "youtube_offset_anchor_spread_seconds": null,
-      "youtube_offset_min_score": null,
-      "thumb": "chzzk-14617716-18002.webp"
-     },
-     {
-      "session_id": "chzzk-14575080",
-      "perf_id": "chzzk:14575080#12511",
-      "song_num": 31,
-      "date": "2026-08-07",
-      "start_time": "03:28:31",
-      "s": 12511,
-      "duration": 231.76,
-      "performance_type": "vocal",
-      "improvised": false,
-      "url": "https://chzzk.naver.com/video/14575080?currentTime=12511",
-      "embed": "https://chzzk.naver.com/video/14575080?currentTime=12511",
-      "embed_kind": "chzzk",
-      "youtube_offset_seconds": 0.0,
-      "youtube_offset_source": "",
-      "youtube_offset_score": null,
-      "youtube_offset_coverage_ratio": null,
-      "youtube_offset_chzzk_anchor": null,
-      "youtube_offset_timebase": "",
-      "youtube_offset_anchor_count": null,
-      "youtube_offset_anchor_spread_seconds": null,
-      "youtube_offset_min_score": null,
-      "thumb": "chzzk-14575080-12511.webp"
-     }
-    ],
-    "session_count": 2,
-    "first_date": "2026-08-07",
-    "last_date": "2026-08-09",
-    "duration": 246.1
    },
    {
     "song_id": "vqlykfsilvbtqz6CuwBn",
@@ -33838,69 +33973,6 @@
     "first_date": "2026-10-17",
     "last_date": "2026-10-31",
     "duration": 212.1
-   },
-   {
-    "song_id": "k51GTGYixHjnocRtyVMw",
-    "title": "구 지배자의 캐롤",
-    "artist": "크툴루",
-    "genre": "J-POP/애니",
-    "tags": [
-     "할로윈"
-    ],
-    "takes": [
-     {
-      "session_id": "chzzk-15954222",
-      "perf_id": "chzzk:15954222#7113",
-      "song_num": null,
-      "date": "2026-10-31",
-      "start_time": "01:58:33",
-      "s": 7113,
-      "duration": 102.0,
-      "performance_type": "vocal",
-      "improvised": false,
-      "url": "https://youtu.be/by5gO3_jhCM?t=7111",
-      "embed": "https://www.youtube.com/embed/by5gO3_jhCM?start=7111",
-      "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.433,
-      "youtube_offset_source": "precise_audio_anchors",
-      "youtube_offset_score": 0.971326,
-      "youtube_offset_coverage_ratio": null,
-      "youtube_offset_chzzk_anchor": null,
-      "youtube_offset_timebase": "youtube_audio_minus_chzzk_normalized_audio",
-      "youtube_offset_anchor_count": 5,
-      "youtube_offset_anchor_spread_seconds": 1e-06,
-      "youtube_offset_min_score": 0.960636,
-      "thumb": "chzzk-15954222-7113.webp"
-     },
-     {
-      "session_id": "chzzk-15728020",
-      "perf_id": "chzzk:15728020#28614",
-      "song_num": 55,
-      "date": "2026-10-17",
-      "start_time": "07:56:54",
-      "s": 28614,
-      "duration": 70.6,
-      "performance_type": "vocal",
-      "improvised": false,
-      "url": "https://youtu.be/vB3isf8kHW0?t=28609",
-      "embed": "https://www.youtube.com/embed/vB3isf8kHW0?start=28609",
-      "embed_kind": "youtube",
-      "youtube_offset_seconds": 0.482,
-      "youtube_offset_source": "precise_audio_anchors",
-      "youtube_offset_score": 0.975992,
-      "youtube_offset_coverage_ratio": null,
-      "youtube_offset_chzzk_anchor": null,
-      "youtube_offset_timebase": "youtube_media_minus_broadcast_source_pts",
-      "youtube_offset_anchor_count": 5,
-      "youtube_offset_anchor_spread_seconds": 0.0,
-      "youtube_offset_min_score": 0.9627,
-      "thumb": "chzzk-15728020-28614.webp"
-     }
-    ],
-    "session_count": 2,
-    "first_date": "2026-10-17",
-    "last_date": "2026-10-31",
-    "duration": 86.3
    },
    {
     "song_id": "2A3noQoX9OHRQZl4jIry",
@@ -39495,6 +39567,259 @@
     "first_date": "2026-12-03",
     "last_date": "2026-12-08",
     "duration": 158.6
+   },
+   {
+    "song_id": "WTqJSW8dwJUj1Q8OTKTb",
+    "title": "너무 좋아서 멸망",
+    "artist": "M!LK",
+    "genre": "J-POP/애니",
+    "tags": [],
+    "takes": [
+     {
+      "session_id": "chzzk-16856404",
+      "perf_id": "chzzk:16856404#7616",
+      "song_num": 10,
+      "date": "2026-12-25",
+      "start_time": "02:06:56",
+      "s": 7616,
+      "duration": 206.1,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=7616",
+      "embed": "https://chzzk.naver.com/video/16856404?currentTime=7616",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-16856404-7616.webp"
+     },
+     {
+      "session_id": "chzzk-15728020",
+      "perf_id": "chzzk:15728020#21155",
+      "song_num": 33,
+      "date": "2026-10-17",
+      "start_time": "05:52:34",
+      "s": 21155,
+      "duration": 205.7,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://youtu.be/vB3isf8kHW0?t=21150",
+      "embed": "https://www.youtube.com/embed/vB3isf8kHW0?start=21150",
+      "embed_kind": "youtube",
+      "youtube_offset_seconds": 0.483,
+      "youtube_offset_source": "precise_audio_anchors",
+      "youtube_offset_score": 0.975992,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "youtube_media_minus_broadcast_source_pts",
+      "youtube_offset_anchor_count": 5,
+      "youtube_offset_anchor_spread_seconds": 0.0,
+      "youtube_offset_min_score": 0.9627,
+      "thumb": "chzzk-15728020-21155.webp"
+     }
+    ],
+    "session_count": 2,
+    "first_date": "2026-10-17",
+    "last_date": "2026-12-25",
+    "duration": 205.9
+   },
+   {
+    "song_id": "D8XgYiED6yLgyhbTbNkv",
+    "title": "Oogie Boogie's Song",
+    "artist": "에드 아이보리, 켄 페이지",
+    "genre": "ENGLISH/영어",
+    "tags": [
+     "The Nightmare Before Christmas",
+     "Disney",
+     "할로윈"
+    ],
+    "takes": [
+     {
+      "session_id": "chzzk-16856404",
+      "perf_id": "chzzk:16856404#6076",
+      "song_num": 6,
+      "date": "2026-12-25",
+      "start_time": "01:41:16",
+      "s": 6076,
+      "duration": 194.35,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=6076",
+      "embed": "https://chzzk.naver.com/video/16856404?currentTime=6076",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-16856404-6076.webp"
+     },
+     {
+      "session_id": "chzzk-15954222",
+      "perf_id": "chzzk:15954222#6094",
+      "song_num": null,
+      "date": "2026-10-31",
+      "start_time": "01:41:34",
+      "s": 6094,
+      "duration": 195.6,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://youtu.be/by5gO3_jhCM?t=6092",
+      "embed": "https://www.youtube.com/embed/by5gO3_jhCM?start=6092",
+      "embed_kind": "youtube",
+      "youtube_offset_seconds": 3.433,
+      "youtube_offset_source": "precise_audio_anchors",
+      "youtube_offset_score": 0.971326,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "youtube_audio_minus_chzzk_normalized_audio",
+      "youtube_offset_anchor_count": 5,
+      "youtube_offset_anchor_spread_seconds": 1e-06,
+      "youtube_offset_min_score": 0.960636,
+      "thumb": "chzzk-15954222-6094.webp"
+     }
+    ],
+    "session_count": 2,
+    "first_date": "2026-10-31",
+    "last_date": "2026-12-25",
+    "duration": 195.0
+   },
+   {
+    "song_id": "O5TX9twWKnvy2PglSfMw",
+    "title": "뉴 지배자의 캐롤 🌸🗡️🐙",
+    "artist": "후지와라 하가네",
+    "genre": "VOCALOID",
+    "tags": [
+     "사토이시 유카",
+     "할로윈"
+    ],
+    "takes": [
+     {
+      "session_id": "chzzk-16856404",
+      "perf_id": "chzzk:16856404#14721",
+      "song_num": 21,
+      "date": "2026-12-25",
+      "start_time": "04:05:21",
+      "s": 14721,
+      "duration": 165.8,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=14721",
+      "embed": "https://chzzk.naver.com/video/16856404?currentTime=14721",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-16856404-14721.webp"
+     },
+     {
+      "session_id": "chzzk-15954222",
+      "perf_id": "chzzk:15954222#7399",
+      "song_num": null,
+      "date": "2026-10-31",
+      "start_time": "02:03:19",
+      "s": 7399,
+      "duration": 170.0,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://youtu.be/by5gO3_jhCM?t=7397",
+      "embed": "https://www.youtube.com/embed/by5gO3_jhCM?start=7397",
+      "embed_kind": "youtube",
+      "youtube_offset_seconds": 3.433,
+      "youtube_offset_source": "precise_audio_anchors",
+      "youtube_offset_score": 0.971326,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "youtube_audio_minus_chzzk_normalized_audio",
+      "youtube_offset_anchor_count": 5,
+      "youtube_offset_anchor_spread_seconds": 1e-06,
+      "youtube_offset_min_score": 0.960636,
+      "thumb": "chzzk-15954222-7399.webp"
+     }
+    ],
+    "session_count": 2,
+    "first_date": "2026-10-31",
+    "last_date": "2026-12-25",
+    "duration": 167.9
+   },
+   {
+    "song_id": "mlKX8Z787MiYqtV861Ry",
+    "title": "여기는 리얼충박멸위원회입니다",
+    "artist": "우타타",
+    "genre": "VOCALOID",
+    "tags": [
+     "오소마츠상"
+    ],
+    "takes": [
+     {
+      "session_id": "chzzk-16856404",
+      "perf_id": "chzzk:16856404#4537",
+      "song_num": 1,
+      "date": "2026-12-25",
+      "start_time": "01:15:37",
+      "s": 4537,
+      "duration": 270.4,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=4537",
+      "embed": "https://chzzk.naver.com/video/16856404?currentTime=4537",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-16856404-4537.webp"
+     },
+     {
+      "session_id": "chzzk-15954222",
+      "perf_id": "chzzk:15954222#24762",
+      "song_num": null,
+      "date": "2026-10-31",
+      "start_time": "06:52:42",
+      "s": 24762,
+      "duration": 267.0,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://youtu.be/by5gO3_jhCM?t=24760",
+      "embed": "https://www.youtube.com/embed/by5gO3_jhCM?start=24760",
+      "embed_kind": "youtube",
+      "youtube_offset_seconds": 3.433,
+      "youtube_offset_source": "precise_audio_anchors",
+      "youtube_offset_score": 0.971326,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "youtube_audio_minus_chzzk_normalized_audio",
+      "youtube_offset_anchor_count": 5,
+      "youtube_offset_anchor_spread_seconds": 1e-06,
+      "youtube_offset_min_score": 0.960636,
+      "thumb": "chzzk-15954222-24762.webp"
+     }
+    ],
+    "session_count": 2,
+    "first_date": "2026-10-31",
+    "last_date": "2026-12-25",
+    "duration": 268.7
    },
    {
     "song_id": "special:phantom_of_the_opera",
@@ -46184,43 +46509,6 @@
     "duration": 202.4
    },
    {
-    "song_id": "WTqJSW8dwJUj1Q8OTKTb",
-    "title": "너무 좋아서 멸망",
-    "artist": "M!LK",
-    "genre": "J-POP/애니",
-    "tags": [],
-    "takes": [
-     {
-      "session_id": "chzzk-15728020",
-      "perf_id": "chzzk:15728020#21155",
-      "song_num": 33,
-      "date": "2026-10-17",
-      "start_time": "05:52:34",
-      "s": 21155,
-      "duration": 205.7,
-      "performance_type": "vocal",
-      "improvised": false,
-      "url": "https://youtu.be/vB3isf8kHW0?t=21150",
-      "embed": "https://www.youtube.com/embed/vB3isf8kHW0?start=21150",
-      "embed_kind": "youtube",
-      "youtube_offset_seconds": 0.483,
-      "youtube_offset_source": "precise_audio_anchors",
-      "youtube_offset_score": 0.975992,
-      "youtube_offset_coverage_ratio": null,
-      "youtube_offset_chzzk_anchor": null,
-      "youtube_offset_timebase": "youtube_media_minus_broadcast_source_pts",
-      "youtube_offset_anchor_count": 5,
-      "youtube_offset_anchor_spread_seconds": 0.0,
-      "youtube_offset_min_score": 0.9627,
-      "thumb": "chzzk-15728020-21155.webp"
-     }
-    ],
-    "session_count": 1,
-    "first_date": "2026-10-17",
-    "last_date": "2026-10-17",
-    "duration": 205.7
-   },
-   {
     "song_id": "5XwVwCrugWABc0TTTM3t",
     "title": "네가 있다면",
     "artist": "오노 카츠오",
@@ -46842,47 +47130,6 @@
     "duration": 200.3
    },
    {
-    "song_id": "D8XgYiED6yLgyhbTbNkv",
-    "title": "Oogie Boogie's Song",
-    "artist": "에드 아이보리, 켄 페이지",
-    "genre": "ENGLISH/영어",
-    "tags": [
-     "The Nightmare Before Christmas",
-     "Disney",
-     "할로윈"
-    ],
-    "takes": [
-     {
-      "session_id": "chzzk-15954222",
-      "perf_id": "chzzk:15954222#6094",
-      "song_num": null,
-      "date": "2026-10-31",
-      "start_time": "01:41:34",
-      "s": 6094,
-      "duration": 195.6,
-      "performance_type": "vocal",
-      "improvised": false,
-      "url": "https://youtu.be/by5gO3_jhCM?t=6092",
-      "embed": "https://www.youtube.com/embed/by5gO3_jhCM?start=6092",
-      "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.433,
-      "youtube_offset_source": "precise_audio_anchors",
-      "youtube_offset_score": 0.971326,
-      "youtube_offset_coverage_ratio": null,
-      "youtube_offset_chzzk_anchor": null,
-      "youtube_offset_timebase": "youtube_audio_minus_chzzk_normalized_audio",
-      "youtube_offset_anchor_count": 5,
-      "youtube_offset_anchor_spread_seconds": 1e-06,
-      "youtube_offset_min_score": 0.960636,
-      "thumb": "chzzk-15954222-6094.webp"
-     }
-    ],
-    "session_count": 1,
-    "first_date": "2026-10-31",
-    "last_date": "2026-10-31",
-    "duration": 195.6
-   },
-   {
     "song_id": "R4OBnF4zap3VJ0IVxQTZ",
     "title": "Mrs.Pumpkin의 우스꽝스러운 꿈",
     "artist": "하치",
@@ -46921,46 +47168,6 @@
     "first_date": "2026-10-31",
     "last_date": "2026-10-31",
     "duration": 248.1
-   },
-   {
-    "song_id": "O5TX9twWKnvy2PglSfMw",
-    "title": "뉴 지배자의 캐롤 🌸🗡️🐙",
-    "artist": "후지와라 하가네",
-    "genre": "VOCALOID",
-    "tags": [
-     "사토이시 유카",
-     "할로윈"
-    ],
-    "takes": [
-     {
-      "session_id": "chzzk-15954222",
-      "perf_id": "chzzk:15954222#7399",
-      "song_num": null,
-      "date": "2026-10-31",
-      "start_time": "02:03:19",
-      "s": 7399,
-      "duration": 170.0,
-      "performance_type": "vocal",
-      "improvised": false,
-      "url": "https://youtu.be/by5gO3_jhCM?t=7397",
-      "embed": "https://www.youtube.com/embed/by5gO3_jhCM?start=7397",
-      "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.433,
-      "youtube_offset_source": "precise_audio_anchors",
-      "youtube_offset_score": 0.971326,
-      "youtube_offset_coverage_ratio": null,
-      "youtube_offset_chzzk_anchor": null,
-      "youtube_offset_timebase": "youtube_audio_minus_chzzk_normalized_audio",
-      "youtube_offset_anchor_count": 5,
-      "youtube_offset_anchor_spread_seconds": 1e-06,
-      "youtube_offset_min_score": 0.960636,
-      "thumb": "chzzk-15954222-7399.webp"
-     }
-    ],
-    "session_count": 1,
-    "first_date": "2026-10-31",
-    "last_date": "2026-10-31",
-    "duration": 170.0
    },
    {
     "song_id": "lo638Pri6q0gXS3e8L6T",
@@ -47824,45 +48031,6 @@
     "first_date": "2026-10-31",
     "last_date": "2026-10-31",
     "duration": 159.8
-   },
-   {
-    "song_id": "mlKX8Z787MiYqtV861Ry",
-    "title": "여기는 리얼충박멸위원회입니다",
-    "artist": "우타타",
-    "genre": "VOCALOID",
-    "tags": [
-     "오소마츠상"
-    ],
-    "takes": [
-     {
-      "session_id": "chzzk-15954222",
-      "perf_id": "chzzk:15954222#24762",
-      "song_num": null,
-      "date": "2026-10-31",
-      "start_time": "06:52:42",
-      "s": 24762,
-      "duration": 267.0,
-      "performance_type": "vocal",
-      "improvised": false,
-      "url": "https://youtu.be/by5gO3_jhCM?t=24760",
-      "embed": "https://www.youtube.com/embed/by5gO3_jhCM?start=24760",
-      "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.433,
-      "youtube_offset_source": "precise_audio_anchors",
-      "youtube_offset_score": 0.971326,
-      "youtube_offset_coverage_ratio": null,
-      "youtube_offset_chzzk_anchor": null,
-      "youtube_offset_timebase": "youtube_audio_minus_chzzk_normalized_audio",
-      "youtube_offset_anchor_count": 5,
-      "youtube_offset_anchor_spread_seconds": 1e-06,
-      "youtube_offset_min_score": 0.960636,
-      "thumb": "chzzk-15954222-24762.webp"
-     }
-    ],
-    "session_count": 1,
-    "first_date": "2026-10-31",
-    "last_date": "2026-10-31",
-    "duration": 267.0
    },
    {
     "song_id": "teTTDd4fRIxn0KXtTDHO",
@@ -52112,6 +52280,552 @@
     "first_date": "2026-12-08",
     "last_date": "2026-12-08",
     "duration": 209.4
+   },
+   {
+    "song_id": "IQ8qCPIHhNleFoAbSEou",
+    "title": "GOD REST YE MERRY GENTLEMEN",
+    "artist": "Pentatonix",
+    "genre": "ENGLISH/영어",
+    "tags": [
+     "Chistmas"
+    ],
+    "takes": [
+     {
+      "session_id": "chzzk-16856404",
+      "perf_id": "chzzk:16856404#5127",
+      "song_num": 2,
+      "date": "2026-12-25",
+      "start_time": "01:25:27",
+      "s": 5127,
+      "duration": 146.75,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=5127",
+      "embed": "https://chzzk.naver.com/video/16856404?currentTime=5127",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-16856404-5127.webp"
+     }
+    ],
+    "session_count": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "duration": 146.8
+   },
+   {
+    "song_id": "unknown:We Wish You a Merry Christmas",
+    "title": "We Wish You a Merry Christmas",
+    "artist": "가수 미상",
+    "genre": "OTHERS/기타",
+    "tags": [],
+    "takes": [
+     {
+      "session_id": "chzzk-16856404",
+      "perf_id": "chzzk:16856404#5415",
+      "song_num": 3,
+      "date": "2026-12-25",
+      "start_time": "01:30:15",
+      "s": 5415,
+      "duration": 102.15,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=5415",
+      "embed": "https://chzzk.naver.com/video/16856404?currentTime=5415",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-16856404-5415.webp"
+     }
+    ],
+    "session_count": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "duration": 102.2
+   },
+   {
+    "song_id": "unknown:Let It Snow! Let It Snow! Let It Snow!",
+    "title": "Let It Snow! Let It Snow! Let It Snow!",
+    "artist": "가수 미상",
+    "genre": "OTHERS/기타",
+    "tags": [],
+    "takes": [
+     {
+      "session_id": "chzzk-16856404",
+      "perf_id": "chzzk:16856404#5620",
+      "song_num": 4,
+      "date": "2026-12-25",
+      "start_time": "01:33:40",
+      "s": 5620,
+      "duration": 114.0,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=5620",
+      "embed": "https://chzzk.naver.com/video/16856404?currentTime=5620",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-16856404-5620.webp"
+     }
+    ],
+    "session_count": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "duration": 114.0
+   },
+   {
+    "song_id": "eSERHUkxMyRAEl3xPODN",
+    "title": "누구라도 좋으니까 연애하고 싶어!!",
+    "artist": "탁구소년",
+    "genre": "VOCALOID",
+    "tags": [
+     "카가미네 렌"
+    ],
+    "takes": [
+     {
+      "session_id": "chzzk-16856404",
+      "perf_id": "chzzk:16856404#5860",
+      "song_num": 5,
+      "date": "2026-12-25",
+      "start_time": "01:37:40",
+      "s": 5860,
+      "duration": 64.35,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=5860",
+      "embed": "https://chzzk.naver.com/video/16856404?currentTime=5860",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-16856404-5860.webp"
+     }
+    ],
+    "session_count": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "duration": 64.3
+   },
+   {
+    "song_id": "q7Ycg1Si00llYgkDme6U",
+    "title": "신경써 줘",
+    "artist": "마후마후",
+    "genre": "J-POP/애니",
+    "tags": [
+     "아마츠키"
+    ],
+    "takes": [
+     {
+      "session_id": "chzzk-16856404",
+      "perf_id": "chzzk:16856404#6403",
+      "song_num": 7,
+      "date": "2026-12-25",
+      "start_time": "01:46:44",
+      "s": 6404,
+      "duration": 286.5,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=6404",
+      "embed": "https://chzzk.naver.com/video/16856404?currentTime=6404",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-16856404-6403.webp"
+     }
+    ],
+    "session_count": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "duration": 286.5
+   },
+   {
+    "song_id": "Bzw1hnFaq60vVnbnxHsx",
+    "title": "뒈져버리자",
+    "artist": "Neru",
+    "genre": "VOCALOID",
+    "tags": [
+     "카가미네 린",
+     "카가미네 렌"
+    ],
+    "takes": [
+     {
+      "session_id": "chzzk-16856404",
+      "perf_id": "chzzk:16856404#6859",
+      "song_num": 8,
+      "date": "2026-12-25",
+      "start_time": "01:54:19",
+      "s": 6859,
+      "duration": 201.8,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=6859",
+      "embed": "https://chzzk.naver.com/video/16856404?currentTime=6859",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-16856404-6859.webp"
+     }
+    ],
+    "session_count": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "duration": 201.8
+   },
+   {
+    "song_id": "GDqWXeH8asFRysJ7AyiV",
+    "title": "The Court Jester",
+    "artist": "thquib",
+    "genre": "VOCALOID",
+    "tags": [
+     "Fukase"
+    ],
+    "takes": [
+     {
+      "session_id": "chzzk-16856404",
+      "perf_id": "chzzk:16856404#8699",
+      "song_num": 11,
+      "date": "2026-12-25",
+      "start_time": "02:24:59",
+      "s": 8699,
+      "duration": 342.5,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=8699",
+      "embed": "https://chzzk.naver.com/video/16856404?currentTime=8699",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-16856404-8699.webp"
+     }
+    ],
+    "session_count": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "duration": 342.5
+   },
+   {
+    "song_id": "IwPlrt0XZouV1DmJZhoe",
+    "title": "Honey I'm Home",
+    "artist": "GHOST",
+    "genre": "VOCALOID",
+    "tags": [
+     "Dex"
+    ],
+    "takes": [
+     {
+      "session_id": "chzzk-16856404",
+      "perf_id": "chzzk:16856404#9500",
+      "song_num": 12,
+      "date": "2026-12-25",
+      "start_time": "02:38:20",
+      "s": 9500,
+      "duration": 212.65,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=9500",
+      "embed": "https://chzzk.naver.com/video/16856404?currentTime=9500",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-16856404-9500.webp"
+     }
+    ],
+    "session_count": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "duration": 212.7
+   },
+   {
+    "song_id": "pkDCSr7XNHjrndPj9aaQ",
+    "title": "마음 편히 안락사",
+    "artist": "PEPOYO",
+    "genre": "VOCALOID",
+    "tags": [
+     "하츠네 미쿠",
+     "VY1",
+     "포요로이드"
+    ],
+    "takes": [
+     {
+      "session_id": "chzzk-16856404",
+      "perf_id": "chzzk:16856404#9953",
+      "song_num": 13,
+      "date": "2026-12-25",
+      "start_time": "02:45:53",
+      "s": 9953,
+      "duration": 247.85,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=9953",
+      "embed": "https://chzzk.naver.com/video/16856404?currentTime=9953",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-16856404-9953.webp"
+     }
+    ],
+    "session_count": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "duration": 247.8
+   },
+   {
+    "song_id": "IH1tTLIemVCR854tWcFJ",
+    "title": "이모션을 버려",
+    "artist": "R.I.P",
+    "genre": "VOCALOID",
+    "tags": [
+     "하츠네 미쿠"
+    ],
+    "takes": [
+     {
+      "session_id": "chzzk-16856404",
+      "perf_id": "chzzk:16856404#10418",
+      "song_num": 14,
+      "date": "2026-12-25",
+      "start_time": "02:53:39",
+      "s": 10419,
+      "duration": 283.5,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=10419",
+      "embed": "https://chzzk.naver.com/video/16856404?currentTime=10419",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-16856404-10418.webp"
+     }
+    ],
+    "session_count": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "duration": 283.5
+   },
+   {
+    "song_id": "JVYWRtqDwE5bryID3Zpg",
+    "title": "빛이여",
+    "artist": "키쿠오",
+    "genre": "VOCALOID",
+    "tags": [
+     "하츠네 미쿠"
+    ],
+    "takes": [
+     {
+      "session_id": "chzzk-16856404",
+      "perf_id": "chzzk:16856404#11273",
+      "song_num": 15,
+      "date": "2026-12-25",
+      "start_time": "03:07:53",
+      "s": 11273,
+      "duration": 268.4,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=11273",
+      "embed": "https://chzzk.naver.com/video/16856404?currentTime=11273",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-16856404-11273.webp"
+     }
+    ],
+    "session_count": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "duration": 268.4
+   },
+   {
+    "song_id": "QdSSkRNLRmriMwSyGTqY",
+    "title": "업스트랙 넌센스",
+    "artist": "Neru",
+    "genre": "VOCALOID",
+    "tags": [
+     "카가미네 린"
+    ],
+    "takes": [
+     {
+      "session_id": "chzzk-16856404",
+      "perf_id": "chzzk:16856404#11916",
+      "song_num": 16,
+      "date": "2026-12-25",
+      "start_time": "03:18:36",
+      "s": 11916,
+      "duration": 229.65,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=11916",
+      "embed": "https://chzzk.naver.com/video/16856404?currentTime=11916",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-16856404-11916.webp"
+     }
+    ],
+    "session_count": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "duration": 229.7
+   },
+   {
+    "song_id": "xufgKEHMpUn9RESjQOqE",
+    "title": "자살충동",
+    "artist": "나시모토 우이",
+    "genre": "VOCALOID",
+    "tags": [
+     "하츠네 미쿠"
+    ],
+    "takes": [
+     {
+      "session_id": "chzzk-16856404",
+      "perf_id": "chzzk:16856404#13715",
+      "song_num": 18,
+      "date": "2026-12-25",
+      "start_time": "03:48:35",
+      "s": 13715,
+      "duration": 170.0,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=13715",
+      "embed": "https://chzzk.naver.com/video/16856404?currentTime=13715",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-16856404-13715.webp"
+     }
+    ],
+    "session_count": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "duration": 170.0
+   },
+   {
+    "song_id": "AQcFy9dhidJkqxRdRojg",
+    "title": "5번째의 피에로",
+    "artist": "mothy",
+    "genre": "VOCALOID",
+    "tags": [
+     "에빌리오스",
+     "카가미네 렌"
+    ],
+    "takes": [
+     {
+      "session_id": "chzzk-16856404",
+      "perf_id": "chzzk:16856404#14088",
+      "song_num": 19,
+      "date": "2026-12-25",
+      "start_time": "03:54:48",
+      "s": 14088,
+      "duration": 248.0,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=14088",
+      "embed": "https://chzzk.naver.com/video/16856404?currentTime=14088",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-16856404-14088.webp"
+     }
+    ],
+    "session_count": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "duration": 248.0
    }
   ],
   "gaps": [
@@ -52125,23 +52839,375 @@
    }
   ],
   "meta": {
-   "sessions": 48,
+   "sessions": 49,
    "date_first": "2026-07-04",
-   "date_last": "2026-12-23",
+   "date_last": "2026-12-25",
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "4dbb12a77087388a",
+   "source_revision": "07d60a7bdf1a5fb9",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-25T03:53:57.333198+00:00",
-   "performances": 1294,
-   "songs": 1043,
+   "generated_at": "2026-12-26T00:49:47.615408+00:00",
+   "performances": 1315,
+   "songs": 1045,
    "articles": 21,
    "articles_enabled": true,
-   "thumbnails": 1294
+   "thumbnails": 1315
   },
   "sessions": [
+   {
+    "session_id": "chzzk-16856404",
+    "video_id": "16856404",
+    "date": "2026-12-25",
+    "platform": "chzzk",
+    "title": "🍋미국인이지만 한국인딸 키울수잇써🍋",
+    "song_count": 21,
+    "url": "https://chzzk.naver.com/video/16856404",
+    "youtube_url": "",
+    "duration": 35708.0,
+    "hls": "",
+    "hls_exp": 0,
+    "gone": false,
+    "blocks": [
+     {
+      "perf_id": "chzzk:16856404#4537",
+      "song_id": "mlKX8Z787MiYqtV861Ry",
+      "t": "여기는 리얼충박멸위원회입니다",
+      "a": "우타타",
+      "g": "VOCALOID",
+      "s": 4537,
+      "d": 270,
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=4537",
+      "thumb": "chzzk-16856404-4537.webp",
+      "performance_type": "vocal",
+      "improvised": false,
+      "embed_kind": "chzzk",
+      "youtube_url": "",
+      "youtube_offset_seconds": 0.0
+     },
+     {
+      "perf_id": "chzzk:16856404#5127",
+      "song_id": "IQ8qCPIHhNleFoAbSEou",
+      "t": "GOD REST YE MERRY GENTLEMEN",
+      "a": "Pentatonix",
+      "g": "ENGLISH/영어",
+      "s": 5127,
+      "d": 147,
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=5127",
+      "thumb": "chzzk-16856404-5127.webp",
+      "performance_type": "vocal",
+      "improvised": false,
+      "embed_kind": "chzzk",
+      "youtube_url": "",
+      "youtube_offset_seconds": 0.0
+     },
+     {
+      "perf_id": "chzzk:16856404#5415",
+      "song_id": "",
+      "t": "We Wish You a Merry Christmas",
+      "a": "",
+      "g": "",
+      "s": 5415,
+      "d": 102,
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=5415",
+      "thumb": "chzzk-16856404-5415.webp",
+      "performance_type": "vocal",
+      "improvised": false,
+      "embed_kind": "chzzk",
+      "youtube_url": "",
+      "youtube_offset_seconds": 0.0
+     },
+     {
+      "perf_id": "chzzk:16856404#5620",
+      "song_id": "",
+      "t": "Let It Snow! Let It Snow! Let It Snow!",
+      "a": "",
+      "g": "",
+      "s": 5620,
+      "d": 114,
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=5620",
+      "thumb": "chzzk-16856404-5620.webp",
+      "performance_type": "vocal",
+      "improvised": false,
+      "embed_kind": "chzzk",
+      "youtube_url": "",
+      "youtube_offset_seconds": 0.0
+     },
+     {
+      "perf_id": "chzzk:16856404#5860",
+      "song_id": "eSERHUkxMyRAEl3xPODN",
+      "t": "누구라도 좋으니까 연애하고 싶어!!",
+      "a": "탁구소년",
+      "g": "VOCALOID",
+      "s": 5860,
+      "d": 64,
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=5860",
+      "thumb": "chzzk-16856404-5860.webp",
+      "performance_type": "vocal",
+      "improvised": false,
+      "embed_kind": "chzzk",
+      "youtube_url": "",
+      "youtube_offset_seconds": 0.0
+     },
+     {
+      "perf_id": "chzzk:16856404#6076",
+      "song_id": "D8XgYiED6yLgyhbTbNkv",
+      "t": "Oogie Boogie's Song",
+      "a": "에드 아이보리, 켄 페이지",
+      "g": "ENGLISH/영어",
+      "s": 6076,
+      "d": 194,
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=6076",
+      "thumb": "chzzk-16856404-6076.webp",
+      "performance_type": "vocal",
+      "improvised": false,
+      "embed_kind": "chzzk",
+      "youtube_url": "",
+      "youtube_offset_seconds": 0.0
+     },
+     {
+      "perf_id": "chzzk:16856404#6403",
+      "song_id": "q7Ycg1Si00llYgkDme6U",
+      "t": "신경써 줘",
+      "a": "마후마후",
+      "g": "J-POP/애니",
+      "s": 6404,
+      "d": 286,
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=6404",
+      "thumb": "chzzk-16856404-6403.webp",
+      "performance_type": "vocal",
+      "improvised": false,
+      "embed_kind": "chzzk",
+      "youtube_url": "",
+      "youtube_offset_seconds": 0.0
+     },
+     {
+      "perf_id": "chzzk:16856404#6859",
+      "song_id": "Bzw1hnFaq60vVnbnxHsx",
+      "t": "뒈져버리자",
+      "a": "Neru",
+      "g": "VOCALOID",
+      "s": 6859,
+      "d": 202,
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=6859",
+      "thumb": "chzzk-16856404-6859.webp",
+      "performance_type": "vocal",
+      "improvised": false,
+      "embed_kind": "chzzk",
+      "youtube_url": "",
+      "youtube_offset_seconds": 0.0
+     },
+     {
+      "perf_id": "chzzk:16856404#7230",
+      "song_id": "dxF1NE5RuOFrYtWrZUcm",
+      "t": "병명은 사랑이었다",
+      "a": "Neru",
+      "g": "VOCALOID",
+      "s": 7230,
+      "d": 229,
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=7230",
+      "thumb": "chzzk-16856404-7230.webp",
+      "performance_type": "vocal",
+      "improvised": false,
+      "embed_kind": "chzzk",
+      "youtube_url": "",
+      "youtube_offset_seconds": 0.0
+     },
+     {
+      "perf_id": "chzzk:16856404#7616",
+      "song_id": "WTqJSW8dwJUj1Q8OTKTb",
+      "t": "너무 좋아서 멸망",
+      "a": "M!LK",
+      "g": "J-POP/애니",
+      "s": 7616,
+      "d": 206,
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=7616",
+      "thumb": "chzzk-16856404-7616.webp",
+      "performance_type": "vocal",
+      "improvised": false,
+      "embed_kind": "chzzk",
+      "youtube_url": "",
+      "youtube_offset_seconds": 0.0
+     },
+     {
+      "perf_id": "chzzk:16856404#8699",
+      "song_id": "GDqWXeH8asFRysJ7AyiV",
+      "t": "The Court Jester",
+      "a": "thquib",
+      "g": "VOCALOID",
+      "s": 8699,
+      "d": 342,
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=8699",
+      "thumb": "chzzk-16856404-8699.webp",
+      "performance_type": "vocal",
+      "improvised": false,
+      "embed_kind": "chzzk",
+      "youtube_url": "",
+      "youtube_offset_seconds": 0.0
+     },
+     {
+      "perf_id": "chzzk:16856404#9500",
+      "song_id": "IwPlrt0XZouV1DmJZhoe",
+      "t": "Honey I'm Home",
+      "a": "GHOST",
+      "g": "VOCALOID",
+      "s": 9500,
+      "d": 213,
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=9500",
+      "thumb": "chzzk-16856404-9500.webp",
+      "performance_type": "vocal",
+      "improvised": false,
+      "embed_kind": "chzzk",
+      "youtube_url": "",
+      "youtube_offset_seconds": 0.0
+     },
+     {
+      "perf_id": "chzzk:16856404#9953",
+      "song_id": "pkDCSr7XNHjrndPj9aaQ",
+      "t": "마음 편히 안락사",
+      "a": "PEPOYO",
+      "g": "VOCALOID",
+      "s": 9953,
+      "d": 248,
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=9953",
+      "thumb": "chzzk-16856404-9953.webp",
+      "performance_type": "vocal",
+      "improvised": false,
+      "embed_kind": "chzzk",
+      "youtube_url": "",
+      "youtube_offset_seconds": 0.0
+     },
+     {
+      "perf_id": "chzzk:16856404#10418",
+      "song_id": "IH1tTLIemVCR854tWcFJ",
+      "t": "이모션을 버려",
+      "a": "R.I.P",
+      "g": "VOCALOID",
+      "s": 10419,
+      "d": 284,
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=10419",
+      "thumb": "chzzk-16856404-10418.webp",
+      "performance_type": "vocal",
+      "improvised": false,
+      "embed_kind": "chzzk",
+      "youtube_url": "",
+      "youtube_offset_seconds": 0.0
+     },
+     {
+      "perf_id": "chzzk:16856404#11273",
+      "song_id": "JVYWRtqDwE5bryID3Zpg",
+      "t": "빛이여",
+      "a": "키쿠오",
+      "g": "VOCALOID",
+      "s": 11273,
+      "d": 268,
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=11273",
+      "thumb": "chzzk-16856404-11273.webp",
+      "performance_type": "vocal",
+      "improvised": false,
+      "embed_kind": "chzzk",
+      "youtube_url": "",
+      "youtube_offset_seconds": 0.0
+     },
+     {
+      "perf_id": "chzzk:16856404#11916",
+      "song_id": "QdSSkRNLRmriMwSyGTqY",
+      "t": "업스트랙 넌센스",
+      "a": "Neru",
+      "g": "VOCALOID",
+      "s": 11916,
+      "d": 230,
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=11916",
+      "thumb": "chzzk-16856404-11916.webp",
+      "performance_type": "vocal",
+      "improvised": false,
+      "embed_kind": "chzzk",
+      "youtube_url": "",
+      "youtube_offset_seconds": 0.0
+     },
+     {
+      "perf_id": "chzzk:16856404#13215",
+      "song_id": "kIelvPoIRED1HqH6Y4Q1",
+      "t": "로스트 원의 호곡(영어)",
+      "a": "Neru",
+      "g": "VOCALOID",
+      "s": 13215,
+      "d": 212,
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=13215",
+      "thumb": "chzzk-16856404-13215.webp",
+      "performance_type": "vocal",
+      "improvised": false,
+      "embed_kind": "chzzk",
+      "youtube_url": "",
+      "youtube_offset_seconds": 0.0
+     },
+     {
+      "perf_id": "chzzk:16856404#13715",
+      "song_id": "xufgKEHMpUn9RESjQOqE",
+      "t": "자살충동",
+      "a": "나시모토 우이",
+      "g": "VOCALOID",
+      "s": 13715,
+      "d": 170,
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=13715",
+      "thumb": "chzzk-16856404-13715.webp",
+      "performance_type": "vocal",
+      "improvised": false,
+      "embed_kind": "chzzk",
+      "youtube_url": "",
+      "youtube_offset_seconds": 0.0
+     },
+     {
+      "perf_id": "chzzk:16856404#14088",
+      "song_id": "AQcFy9dhidJkqxRdRojg",
+      "t": "5번째의 피에로",
+      "a": "mothy",
+      "g": "VOCALOID",
+      "s": 14088,
+      "d": 248,
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=14088",
+      "thumb": "chzzk-16856404-14088.webp",
+      "performance_type": "vocal",
+      "improvised": false,
+      "embed_kind": "chzzk",
+      "youtube_url": "",
+      "youtube_offset_seconds": 0.0
+     },
+     {
+      "perf_id": "chzzk:16856404#14501",
+      "song_id": "k51GTGYixHjnocRtyVMw",
+      "t": "구 지배자의 캐롤",
+      "a": "크툴루",
+      "g": "J-POP/애니",
+      "s": 14501,
+      "d": 72,
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=14501",
+      "thumb": "chzzk-16856404-14501.webp",
+      "performance_type": "vocal",
+      "improvised": false,
+      "embed_kind": "chzzk",
+      "youtube_url": "",
+      "youtube_offset_seconds": 0.0
+     },
+     {
+      "perf_id": "chzzk:16856404#14721",
+      "song_id": "O5TX9twWKnvy2PglSfMw",
+      "t": "뉴 지배자의 캐롤",
+      "a": "후지와라 하가네",
+      "g": "VOCALOID",
+      "s": 14721,
+      "d": 166,
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=14721",
+      "thumb": "chzzk-16856404-14721.webp",
+      "performance_type": "vocal",
+      "improvised": false,
+      "embed_kind": "chzzk",
+      "youtube_url": "",
+      "youtube_offset_seconds": 0.0
+     }
+    ]
+   },
    {
     "session_id": "chzzk-16815161",
     "video_id": "16815161",
@@ -77633,8 +78699,8 @@
     "embed": "https://chzzk.naver.com/video/14411850?currentTime=8150",
     "embed_kind": "chzzk",
     "thumb": "chzzk-14411850-8150.webp",
-    "session_count": 7,
-    "take_count": 7,
+    "session_count": 8,
+    "take_count": 8,
     "is_first": true,
     "gap_days": null,
     "is_retry": false
@@ -80048,8 +81114,8 @@
     "embed": "https://chzzk.naver.com/video/14489268?currentTime=12484",
     "embed_kind": "chzzk",
     "thumb": "chzzk-14489268-12485.webp",
-    "session_count": 7,
-    "take_count": 7,
+    "session_count": 8,
+    "take_count": 8,
     "is_first": false,
     "gap_days": 4,
     "is_retry": false
@@ -84318,8 +85384,8 @@
     "embed": "https://chzzk.naver.com/video/14575080?currentTime=12511",
     "embed_kind": "chzzk",
     "thumb": "chzzk-14575080-12511.webp",
-    "session_count": 2,
-    "take_count": 2,
+    "session_count": 3,
+    "take_count": 3,
     "is_first": true,
     "gap_days": null,
     "is_retry": false
@@ -88063,8 +89129,8 @@
     "embed": "https://chzzk.naver.com/video/14617716?currentTime=18001",
     "embed_kind": "chzzk",
     "thumb": "chzzk-14617716-18002.webp",
-    "session_count": 2,
-    "take_count": 2,
+    "session_count": 3,
+    "take_count": 3,
     "is_first": false,
     "gap_days": 2,
     "is_retry": false
@@ -94258,8 +95324,8 @@
     "embed": "https://www.youtube.com/embed/dD6Q0TTXg8s?start=15609",
     "embed_kind": "youtube",
     "thumb": "chzzk-15051325-15614.webp",
-    "session_count": 7,
-    "take_count": 7,
+    "session_count": 8,
+    "take_count": 8,
     "is_first": false,
     "gap_days": 35,
     "is_retry": false
@@ -98073,8 +99139,8 @@
     "embed": "https://www.youtube.com/embed/vZ6ClYOvhJs?start=23482",
     "embed_kind": "youtube",
     "thumb": "chzzk-15631910-23487.webp",
-    "session_count": 7,
-    "take_count": 7,
+    "session_count": 8,
+    "take_count": 8,
     "is_first": false,
     "gap_days": 36,
     "is_retry": false
@@ -98983,8 +100049,8 @@
     "embed": "https://www.youtube.com/embed/FdfKDsJQFYg?start=14963",
     "embed_kind": "youtube",
     "thumb": "chzzk-15691598-14968.webp",
-    "session_count": 7,
-    "take_count": 7,
+    "session_count": 8,
+    "take_count": 8,
     "is_first": false,
     "gap_days": 4,
     "is_retry": false
@@ -100208,8 +101274,8 @@
     "embed": "https://www.youtube.com/embed/vB3isf8kHW0?start=21150",
     "embed_kind": "youtube",
     "thumb": "chzzk-15728020-21155.webp",
-    "session_count": 1,
-    "take_count": 1,
+    "session_count": 2,
+    "take_count": 2,
     "is_first": true,
     "gap_days": null,
     "is_retry": false
@@ -100978,8 +102044,8 @@
     "embed": "https://www.youtube.com/embed/vB3isf8kHW0?start=28609",
     "embed_kind": "youtube",
     "thumb": "chzzk-15728020-28614.webp",
-    "session_count": 2,
-    "take_count": 2,
+    "session_count": 3,
+    "take_count": 3,
     "is_first": true,
     "gap_days": null,
     "is_retry": false
@@ -102553,8 +103619,8 @@
     "embed": "https://www.youtube.com/embed/by5gO3_jhCM?start=6092",
     "embed_kind": "youtube",
     "thumb": "chzzk-15954222-6094.webp",
-    "session_count": 1,
-    "take_count": 1,
+    "session_count": 2,
+    "take_count": 2,
     "is_first": true,
     "gap_days": null,
     "is_retry": false
@@ -102623,8 +103689,8 @@
     "embed": "https://www.youtube.com/embed/by5gO3_jhCM?start=7111",
     "embed_kind": "youtube",
     "thumb": "chzzk-15954222-7113.webp",
-    "session_count": 2,
-    "take_count": 2,
+    "session_count": 3,
+    "take_count": 3,
     "is_first": false,
     "gap_days": 14,
     "is_retry": false
@@ -102658,8 +103724,8 @@
     "embed": "https://www.youtube.com/embed/by5gO3_jhCM?start=7397",
     "embed_kind": "youtube",
     "thumb": "chzzk-15954222-7399.webp",
-    "session_count": 1,
-    "take_count": 1,
+    "session_count": 2,
+    "take_count": 2,
     "is_first": true,
     "gap_days": null,
     "is_retry": false
@@ -103883,8 +104949,8 @@
     "embed": "https://www.youtube.com/embed/by5gO3_jhCM?start=24760",
     "embed_kind": "youtube",
     "thumb": "chzzk-15954222-24762.webp",
-    "session_count": 1,
-    "take_count": 1,
+    "session_count": 2,
+    "take_count": 2,
     "is_first": true,
     "gap_days": null,
     "is_retry": false
@@ -107033,8 +108099,8 @@
     "embed": "https://www.youtube.com/embed/A6Yfpw3mUpI?start=28988",
     "embed_kind": "youtube",
     "thumb": "chzzk-16121644-28990.webp",
-    "session_count": 7,
-    "take_count": 7,
+    "session_count": 8,
+    "take_count": 8,
     "is_first": false,
     "gap_days": 26,
     "is_retry": false
@@ -113718,8 +114784,8 @@
     "embed": "https://www.youtube.com/embed/PiN_61Mumyk?start=20148",
     "embed_kind": "youtube",
     "thumb": "chzzk-16451052-20152.webp",
-    "session_count": 7,
-    "take_count": 7,
+    "session_count": 8,
+    "take_count": 8,
     "is_first": false,
     "gap_days": 21,
     "is_retry": false
@@ -118973,6 +120039,741 @@
     "is_first": false,
     "gap_days": 21,
     "is_retry": false
+   },
+   {
+    "perf_id": "chzzk:16856404#4537",
+    "session_id": "chzzk-16856404",
+    "song_num": 1,
+    "title": "여기는 리얼충박멸위원회입니다",
+    "artist": "우타타",
+    "genre": "VOCALOID",
+    "song_id": "mlKX8Z787MiYqtV861Ry",
+    "performance_type": "vocal",
+    "improvised": false,
+    "date": "2026-12-25",
+    "start_time": "01:15:37",
+    "song_start": 4537,
+    "duration": 270.4,
+    "url": "https://chzzk.naver.com/video/16856404?currentTime=4537",
+    "youtube_url": "",
+    "youtube_offset_seconds": 0.0,
+    "youtube_offset_source": "",
+    "youtube_offset_score": null,
+    "youtube_offset_coverage_ratio": null,
+    "youtube_offset_chzzk_anchor": null,
+    "youtube_offset_timebase": "",
+    "youtube_offset_anchor_count": null,
+    "youtube_offset_anchor_spread_seconds": null,
+    "youtube_offset_min_score": null,
+    "seek_reliable": true,
+    "embed": "https://chzzk.naver.com/video/16856404?currentTime=4537",
+    "embed_kind": "chzzk",
+    "thumb": "chzzk-16856404-4537.webp",
+    "session_count": 2,
+    "take_count": 2,
+    "is_first": false,
+    "gap_days": 55,
+    "is_retry": false
+   },
+   {
+    "perf_id": "chzzk:16856404#5127",
+    "session_id": "chzzk-16856404",
+    "song_num": 2,
+    "title": "GOD REST YE MERRY GENTLEMEN",
+    "artist": "Pentatonix",
+    "genre": "ENGLISH/영어",
+    "song_id": "IQ8qCPIHhNleFoAbSEou",
+    "performance_type": "vocal",
+    "improvised": false,
+    "date": "2026-12-25",
+    "start_time": "01:25:27",
+    "song_start": 5127,
+    "duration": 146.75,
+    "url": "https://chzzk.naver.com/video/16856404?currentTime=5127",
+    "youtube_url": "",
+    "youtube_offset_seconds": 0.0,
+    "youtube_offset_source": "",
+    "youtube_offset_score": null,
+    "youtube_offset_coverage_ratio": null,
+    "youtube_offset_chzzk_anchor": null,
+    "youtube_offset_timebase": "",
+    "youtube_offset_anchor_count": null,
+    "youtube_offset_anchor_spread_seconds": null,
+    "youtube_offset_min_score": null,
+    "seek_reliable": true,
+    "embed": "https://chzzk.naver.com/video/16856404?currentTime=5127",
+    "embed_kind": "chzzk",
+    "thumb": "chzzk-16856404-5127.webp",
+    "session_count": 1,
+    "take_count": 1,
+    "is_first": true,
+    "gap_days": null,
+    "is_retry": false
+   },
+   {
+    "perf_id": "chzzk:16856404#5415",
+    "session_id": "chzzk-16856404",
+    "song_num": 3,
+    "title": "We Wish You a Merry Christmas",
+    "artist": "",
+    "genre": "",
+    "song_id": null,
+    "performance_type": "vocal",
+    "improvised": false,
+    "date": "2026-12-25",
+    "start_time": "01:30:15",
+    "song_start": 5415,
+    "duration": 102.15,
+    "url": "https://chzzk.naver.com/video/16856404?currentTime=5415",
+    "youtube_url": "",
+    "youtube_offset_seconds": 0.0,
+    "youtube_offset_source": "",
+    "youtube_offset_score": null,
+    "youtube_offset_coverage_ratio": null,
+    "youtube_offset_chzzk_anchor": null,
+    "youtube_offset_timebase": "",
+    "youtube_offset_anchor_count": null,
+    "youtube_offset_anchor_spread_seconds": null,
+    "youtube_offset_min_score": null,
+    "seek_reliable": true,
+    "embed": "https://chzzk.naver.com/video/16856404?currentTime=5415",
+    "embed_kind": "chzzk",
+    "thumb": "chzzk-16856404-5415.webp",
+    "session_count": 1,
+    "take_count": 1,
+    "is_first": true,
+    "gap_days": null,
+    "is_retry": false
+   },
+   {
+    "perf_id": "chzzk:16856404#5620",
+    "session_id": "chzzk-16856404",
+    "song_num": 4,
+    "title": "Let It Snow! Let It Snow! Let It Snow!",
+    "artist": "",
+    "genre": "",
+    "song_id": null,
+    "performance_type": "vocal",
+    "improvised": false,
+    "date": "2026-12-25",
+    "start_time": "01:33:40",
+    "song_start": 5620,
+    "duration": 114.0,
+    "url": "https://chzzk.naver.com/video/16856404?currentTime=5620",
+    "youtube_url": "",
+    "youtube_offset_seconds": 0.0,
+    "youtube_offset_source": "",
+    "youtube_offset_score": null,
+    "youtube_offset_coverage_ratio": null,
+    "youtube_offset_chzzk_anchor": null,
+    "youtube_offset_timebase": "",
+    "youtube_offset_anchor_count": null,
+    "youtube_offset_anchor_spread_seconds": null,
+    "youtube_offset_min_score": null,
+    "seek_reliable": true,
+    "embed": "https://chzzk.naver.com/video/16856404?currentTime=5620",
+    "embed_kind": "chzzk",
+    "thumb": "chzzk-16856404-5620.webp",
+    "session_count": 1,
+    "take_count": 1,
+    "is_first": true,
+    "gap_days": null,
+    "is_retry": false
+   },
+   {
+    "perf_id": "chzzk:16856404#5860",
+    "session_id": "chzzk-16856404",
+    "song_num": 5,
+    "title": "누구라도 좋으니까 연애하고 싶어!!",
+    "artist": "탁구소년",
+    "genre": "VOCALOID",
+    "song_id": "eSERHUkxMyRAEl3xPODN",
+    "performance_type": "vocal",
+    "improvised": false,
+    "date": "2026-12-25",
+    "start_time": "01:37:40",
+    "song_start": 5860,
+    "duration": 64.35,
+    "url": "https://chzzk.naver.com/video/16856404?currentTime=5860",
+    "youtube_url": "",
+    "youtube_offset_seconds": 0.0,
+    "youtube_offset_source": "",
+    "youtube_offset_score": null,
+    "youtube_offset_coverage_ratio": null,
+    "youtube_offset_chzzk_anchor": null,
+    "youtube_offset_timebase": "",
+    "youtube_offset_anchor_count": null,
+    "youtube_offset_anchor_spread_seconds": null,
+    "youtube_offset_min_score": null,
+    "seek_reliable": true,
+    "embed": "https://chzzk.naver.com/video/16856404?currentTime=5860",
+    "embed_kind": "chzzk",
+    "thumb": "chzzk-16856404-5860.webp",
+    "session_count": 1,
+    "take_count": 1,
+    "is_first": true,
+    "gap_days": null,
+    "is_retry": false
+   },
+   {
+    "perf_id": "chzzk:16856404#6076",
+    "session_id": "chzzk-16856404",
+    "song_num": 6,
+    "title": "Oogie Boogie's Song",
+    "artist": "에드 아이보리, 켄 페이지",
+    "genre": "ENGLISH/영어",
+    "song_id": "D8XgYiED6yLgyhbTbNkv",
+    "performance_type": "vocal",
+    "improvised": false,
+    "date": "2026-12-25",
+    "start_time": "01:41:16",
+    "song_start": 6076,
+    "duration": 194.35,
+    "url": "https://chzzk.naver.com/video/16856404?currentTime=6076",
+    "youtube_url": "",
+    "youtube_offset_seconds": 0.0,
+    "youtube_offset_source": "",
+    "youtube_offset_score": null,
+    "youtube_offset_coverage_ratio": null,
+    "youtube_offset_chzzk_anchor": null,
+    "youtube_offset_timebase": "",
+    "youtube_offset_anchor_count": null,
+    "youtube_offset_anchor_spread_seconds": null,
+    "youtube_offset_min_score": null,
+    "seek_reliable": true,
+    "embed": "https://chzzk.naver.com/video/16856404?currentTime=6076",
+    "embed_kind": "chzzk",
+    "thumb": "chzzk-16856404-6076.webp",
+    "session_count": 2,
+    "take_count": 2,
+    "is_first": false,
+    "gap_days": 55,
+    "is_retry": false
+   },
+   {
+    "perf_id": "chzzk:16856404#6403",
+    "session_id": "chzzk-16856404",
+    "song_num": 7,
+    "title": "신경써 줘",
+    "artist": "마후마후",
+    "genre": "J-POP/애니",
+    "song_id": "q7Ycg1Si00llYgkDme6U",
+    "performance_type": "vocal",
+    "improvised": false,
+    "date": "2026-12-25",
+    "start_time": "01:46:44",
+    "song_start": 6404,
+    "duration": 286.5,
+    "url": "https://chzzk.naver.com/video/16856404?currentTime=6404",
+    "youtube_url": "",
+    "youtube_offset_seconds": 0.0,
+    "youtube_offset_source": "",
+    "youtube_offset_score": null,
+    "youtube_offset_coverage_ratio": null,
+    "youtube_offset_chzzk_anchor": null,
+    "youtube_offset_timebase": "",
+    "youtube_offset_anchor_count": null,
+    "youtube_offset_anchor_spread_seconds": null,
+    "youtube_offset_min_score": null,
+    "seek_reliable": true,
+    "embed": "https://chzzk.naver.com/video/16856404?currentTime=6404",
+    "embed_kind": "chzzk",
+    "thumb": "chzzk-16856404-6403.webp",
+    "session_count": 1,
+    "take_count": 1,
+    "is_first": true,
+    "gap_days": null,
+    "is_retry": false
+   },
+   {
+    "perf_id": "chzzk:16856404#6859",
+    "session_id": "chzzk-16856404",
+    "song_num": 8,
+    "title": "뒈져버리자",
+    "artist": "Neru",
+    "genre": "VOCALOID",
+    "song_id": "Bzw1hnFaq60vVnbnxHsx",
+    "performance_type": "vocal",
+    "improvised": false,
+    "date": "2026-12-25",
+    "start_time": "01:54:19",
+    "song_start": 6859,
+    "duration": 201.8,
+    "url": "https://chzzk.naver.com/video/16856404?currentTime=6859",
+    "youtube_url": "",
+    "youtube_offset_seconds": 0.0,
+    "youtube_offset_source": "",
+    "youtube_offset_score": null,
+    "youtube_offset_coverage_ratio": null,
+    "youtube_offset_chzzk_anchor": null,
+    "youtube_offset_timebase": "",
+    "youtube_offset_anchor_count": null,
+    "youtube_offset_anchor_spread_seconds": null,
+    "youtube_offset_min_score": null,
+    "seek_reliable": true,
+    "embed": "https://chzzk.naver.com/video/16856404?currentTime=6859",
+    "embed_kind": "chzzk",
+    "thumb": "chzzk-16856404-6859.webp",
+    "session_count": 1,
+    "take_count": 1,
+    "is_first": true,
+    "gap_days": null,
+    "is_retry": false
+   },
+   {
+    "perf_id": "chzzk:16856404#7230",
+    "session_id": "chzzk-16856404",
+    "song_num": 9,
+    "title": "병명은 사랑이었다",
+    "artist": "Neru",
+    "genre": "VOCALOID",
+    "song_id": "dxF1NE5RuOFrYtWrZUcm",
+    "performance_type": "vocal",
+    "improvised": false,
+    "date": "2026-12-25",
+    "start_time": "02:00:30",
+    "song_start": 7230,
+    "duration": 228.65,
+    "url": "https://chzzk.naver.com/video/16856404?currentTime=7230",
+    "youtube_url": "",
+    "youtube_offset_seconds": 0.0,
+    "youtube_offset_source": "",
+    "youtube_offset_score": null,
+    "youtube_offset_coverage_ratio": null,
+    "youtube_offset_chzzk_anchor": null,
+    "youtube_offset_timebase": "",
+    "youtube_offset_anchor_count": null,
+    "youtube_offset_anchor_spread_seconds": null,
+    "youtube_offset_min_score": null,
+    "seek_reliable": true,
+    "embed": "https://chzzk.naver.com/video/16856404?currentTime=7230",
+    "embed_kind": "chzzk",
+    "thumb": "chzzk-16856404-7230.webp",
+    "session_count": 3,
+    "take_count": 3,
+    "is_first": false,
+    "gap_days": 138,
+    "is_retry": false
+   },
+   {
+    "perf_id": "chzzk:16856404#7616",
+    "session_id": "chzzk-16856404",
+    "song_num": 10,
+    "title": "너무 좋아서 멸망",
+    "artist": "M!LK",
+    "genre": "J-POP/애니",
+    "song_id": "WTqJSW8dwJUj1Q8OTKTb",
+    "performance_type": "vocal",
+    "improvised": false,
+    "date": "2026-12-25",
+    "start_time": "02:06:56",
+    "song_start": 7616,
+    "duration": 206.1,
+    "url": "https://chzzk.naver.com/video/16856404?currentTime=7616",
+    "youtube_url": "",
+    "youtube_offset_seconds": 0.0,
+    "youtube_offset_source": "",
+    "youtube_offset_score": null,
+    "youtube_offset_coverage_ratio": null,
+    "youtube_offset_chzzk_anchor": null,
+    "youtube_offset_timebase": "",
+    "youtube_offset_anchor_count": null,
+    "youtube_offset_anchor_spread_seconds": null,
+    "youtube_offset_min_score": null,
+    "seek_reliable": true,
+    "embed": "https://chzzk.naver.com/video/16856404?currentTime=7616",
+    "embed_kind": "chzzk",
+    "thumb": "chzzk-16856404-7616.webp",
+    "session_count": 2,
+    "take_count": 2,
+    "is_first": false,
+    "gap_days": 69,
+    "is_retry": false
+   },
+   {
+    "perf_id": "chzzk:16856404#8699",
+    "session_id": "chzzk-16856404",
+    "song_num": 11,
+    "title": "The Court Jester",
+    "artist": "thquib",
+    "genre": "VOCALOID",
+    "song_id": "GDqWXeH8asFRysJ7AyiV",
+    "performance_type": "vocal",
+    "improvised": false,
+    "date": "2026-12-25",
+    "start_time": "02:24:59",
+    "song_start": 8699,
+    "duration": 342.5,
+    "url": "https://chzzk.naver.com/video/16856404?currentTime=8699",
+    "youtube_url": "",
+    "youtube_offset_seconds": 0.0,
+    "youtube_offset_source": "",
+    "youtube_offset_score": null,
+    "youtube_offset_coverage_ratio": null,
+    "youtube_offset_chzzk_anchor": null,
+    "youtube_offset_timebase": "",
+    "youtube_offset_anchor_count": null,
+    "youtube_offset_anchor_spread_seconds": null,
+    "youtube_offset_min_score": null,
+    "seek_reliable": true,
+    "embed": "https://chzzk.naver.com/video/16856404?currentTime=8699",
+    "embed_kind": "chzzk",
+    "thumb": "chzzk-16856404-8699.webp",
+    "session_count": 1,
+    "take_count": 1,
+    "is_first": true,
+    "gap_days": null,
+    "is_retry": false
+   },
+   {
+    "perf_id": "chzzk:16856404#9500",
+    "session_id": "chzzk-16856404",
+    "song_num": 12,
+    "title": "Honey I'm Home",
+    "artist": "GHOST",
+    "genre": "VOCALOID",
+    "song_id": "IwPlrt0XZouV1DmJZhoe",
+    "performance_type": "vocal",
+    "improvised": false,
+    "date": "2026-12-25",
+    "start_time": "02:38:20",
+    "song_start": 9500,
+    "duration": 212.65,
+    "url": "https://chzzk.naver.com/video/16856404?currentTime=9500",
+    "youtube_url": "",
+    "youtube_offset_seconds": 0.0,
+    "youtube_offset_source": "",
+    "youtube_offset_score": null,
+    "youtube_offset_coverage_ratio": null,
+    "youtube_offset_chzzk_anchor": null,
+    "youtube_offset_timebase": "",
+    "youtube_offset_anchor_count": null,
+    "youtube_offset_anchor_spread_seconds": null,
+    "youtube_offset_min_score": null,
+    "seek_reliable": true,
+    "embed": "https://chzzk.naver.com/video/16856404?currentTime=9500",
+    "embed_kind": "chzzk",
+    "thumb": "chzzk-16856404-9500.webp",
+    "session_count": 1,
+    "take_count": 1,
+    "is_first": true,
+    "gap_days": null,
+    "is_retry": false
+   },
+   {
+    "perf_id": "chzzk:16856404#9953",
+    "session_id": "chzzk-16856404",
+    "song_num": 13,
+    "title": "마음 편히 안락사",
+    "artist": "PEPOYO",
+    "genre": "VOCALOID",
+    "song_id": "pkDCSr7XNHjrndPj9aaQ",
+    "performance_type": "vocal",
+    "improvised": false,
+    "date": "2026-12-25",
+    "start_time": "02:45:53",
+    "song_start": 9953,
+    "duration": 247.85,
+    "url": "https://chzzk.naver.com/video/16856404?currentTime=9953",
+    "youtube_url": "",
+    "youtube_offset_seconds": 0.0,
+    "youtube_offset_source": "",
+    "youtube_offset_score": null,
+    "youtube_offset_coverage_ratio": null,
+    "youtube_offset_chzzk_anchor": null,
+    "youtube_offset_timebase": "",
+    "youtube_offset_anchor_count": null,
+    "youtube_offset_anchor_spread_seconds": null,
+    "youtube_offset_min_score": null,
+    "seek_reliable": true,
+    "embed": "https://chzzk.naver.com/video/16856404?currentTime=9953",
+    "embed_kind": "chzzk",
+    "thumb": "chzzk-16856404-9953.webp",
+    "session_count": 1,
+    "take_count": 1,
+    "is_first": true,
+    "gap_days": null,
+    "is_retry": false
+   },
+   {
+    "perf_id": "chzzk:16856404#10418",
+    "session_id": "chzzk-16856404",
+    "song_num": 14,
+    "title": "이모션을 버려",
+    "artist": "R.I.P",
+    "genre": "VOCALOID",
+    "song_id": "IH1tTLIemVCR854tWcFJ",
+    "performance_type": "vocal",
+    "improvised": false,
+    "date": "2026-12-25",
+    "start_time": "02:53:39",
+    "song_start": 10419,
+    "duration": 283.5,
+    "url": "https://chzzk.naver.com/video/16856404?currentTime=10419",
+    "youtube_url": "",
+    "youtube_offset_seconds": 0.0,
+    "youtube_offset_source": "",
+    "youtube_offset_score": null,
+    "youtube_offset_coverage_ratio": null,
+    "youtube_offset_chzzk_anchor": null,
+    "youtube_offset_timebase": "",
+    "youtube_offset_anchor_count": null,
+    "youtube_offset_anchor_spread_seconds": null,
+    "youtube_offset_min_score": null,
+    "seek_reliable": true,
+    "embed": "https://chzzk.naver.com/video/16856404?currentTime=10419",
+    "embed_kind": "chzzk",
+    "thumb": "chzzk-16856404-10418.webp",
+    "session_count": 1,
+    "take_count": 1,
+    "is_first": true,
+    "gap_days": null,
+    "is_retry": false
+   },
+   {
+    "perf_id": "chzzk:16856404#11273",
+    "session_id": "chzzk-16856404",
+    "song_num": 15,
+    "title": "빛이여",
+    "artist": "키쿠오",
+    "genre": "VOCALOID",
+    "song_id": "JVYWRtqDwE5bryID3Zpg",
+    "performance_type": "vocal",
+    "improvised": false,
+    "date": "2026-12-25",
+    "start_time": "03:07:53",
+    "song_start": 11273,
+    "duration": 268.4,
+    "url": "https://chzzk.naver.com/video/16856404?currentTime=11273",
+    "youtube_url": "",
+    "youtube_offset_seconds": 0.0,
+    "youtube_offset_source": "",
+    "youtube_offset_score": null,
+    "youtube_offset_coverage_ratio": null,
+    "youtube_offset_chzzk_anchor": null,
+    "youtube_offset_timebase": "",
+    "youtube_offset_anchor_count": null,
+    "youtube_offset_anchor_spread_seconds": null,
+    "youtube_offset_min_score": null,
+    "seek_reliable": true,
+    "embed": "https://chzzk.naver.com/video/16856404?currentTime=11273",
+    "embed_kind": "chzzk",
+    "thumb": "chzzk-16856404-11273.webp",
+    "session_count": 1,
+    "take_count": 1,
+    "is_first": true,
+    "gap_days": null,
+    "is_retry": false
+   },
+   {
+    "perf_id": "chzzk:16856404#11916",
+    "session_id": "chzzk-16856404",
+    "song_num": 16,
+    "title": "업스트랙 넌센스",
+    "artist": "Neru",
+    "genre": "VOCALOID",
+    "song_id": "QdSSkRNLRmriMwSyGTqY",
+    "performance_type": "vocal",
+    "improvised": false,
+    "date": "2026-12-25",
+    "start_time": "03:18:36",
+    "song_start": 11916,
+    "duration": 229.65,
+    "url": "https://chzzk.naver.com/video/16856404?currentTime=11916",
+    "youtube_url": "",
+    "youtube_offset_seconds": 0.0,
+    "youtube_offset_source": "",
+    "youtube_offset_score": null,
+    "youtube_offset_coverage_ratio": null,
+    "youtube_offset_chzzk_anchor": null,
+    "youtube_offset_timebase": "",
+    "youtube_offset_anchor_count": null,
+    "youtube_offset_anchor_spread_seconds": null,
+    "youtube_offset_min_score": null,
+    "seek_reliable": true,
+    "embed": "https://chzzk.naver.com/video/16856404?currentTime=11916",
+    "embed_kind": "chzzk",
+    "thumb": "chzzk-16856404-11916.webp",
+    "session_count": 1,
+    "take_count": 1,
+    "is_first": true,
+    "gap_days": null,
+    "is_retry": false
+   },
+   {
+    "perf_id": "chzzk:16856404#13215",
+    "session_id": "chzzk-16856404",
+    "song_num": 17,
+    "title": "로스트 원의 호곡(영어)",
+    "artist": "Neru",
+    "genre": "VOCALOID",
+    "song_id": "kIelvPoIRED1HqH6Y4Q1",
+    "performance_type": "vocal",
+    "improvised": false,
+    "date": "2026-12-25",
+    "start_time": "03:40:15",
+    "song_start": 13215,
+    "duration": 211.6,
+    "url": "https://chzzk.naver.com/video/16856404?currentTime=13215",
+    "youtube_url": "",
+    "youtube_offset_seconds": 0.0,
+    "youtube_offset_source": "",
+    "youtube_offset_score": null,
+    "youtube_offset_coverage_ratio": null,
+    "youtube_offset_chzzk_anchor": null,
+    "youtube_offset_timebase": "",
+    "youtube_offset_anchor_count": null,
+    "youtube_offset_anchor_spread_seconds": null,
+    "youtube_offset_min_score": null,
+    "seek_reliable": true,
+    "embed": "https://chzzk.naver.com/video/16856404?currentTime=13215",
+    "embed_kind": "chzzk",
+    "thumb": "chzzk-16856404-13215.webp",
+    "session_count": 8,
+    "take_count": 8,
+    "is_first": false,
+    "gap_days": 24,
+    "is_retry": false
+   },
+   {
+    "perf_id": "chzzk:16856404#13715",
+    "session_id": "chzzk-16856404",
+    "song_num": 18,
+    "title": "자살충동",
+    "artist": "나시모토 우이",
+    "genre": "VOCALOID",
+    "song_id": "xufgKEHMpUn9RESjQOqE",
+    "performance_type": "vocal",
+    "improvised": false,
+    "date": "2026-12-25",
+    "start_time": "03:48:35",
+    "song_start": 13715,
+    "duration": 170.0,
+    "url": "https://chzzk.naver.com/video/16856404?currentTime=13715",
+    "youtube_url": "",
+    "youtube_offset_seconds": 0.0,
+    "youtube_offset_source": "",
+    "youtube_offset_score": null,
+    "youtube_offset_coverage_ratio": null,
+    "youtube_offset_chzzk_anchor": null,
+    "youtube_offset_timebase": "",
+    "youtube_offset_anchor_count": null,
+    "youtube_offset_anchor_spread_seconds": null,
+    "youtube_offset_min_score": null,
+    "seek_reliable": true,
+    "embed": "https://chzzk.naver.com/video/16856404?currentTime=13715",
+    "embed_kind": "chzzk",
+    "thumb": "chzzk-16856404-13715.webp",
+    "session_count": 1,
+    "take_count": 1,
+    "is_first": true,
+    "gap_days": null,
+    "is_retry": false
+   },
+   {
+    "perf_id": "chzzk:16856404#14088",
+    "session_id": "chzzk-16856404",
+    "song_num": 19,
+    "title": "5번째의 피에로",
+    "artist": "mothy",
+    "genre": "VOCALOID",
+    "song_id": "AQcFy9dhidJkqxRdRojg",
+    "performance_type": "vocal",
+    "improvised": false,
+    "date": "2026-12-25",
+    "start_time": "03:54:48",
+    "song_start": 14088,
+    "duration": 248.0,
+    "url": "https://chzzk.naver.com/video/16856404?currentTime=14088",
+    "youtube_url": "",
+    "youtube_offset_seconds": 0.0,
+    "youtube_offset_source": "",
+    "youtube_offset_score": null,
+    "youtube_offset_coverage_ratio": null,
+    "youtube_offset_chzzk_anchor": null,
+    "youtube_offset_timebase": "",
+    "youtube_offset_anchor_count": null,
+    "youtube_offset_anchor_spread_seconds": null,
+    "youtube_offset_min_score": null,
+    "seek_reliable": true,
+    "embed": "https://chzzk.naver.com/video/16856404?currentTime=14088",
+    "embed_kind": "chzzk",
+    "thumb": "chzzk-16856404-14088.webp",
+    "session_count": 1,
+    "take_count": 1,
+    "is_first": true,
+    "gap_days": null,
+    "is_retry": false
+   },
+   {
+    "perf_id": "chzzk:16856404#14501",
+    "session_id": "chzzk-16856404",
+    "song_num": 20,
+    "title": "구 지배자의 캐롤",
+    "artist": "크툴루",
+    "genre": "J-POP/애니",
+    "song_id": "k51GTGYixHjnocRtyVMw",
+    "performance_type": "vocal",
+    "improvised": false,
+    "date": "2026-12-25",
+    "start_time": "04:01:41",
+    "song_start": 14501,
+    "duration": 72.3,
+    "url": "https://chzzk.naver.com/video/16856404?currentTime=14501",
+    "youtube_url": "",
+    "youtube_offset_seconds": 0.0,
+    "youtube_offset_source": "",
+    "youtube_offset_score": null,
+    "youtube_offset_coverage_ratio": null,
+    "youtube_offset_chzzk_anchor": null,
+    "youtube_offset_timebase": "",
+    "youtube_offset_anchor_count": null,
+    "youtube_offset_anchor_spread_seconds": null,
+    "youtube_offset_min_score": null,
+    "seek_reliable": true,
+    "embed": "https://chzzk.naver.com/video/16856404?currentTime=14501",
+    "embed_kind": "chzzk",
+    "thumb": "chzzk-16856404-14501.webp",
+    "session_count": 3,
+    "take_count": 3,
+    "is_first": false,
+    "gap_days": 55,
+    "is_retry": false
+   },
+   {
+    "perf_id": "chzzk:16856404#14721",
+    "session_id": "chzzk-16856404",
+    "song_num": 21,
+    "title": "뉴 지배자의 캐롤",
+    "artist": "후지와라 하가네",
+    "genre": "VOCALOID",
+    "song_id": "O5TX9twWKnvy2PglSfMw",
+    "performance_type": "vocal",
+    "improvised": false,
+    "date": "2026-12-25",
+    "start_time": "04:05:21",
+    "song_start": 14721,
+    "duration": 165.8,
+    "url": "https://chzzk.naver.com/video/16856404?currentTime=14721",
+    "youtube_url": "",
+    "youtube_offset_seconds": 0.0,
+    "youtube_offset_source": "",
+    "youtube_offset_score": null,
+    "youtube_offset_coverage_ratio": null,
+    "youtube_offset_chzzk_anchor": null,
+    "youtube_offset_timebase": "",
+    "youtube_offset_anchor_count": null,
+    "youtube_offset_anchor_spread_seconds": null,
+    "youtube_offset_min_score": null,
+    "seek_reliable": true,
+    "embed": "https://chzzk.naver.com/video/16856404?currentTime=14721",
+    "embed_kind": "chzzk",
+    "thumb": "chzzk-16856404-14721.webp",
+    "session_count": 2,
+    "take_count": 2,
+    "is_first": false,
+    "gap_days": 55,
+    "is_retry": false
    }
   ],
   "thumbs": {
@@ -120269,7 +122070,28 @@
    "chzzk-16567353-5754.webp": "thumbs/chzzk-16567353-5754.webp",
    "chzzk-16567353-1242.webp": "thumbs/chzzk-16567353-1242.webp",
    "chzzk-16567353-2833.webp": "thumbs/chzzk-16567353-2833.webp",
-   "chzzk-16815161-11661.webp": "thumbs/chzzk-16815161-11661.webp"
+   "chzzk-16815161-11661.webp": "thumbs/chzzk-16815161-11661.webp",
+   "chzzk-16856404-5415.webp": "thumbs/chzzk-16856404-5415.webp",
+   "chzzk-16856404-5860.webp": "thumbs/chzzk-16856404-5860.webp",
+   "chzzk-16856404-13215.webp": "thumbs/chzzk-16856404-13215.webp",
+   "chzzk-16856404-11916.webp": "thumbs/chzzk-16856404-11916.webp",
+   "chzzk-16856404-6859.webp": "thumbs/chzzk-16856404-6859.webp",
+   "chzzk-16856404-9953.webp": "thumbs/chzzk-16856404-9953.webp",
+   "chzzk-16856404-7230.webp": "thumbs/chzzk-16856404-7230.webp",
+   "chzzk-16856404-6403.webp": "thumbs/chzzk-16856404-6403.webp",
+   "chzzk-16856404-9500.webp": "thumbs/chzzk-16856404-9500.webp",
+   "chzzk-16856404-14088.webp": "thumbs/chzzk-16856404-14088.webp",
+   "chzzk-16856404-4537.webp": "thumbs/chzzk-16856404-4537.webp",
+   "chzzk-16856404-11273.webp": "thumbs/chzzk-16856404-11273.webp",
+   "chzzk-16856404-14721.webp": "thumbs/chzzk-16856404-14721.webp",
+   "chzzk-16856404-10418.webp": "thumbs/chzzk-16856404-10418.webp",
+   "chzzk-16856404-5127.webp": "thumbs/chzzk-16856404-5127.webp",
+   "chzzk-16856404-8699.webp": "thumbs/chzzk-16856404-8699.webp",
+   "chzzk-16856404-6076.webp": "thumbs/chzzk-16856404-6076.webp",
+   "chzzk-16856404-7616.webp": "thumbs/chzzk-16856404-7616.webp",
+   "chzzk-16856404-13715.webp": "thumbs/chzzk-16856404-13715.webp",
+   "chzzk-16856404-14501.webp": "thumbs/chzzk-16856404-14501.webp",
+   "chzzk-16856404-5620.webp": "thumbs/chzzk-16856404-5620.webp"
   },
   "placeholder": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='180'><rect width='320' height='180' fill='%231D2024'/></svg>",
   "articles": {
@@ -121801,6 +123623,42 @@
         "at": 28888,
         "label": "오타마톤으로 다시 연주한 〈잠자〉",
         "image": "thumbs/curation-16315070-revision-zamza-otamatone.webp"
+       }
+      ]
+     }
+    ]
+   },
+   "chzzk-16856404": {
+    "publication_status": "publication-ready",
+    "privacy": "passed",
+    "kicker": "2026-12-25 · 방송 뉴스",
+    "headline": "크리스마스 메들리에서 다시 튼 ‘잼민레카’ 녹음 두 편",
+    "sections": [
+     {
+      "id": "chzzk-16856404-old-recordings",
+      "type": "예전 녹음 다시 듣기",
+      "title": "크리스마스 메들리에서 다시 튼 ‘잼민레카’ 녹음 두 편",
+      "summary": "12월 25일 크리스마스 메들리에서 유레카는 〈업스트랙 넌센스〉를 부른 뒤, 같은 곡의 ‘잼민레카 보컬로이드 ver’를 틀었다. 재생 중 음량을 낮추고 잘 들리는지 물었다. 채팅에서는 누구의 목소리인지 묻고 보컬로이드 특유의 기계음에 관해 이야기했다.\n\n이어서 유레카는 ‘잼민레카 ver’ 〈로스트 원의 호곡〉을 들려줬다. 녹음을 틀어 둔 채 영어로 부르는 것과 번역에 관해 이야기했고, 채팅에서는 믹싱 전 버전이 있는지도 물었다. 약 4분 뒤 유레카는 같은 곡을 영어로 직접 불렀다.",
+      "image": "thumbs/curation-16856404-old-recordings.webp",
+      "hero": {
+       "title": "〈업스트랙 넌센스〉의 과거 보컬로이드 버전",
+       "at": 12334
+      },
+      "moments": [
+       {
+        "title": "〈업스트랙 넌센스〉",
+        "at": 12334,
+        "label": "잼민레카 보컬로이드 ver"
+       },
+       {
+        "title": "〈로스트 원의 호곡〉",
+        "at": 12974,
+        "label": "잼민레카 ver"
+       },
+       {
+        "title": "〈로스트 원의 호곡〉",
+        "at": 13215,
+        "label": "영어 라이브"
        }
       ]
      }
@@ -123767,7 +125625,7 @@
      "에빌리오스",
      "카가미네 렌"
     ],
-    "n": 0,
+    "n": 1,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -124157,7 +126015,7 @@
      "카가미네 린",
      "카가미네 렌"
     ],
-    "n": 0,
+    "n": 1,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -124354,7 +126212,7 @@
      "Disney",
      "할로윈"
     ],
-    "n": 1,
+    "n": 2,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -124775,7 +126633,7 @@
     "k": [
      "Fukase"
     ],
-    "n": 0,
+    "n": 1,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -125143,7 +127001,7 @@
     "k": [
      "하츠네 미쿠"
     ],
-    "n": 0,
+    "n": 1,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -125177,7 +127035,7 @@
     "k": [
      "Chistmas"
     ],
-    "n": 0,
+    "n": 1,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -125246,7 +127104,7 @@
     "k": [
      "Dex"
     ],
-    "n": 0,
+    "n": 1,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -125383,7 +127241,7 @@
     "k": [
      "하츠네 미쿠"
     ],
-    "n": 0,
+    "n": 1,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -126315,7 +128173,7 @@
      "사토이시 유카",
      "할로윈"
     ],
-    "n": 1,
+    "n": 2,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -126684,7 +128542,7 @@
     "k": [
      "카가미네 린"
     ],
-    "n": 0,
+    "n": 1,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -127696,7 +129554,7 @@
     "a": "M!LK",
     "g": "J-POP/애니",
     "k": [],
-    "n": 1,
+    "n": 2,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -129242,7 +131100,7 @@
      "카가미네 렌",
      "카가미네 린"
     ],
-    "n": 2,
+    "n": 3,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -129336,7 +131194,7 @@
     "k": [
      "카가미네 렌"
     ],
-    "n": 0,
+    "n": 1,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -130488,7 +132346,7 @@
     "k": [
      "할로윈"
     ],
-    "n": 2,
+    "n": 3,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -130537,7 +132395,7 @@
     "k": [
      "카가미네 린"
     ],
-    "n": 7,
+    "n": 8,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -131129,7 +132987,7 @@
     "k": [
      "오소마츠상"
     ],
-    "n": 1,
+    "n": 2,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -131663,7 +133521,7 @@
      "VY1",
      "포요로이드"
     ],
-    "n": 0,
+    "n": 1,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -131732,7 +133590,7 @@
     "k": [
      "아마츠키"
     ],
-    "n": 0,
+    "n": 1,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -133416,7 +135274,7 @@
     "k": [
      "하츠네 미쿠"
     ],
-    "n": 0,
+    "n": 1,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -133924,37 +135782,37 @@
    }
   ],
   "meta": {
-   "sessions": 48,
+   "sessions": 49,
    "date_first": "2026-07-04",
-   "date_last": "2026-12-23",
+   "date_last": "2026-12-25",
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "4dbb12a77087388a",
+   "source_revision": "07d60a7bdf1a5fb9",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-25T03:53:57.333198+00:00",
-   "performances": 1294,
-   "songs": 1043,
+   "generated_at": "2026-12-26T00:49:47.615408+00:00",
+   "performances": 1315,
+   "songs": 1045,
    "articles": 21,
    "articles_enabled": true,
-   "thumbnails": 1294
+   "thumbnails": 1315
   }
  },
  "stats": {
   "overview": {
-   "sessions": 48,
+   "sessions": 49,
    "date_first": "2026-07-04",
-   "date_last": "2026-12-23",
-   "broadcast_hours": 376.6,
-   "performances": 1288,
-   "performances_excluded": 6,
-   "unique_songs": 605,
+   "date_last": "2026-12-25",
+   "broadcast_hours": 386.5,
+   "performances": 1307,
+   "performances_excluded": 8,
+   "unique_songs": 617,
    "catalog_songs": 1028,
-   "coverage": 0.5885,
-   "sing_hours": 78.0,
-   "avg_song_seconds": 218.1,
-   "unknown_titles": 6,
+   "coverage": 0.6002,
+   "sing_hours": 79.2,
+   "avg_song_seconds": 218.0,
+   "unknown_titles": 8,
    "unmeasured_count": 0
   },
   "gaps": [
@@ -133973,30 +135831,30 @@
     "color": "#00ffa3",
     "catalog_count": 507,
     "catalog_share": 0.4932,
-    "performed_count": 514,
-    "performed_share": 0.3991,
-    "unique_songs": 263,
-    "coverage": 0.5187
+    "performed_count": 528,
+    "performed_share": 0.404,
+    "unique_songs": 273,
+    "coverage": 0.5385
    },
    {
     "genre": "J-POP/애니",
     "color": "#4dd8ff",
     "catalog_count": 291,
     "catalog_share": 0.2831,
-    "performed_count": 473,
-    "performed_share": 0.3672,
-    "unique_songs": 198,
-    "coverage": 0.6804
+    "performed_count": 476,
+    "performed_share": 0.3642,
+    "unique_songs": 199,
+    "coverage": 0.6838
    },
    {
     "genre": "ENGLISH/영어",
     "color": "#c08cff",
     "catalog_count": 146,
     "catalog_share": 0.142,
-    "performed_count": 156,
-    "performed_share": 0.1211,
-    "unique_songs": 76,
-    "coverage": 0.5205
+    "performed_count": 158,
+    "performed_share": 0.1209,
+    "unique_songs": 77,
+    "coverage": 0.5274
    },
    {
     "genre": "OTHERS/기타",
@@ -134004,7 +135862,7 @@
     "catalog_count": 62,
     "catalog_share": 0.0603,
     "performed_count": 93,
-    "performed_share": 0.0722,
+    "performed_share": 0.0712,
     "unique_songs": 40,
     "coverage": 0.6452
    },
@@ -134014,7 +135872,7 @@
     "catalog_count": 22,
     "catalog_share": 0.0214,
     "performed_count": 43,
-    "performed_share": 0.0334,
+    "performed_share": 0.0329,
     "unique_songs": 19,
     "coverage": 0.8636
    },
@@ -134024,7 +135882,7 @@
     "catalog_count": 0,
     "catalog_share": 0.0,
     "performed_count": 9,
-    "performed_share": 0.007,
+    "performed_share": 0.0069,
     "unique_songs": 9,
     "coverage": 0
    }
@@ -134966,6 +136824,93 @@
     ]
    },
    {
+    "song_id": "kIelvPoIRED1HqH6Y4Q1",
+    "title": "로스트 원의 호곡",
+    "artist": "Neru",
+    "genre": "VOCALOID",
+    "tags": [
+     "카가미네 린"
+    ],
+    "count": 8,
+    "first_date": "2026-07-28",
+    "last_date": "2026-12-25",
+    "avg_duration": 211.0,
+    "performances": [
+     {
+      "perf_id": "chzzk:14411850#8150",
+      "session_id": "chzzk-14411850",
+      "date": "2026-07-28",
+      "start_time": "02:15:51",
+      "url": "https://chzzk.naver.com/video/14411850?currentTime=8150",
+      "duration": 212.2,
+      "confidence": "high"
+     },
+     {
+      "perf_id": "chzzk:14489268#12485",
+      "session_id": "chzzk-14489268",
+      "date": "2026-08-01",
+      "start_time": "03:28:02",
+      "url": "https://chzzk.naver.com/video/14489268?currentTime=12484",
+      "duration": 217.48,
+      "confidence": "high"
+     },
+     {
+      "perf_id": "chzzk:15051325#15614",
+      "session_id": "chzzk-15051325",
+      "date": "2026-09-05",
+      "start_time": "04:20:08",
+      "url": "https://youtu.be/dD6Q0TTXg8s?t=15609",
+      "duration": 215.4,
+      "confidence": "high"
+     },
+     {
+      "perf_id": "chzzk:15631910#23487",
+      "session_id": "chzzk-15631910",
+      "date": "2026-10-11",
+      "start_time": "06:31:26",
+      "url": "https://youtu.be/vZ6ClYOvhJs?t=23482",
+      "duration": 127.2,
+      "confidence": "high"
+     },
+     {
+      "perf_id": "chzzk:15691598#14968",
+      "session_id": "chzzk-15691598",
+      "date": "2026-10-15",
+      "start_time": "04:09:26",
+      "url": "https://youtu.be/FdfKDsJQFYg?t=14963",
+      "duration": 233.0,
+      "confidence": "high"
+     },
+     {
+      "perf_id": "chzzk:16121644#28990",
+      "session_id": "chzzk-16121644",
+      "date": "2026-11-10",
+      "start_time": "08:03:10",
+      "url": "https://youtu.be/A6Yfpw3mUpI?t=28988",
+      "duration": 242.0,
+      "confidence": "reference"
+     },
+     {
+      "perf_id": "chzzk:16451052#20152",
+      "session_id": "chzzk-16451052",
+      "date": "2026-12-01",
+      "start_time": "05:35:52",
+      "url": "https://youtu.be/PiN_61Mumyk?t=20148",
+      "duration": 229.0,
+      "confidence": "reference"
+     },
+     {
+      "perf_id": "chzzk:16856404#13215",
+      "session_id": "chzzk-16856404",
+      "date": "2026-12-25",
+      "start_time": "03:40:15",
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=13215",
+      "duration": 211.6,
+      "confidence": "estimated_for_chapter"
+     }
+    ]
+   },
+   {
     "song_id": "n1fHCWsT5EXxSIHKAAsM",
     "title": "서방님과 러브러브 러브송",
     "artist": "카네코 마유미, 쿠시타 마인",
@@ -135384,84 +137329,6 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=14881",
       "duration": 217.2,
       "confidence": "high"
-     }
-    ]
-   },
-   {
-    "song_id": "kIelvPoIRED1HqH6Y4Q1",
-    "title": "로스트 원의 호곡",
-    "artist": "Neru",
-    "genre": "VOCALOID",
-    "tags": [
-     "카가미네 린"
-    ],
-    "count": 7,
-    "first_date": "2026-07-28",
-    "last_date": "2026-12-01",
-    "avg_duration": 210.9,
-    "performances": [
-     {
-      "perf_id": "chzzk:14411850#8150",
-      "session_id": "chzzk-14411850",
-      "date": "2026-07-28",
-      "start_time": "02:15:51",
-      "url": "https://chzzk.naver.com/video/14411850?currentTime=8150",
-      "duration": 212.2,
-      "confidence": "high"
-     },
-     {
-      "perf_id": "chzzk:14489268#12485",
-      "session_id": "chzzk-14489268",
-      "date": "2026-08-01",
-      "start_time": "03:28:02",
-      "url": "https://chzzk.naver.com/video/14489268?currentTime=12484",
-      "duration": 217.48,
-      "confidence": "high"
-     },
-     {
-      "perf_id": "chzzk:15051325#15614",
-      "session_id": "chzzk-15051325",
-      "date": "2026-09-05",
-      "start_time": "04:20:08",
-      "url": "https://youtu.be/dD6Q0TTXg8s?t=15609",
-      "duration": 215.4,
-      "confidence": "high"
-     },
-     {
-      "perf_id": "chzzk:15631910#23487",
-      "session_id": "chzzk-15631910",
-      "date": "2026-10-11",
-      "start_time": "06:31:26",
-      "url": "https://youtu.be/vZ6ClYOvhJs?t=23482",
-      "duration": 127.2,
-      "confidence": "high"
-     },
-     {
-      "perf_id": "chzzk:15691598#14968",
-      "session_id": "chzzk-15691598",
-      "date": "2026-10-15",
-      "start_time": "04:09:26",
-      "url": "https://youtu.be/FdfKDsJQFYg?t=14963",
-      "duration": 233.0,
-      "confidence": "high"
-     },
-     {
-      "perf_id": "chzzk:16121644#28990",
-      "session_id": "chzzk-16121644",
-      "date": "2026-11-10",
-      "start_time": "08:03:10",
-      "url": "https://youtu.be/A6Yfpw3mUpI?t=28988",
-      "duration": 242.0,
-      "confidence": "reference"
-     },
-     {
-      "perf_id": "chzzk:16451052#20152",
-      "session_id": "chzzk-16451052",
-      "date": "2026-12-01",
-      "start_time": "05:35:52",
-      "url": "https://youtu.be/PiN_61Mumyk?t=20148",
-      "duration": 229.0,
-      "confidence": "reference"
      }
     ]
    },
@@ -140684,6 +142551,48 @@
     ]
    },
    {
+    "song_id": "k51GTGYixHjnocRtyVMw",
+    "title": "구 지배자의 캐롤",
+    "artist": "크툴루",
+    "genre": "J-POP/애니",
+    "tags": [
+     "할로윈"
+    ],
+    "count": 3,
+    "first_date": "2026-10-17",
+    "last_date": "2026-12-25",
+    "avg_duration": 81.6,
+    "performances": [
+     {
+      "perf_id": "chzzk:15728020#28614",
+      "session_id": "chzzk-15728020",
+      "date": "2026-10-17",
+      "start_time": "07:56:54",
+      "url": "https://youtu.be/vB3isf8kHW0?t=28609",
+      "duration": 70.6,
+      "confidence": "medium"
+     },
+     {
+      "perf_id": "chzzk:15954222#7113",
+      "session_id": "chzzk-15954222",
+      "date": "2026-10-31",
+      "start_time": "01:58:33",
+      "url": "https://youtu.be/by5gO3_jhCM?t=7111",
+      "duration": 102.0,
+      "confidence": "reference"
+     },
+     {
+      "perf_id": "chzzk:16856404#14501",
+      "session_id": "chzzk-16856404",
+      "date": "2026-12-25",
+      "start_time": "04:01:41",
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=14501",
+      "duration": 72.3,
+      "confidence": "estimated_for_chapter"
+     }
+    ]
+   },
+   {
     "song_id": "ch1d3WrMQbcpHxRU0udq",
     "title": "누군가의 심장이 될 수 있다면",
     "artist": "유리이 카논",
@@ -141175,6 +143084,49 @@
       "url": "https://youtu.be/vZ6ClYOvhJs?t=10865",
       "duration": 250.5,
       "confidence": "high"
+     }
+    ]
+   },
+   {
+    "song_id": "dxF1NE5RuOFrYtWrZUcm",
+    "title": "병명은 사랑이었다",
+    "artist": "Neru",
+    "genre": "VOCALOID",
+    "tags": [
+     "카가미네 렌",
+     "카가미네 린"
+    ],
+    "count": 3,
+    "first_date": "2026-08-07",
+    "last_date": "2026-12-25",
+    "avg_duration": 240.3,
+    "performances": [
+     {
+      "perf_id": "chzzk:14575080#12511",
+      "session_id": "chzzk-14575080",
+      "date": "2026-08-07",
+      "start_time": "03:28:31",
+      "url": "https://chzzk.naver.com/video/14575080?currentTime=12511",
+      "duration": 231.76,
+      "confidence": "high"
+     },
+     {
+      "perf_id": "chzzk:14617716#18002",
+      "session_id": "chzzk-14617716",
+      "date": "2026-08-09",
+      "start_time": "05:00:02",
+      "url": "https://chzzk.naver.com/video/14617716?currentTime=18001",
+      "duration": 260.5,
+      "confidence": "high"
+     },
+     {
+      "perf_id": "chzzk:16856404#7230",
+      "session_id": "chzzk-16856404",
+      "date": "2026-12-25",
+      "start_time": "02:00:30",
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=7230",
+      "duration": 228.65,
+      "confidence": "estimated_for_chapter"
      }
     ]
    },
@@ -143357,6 +145309,41 @@
     ]
    },
    {
+    "song_id": "D8XgYiED6yLgyhbTbNkv",
+    "title": "Oogie Boogie's Song",
+    "artist": "에드 아이보리, 켄 페이지",
+    "genre": "ENGLISH/영어",
+    "tags": [
+     "The Nightmare Before Christmas",
+     "Disney",
+     "할로윈"
+    ],
+    "count": 2,
+    "first_date": "2026-10-31",
+    "last_date": "2026-12-25",
+    "avg_duration": 195.0,
+    "performances": [
+     {
+      "perf_id": "chzzk:15954222#6094",
+      "session_id": "chzzk-15954222",
+      "date": "2026-10-31",
+      "start_time": "01:41:34",
+      "url": "https://youtu.be/by5gO3_jhCM?t=6092",
+      "duration": 195.6,
+      "confidence": "reference"
+     },
+     {
+      "perf_id": "chzzk:16856404#6076",
+      "session_id": "chzzk-16856404",
+      "date": "2026-12-25",
+      "start_time": "01:41:16",
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=6076",
+      "duration": 194.35,
+      "confidence": "estimated_for_chapter"
+     }
+    ]
+   },
+   {
     "song_id": "nsmeKTNwFH3pZVvyP1Uq",
     "title": "Other Friends",
     "artist": "Steven Universe",
@@ -144062,39 +146049,6 @@
     ]
    },
    {
-    "song_id": "k51GTGYixHjnocRtyVMw",
-    "title": "구 지배자의 캐롤",
-    "artist": "크툴루",
-    "genre": "J-POP/애니",
-    "tags": [
-     "할로윈"
-    ],
-    "count": 2,
-    "first_date": "2026-10-17",
-    "last_date": "2026-10-31",
-    "avg_duration": 86.3,
-    "performances": [
-     {
-      "perf_id": "chzzk:15728020#28614",
-      "session_id": "chzzk-15728020",
-      "date": "2026-10-17",
-      "start_time": "07:56:54",
-      "url": "https://youtu.be/vB3isf8kHW0?t=28609",
-      "duration": 70.6,
-      "confidence": "medium"
-     },
-     {
-      "perf_id": "chzzk:15954222#7113",
-      "session_id": "chzzk-15954222",
-      "date": "2026-10-31",
-      "start_time": "01:58:33",
-      "url": "https://youtu.be/by5gO3_jhCM?t=7111",
-      "duration": 102.0,
-      "confidence": "reference"
-     }
-    ]
-   },
-   {
     "song_id": "Nojh9TaOFwoLFE4eGtp2",
     "title": "긍지 높은 아이돌",
     "artist": "Honeyworks",
@@ -144323,6 +146277,37 @@
     ]
    },
    {
+    "song_id": "WTqJSW8dwJUj1Q8OTKTb",
+    "title": "너무 좋아서 멸망",
+    "artist": "M!LK",
+    "genre": "J-POP/애니",
+    "tags": [],
+    "count": 2,
+    "first_date": "2026-10-17",
+    "last_date": "2026-12-25",
+    "avg_duration": 205.9,
+    "performances": [
+     {
+      "perf_id": "chzzk:15728020#21155",
+      "session_id": "chzzk-15728020",
+      "date": "2026-10-17",
+      "start_time": "05:52:34",
+      "url": "https://youtu.be/vB3isf8kHW0?t=21150",
+      "duration": 205.7,
+      "confidence": "high"
+     },
+     {
+      "perf_id": "chzzk:16856404#7616",
+      "session_id": "chzzk-16856404",
+      "date": "2026-12-25",
+      "start_time": "02:06:56",
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=7616",
+      "duration": 206.1,
+      "confidence": "estimated_for_chapter"
+     }
+    ]
+   },
+   {
     "song_id": "toppyng-cmvrfymni000r01ljrr33zn26",
     "title": "너의 밤하늘 초계반",
     "artist": "Orangestar",
@@ -144414,6 +146399,40 @@
       "url": "https://chzzk.naver.com/video/14524675?currentTime=12995",
       "duration": 206.28,
       "confidence": "high"
+     }
+    ]
+   },
+   {
+    "song_id": "O5TX9twWKnvy2PglSfMw",
+    "title": "뉴 지배자의 캐롤 🌸🗡️🐙",
+    "artist": "후지와라 하가네",
+    "genre": "VOCALOID",
+    "tags": [
+     "사토이시 유카",
+     "할로윈"
+    ],
+    "count": 2,
+    "first_date": "2026-10-31",
+    "last_date": "2026-12-25",
+    "avg_duration": 167.9,
+    "performances": [
+     {
+      "perf_id": "chzzk:15954222#7399",
+      "session_id": "chzzk-15954222",
+      "date": "2026-10-31",
+      "start_time": "02:03:19",
+      "url": "https://youtu.be/by5gO3_jhCM?t=7397",
+      "duration": 170.0,
+      "confidence": "reference"
+     },
+     {
+      "perf_id": "chzzk:16856404#14721",
+      "session_id": "chzzk-16856404",
+      "date": "2026-12-25",
+      "start_time": "04:05:21",
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=14721",
+      "duration": 165.8,
+      "confidence": "estimated_for_chapter"
      }
     ]
    },
@@ -145033,40 +147052,6 @@
       "start_time": "04:21:36",
       "url": "https://chzzk.naver.com/video/14524675?currentTime=15695",
       "duration": 237.52,
-      "confidence": "high"
-     }
-    ]
-   },
-   {
-    "song_id": "dxF1NE5RuOFrYtWrZUcm",
-    "title": "병명은 사랑이었다",
-    "artist": "Neru",
-    "genre": "VOCALOID",
-    "tags": [
-     "카가미네 렌",
-     "카가미네 린"
-    ],
-    "count": 2,
-    "first_date": "2026-08-07",
-    "last_date": "2026-08-09",
-    "avg_duration": 246.1,
-    "performances": [
-     {
-      "perf_id": "chzzk:14575080#12511",
-      "session_id": "chzzk-14575080",
-      "date": "2026-08-07",
-      "start_time": "03:28:31",
-      "url": "https://chzzk.naver.com/video/14575080?currentTime=12511",
-      "duration": 231.76,
-      "confidence": "high"
-     },
-     {
-      "perf_id": "chzzk:14617716#18002",
-      "session_id": "chzzk-14617716",
-      "date": "2026-08-09",
-      "start_time": "05:00:02",
-      "url": "https://chzzk.naver.com/video/14617716?currentTime=18001",
-      "duration": 260.5,
       "confidence": "high"
      }
     ]
@@ -145823,6 +147808,39 @@
       "url": "https://chzzk.naver.com/video/14617716?currentTime=10503",
       "duration": 273.02,
       "confidence": "high"
+     }
+    ]
+   },
+   {
+    "song_id": "mlKX8Z787MiYqtV861Ry",
+    "title": "여기는 리얼충박멸위원회입니다",
+    "artist": "우타타",
+    "genre": "VOCALOID",
+    "tags": [
+     "오소마츠상"
+    ],
+    "count": 2,
+    "first_date": "2026-10-31",
+    "last_date": "2026-12-25",
+    "avg_duration": 268.7,
+    "performances": [
+     {
+      "perf_id": "chzzk:15954222#24762",
+      "session_id": "chzzk-15954222",
+      "date": "2026-10-31",
+      "start_time": "06:52:42",
+      "url": "https://youtu.be/by5gO3_jhCM?t=24760",
+      "duration": 267.0,
+      "confidence": "reference"
+     },
+     {
+      "perf_id": "chzzk:16856404#4537",
+      "session_id": "chzzk-16856404",
+      "date": "2026-12-25",
+      "start_time": "01:15:37",
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=4537",
+      "duration": 270.4,
+      "confidence": "estimated_for_chapter"
      }
     ]
    },
@@ -147147,6 +149165,31 @@
     ]
    },
    {
+    "song_id": "AQcFy9dhidJkqxRdRojg",
+    "title": "5번째의 피에로",
+    "artist": "mothy",
+    "genre": "VOCALOID",
+    "tags": [
+     "에빌리오스",
+     "카가미네 렌"
+    ],
+    "count": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "avg_duration": 248.0,
+    "performances": [
+     {
+      "perf_id": "chzzk:16856404#14088",
+      "session_id": "chzzk-16856404",
+      "date": "2026-12-25",
+      "start_time": "03:54:48",
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=14088",
+      "duration": 248.0,
+      "confidence": "estimated_for_chapter"
+     }
+    ]
+   },
+   {
     "song_id": "QknfdtYM009Ha0zdokAJ",
     "title": "7 years",
     "artist": "Lukas Graham",
@@ -147753,6 +149796,30 @@
     ]
    },
    {
+    "song_id": "IQ8qCPIHhNleFoAbSEou",
+    "title": "GOD REST YE MERRY GENTLEMEN",
+    "artist": "Pentatonix",
+    "genre": "ENGLISH/영어",
+    "tags": [
+     "Chistmas"
+    ],
+    "count": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "avg_duration": 146.8,
+    "performances": [
+     {
+      "perf_id": "chzzk:16856404#5127",
+      "session_id": "chzzk-16856404",
+      "date": "2026-12-25",
+      "start_time": "01:25:27",
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=5127",
+      "duration": 146.75,
+      "confidence": "estimated_for_chapter"
+     }
+    ]
+   },
+   {
     "song_id": "72wVzKahoDB2w7ZnVhd8",
     "title": "GODS",
     "artist": "New Jeans",
@@ -147886,6 +149953,30 @@
       "url": "https://youtu.be/Bnziwwt3AeA?t=21778",
       "duration": 170.1,
       "confidence": "high"
+     }
+    ]
+   },
+   {
+    "song_id": "IwPlrt0XZouV1DmJZhoe",
+    "title": "Honey I'm Home",
+    "artist": "GHOST",
+    "genre": "VOCALOID",
+    "tags": [
+     "Dex"
+    ],
+    "count": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "avg_duration": 212.7,
+    "performances": [
+     {
+      "perf_id": "chzzk:16856404#9500",
+      "session_id": "chzzk-16856404",
+      "date": "2026-12-25",
+      "start_time": "02:38:20",
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=9500",
+      "duration": 212.65,
+      "confidence": "estimated_for_chapter"
      }
     ]
    },
@@ -148237,32 +150328,6 @@
       "url": "https://youtu.be/vZ6ClYOvhJs?t=19152",
       "duration": 235.1,
       "confidence": "high"
-     }
-    ]
-   },
-   {
-    "song_id": "D8XgYiED6yLgyhbTbNkv",
-    "title": "Oogie Boogie's Song",
-    "artist": "에드 아이보리, 켄 페이지",
-    "genre": "ENGLISH/영어",
-    "tags": [
-     "The Nightmare Before Christmas",
-     "Disney",
-     "할로윈"
-    ],
-    "count": 1,
-    "first_date": "2026-10-31",
-    "last_date": "2026-10-31",
-    "avg_duration": 195.6,
-    "performances": [
-     {
-      "perf_id": "chzzk:15954222#6094",
-      "session_id": "chzzk-15954222",
-      "date": "2026-10-31",
-      "start_time": "01:41:34",
-      "url": "https://youtu.be/by5gO3_jhCM?t=6092",
-      "duration": 195.6,
-      "confidence": "reference"
      }
     ]
    },
@@ -148724,6 +150789,30 @@
       "url": "https://youtu.be/lFGqJ4we-rI?t=12130",
       "duration": 231.0,
       "confidence": "reference"
+     }
+    ]
+   },
+   {
+    "song_id": "GDqWXeH8asFRysJ7AyiV",
+    "title": "The Court Jester",
+    "artist": "thquib",
+    "genre": "VOCALOID",
+    "tags": [
+     "Fukase"
+    ],
+    "count": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "avg_duration": 342.5,
+    "performances": [
+     {
+      "perf_id": "chzzk:16856404#8699",
+      "session_id": "chzzk-16856404",
+      "date": "2026-12-25",
+      "start_time": "02:24:59",
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=8699",
+      "duration": 342.5,
+      "confidence": "estimated_for_chapter"
      }
     ]
    },
@@ -149595,28 +151684,6 @@
     ]
    },
    {
-    "song_id": "WTqJSW8dwJUj1Q8OTKTb",
-    "title": "너무 좋아서 멸망",
-    "artist": "M!LK",
-    "genre": "J-POP/애니",
-    "tags": [],
-    "count": 1,
-    "first_date": "2026-10-17",
-    "last_date": "2026-10-17",
-    "avg_duration": 205.7,
-    "performances": [
-     {
-      "perf_id": "chzzk:15728020#21155",
-      "session_id": "chzzk-15728020",
-      "date": "2026-10-17",
-      "start_time": "05:52:34",
-      "url": "https://youtu.be/vB3isf8kHW0?t=21150",
-      "duration": 205.7,
-      "confidence": "high"
-     }
-    ]
-   },
-   {
     "song_id": "Xnw1UM6S7wo39YaO4pnP",
     "title": "너의 밤이 밝아올 때까지",
     "artist": "카사무라 토타",
@@ -149734,27 +151801,26 @@
     ]
    },
    {
-    "song_id": "O5TX9twWKnvy2PglSfMw",
-    "title": "뉴 지배자의 캐롤 🌸🗡️🐙",
-    "artist": "후지와라 하가네",
+    "song_id": "eSERHUkxMyRAEl3xPODN",
+    "title": "누구라도 좋으니까 연애하고 싶어!!",
+    "artist": "탁구소년",
     "genre": "VOCALOID",
     "tags": [
-     "사토이시 유카",
-     "할로윈"
+     "카가미네 렌"
     ],
     "count": 1,
-    "first_date": "2026-10-31",
-    "last_date": "2026-10-31",
-    "avg_duration": 170.0,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "avg_duration": 64.3,
     "performances": [
      {
-      "perf_id": "chzzk:15954222#7399",
-      "session_id": "chzzk-15954222",
-      "date": "2026-10-31",
-      "start_time": "02:03:19",
-      "url": "https://youtu.be/by5gO3_jhCM?t=7397",
-      "duration": 170.0,
-      "confidence": "reference"
+      "perf_id": "chzzk:16856404#5860",
+      "session_id": "chzzk-16856404",
+      "date": "2026-12-25",
+      "start_time": "01:37:40",
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=5860",
+      "duration": 64.35,
+      "confidence": "estimated_for_chapter"
      }
     ]
    },
@@ -150240,6 +152306,31 @@
     ]
    },
    {
+    "song_id": "Bzw1hnFaq60vVnbnxHsx",
+    "title": "뒈져버리자",
+    "artist": "Neru",
+    "genre": "VOCALOID",
+    "tags": [
+     "카가미네 린",
+     "카가미네 렌"
+    ],
+    "count": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "avg_duration": 201.8,
+    "performances": [
+     {
+      "perf_id": "chzzk:16856404#6859",
+      "session_id": "chzzk-16856404",
+      "date": "2026-12-25",
+      "start_time": "01:54:19",
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=6859",
+      "duration": 201.8,
+      "confidence": "estimated_for_chapter"
+     }
+    ]
+   },
+   {
     "song_id": "zo7P4hXSBTypRCoZK7RV",
     "title": "뒤죽박죽 시끄러-!",
     "artist": "오와타",
@@ -150553,6 +152644,32 @@
       "url": "https://chzzk.naver.com/video/14575080?currentTime=24061",
       "duration": 180.9,
       "confidence": "high"
+     }
+    ]
+   },
+   {
+    "song_id": "pkDCSr7XNHjrndPj9aaQ",
+    "title": "마음 편히 안락사",
+    "artist": "PEPOYO",
+    "genre": "VOCALOID",
+    "tags": [
+     "하츠네 미쿠",
+     "VY1",
+     "포요로이드"
+    ],
+    "count": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "avg_duration": 247.8,
+    "performances": [
+     {
+      "perf_id": "chzzk:16856404#9953",
+      "session_id": "chzzk-16856404",
+      "date": "2026-12-25",
+      "start_time": "02:45:53",
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=9953",
+      "duration": 247.85,
+      "confidence": "estimated_for_chapter"
      }
     ]
    },
@@ -151272,6 +153389,30 @@
     ]
    },
    {
+    "song_id": "JVYWRtqDwE5bryID3Zpg",
+    "title": "빛이여",
+    "artist": "키쿠오",
+    "genre": "VOCALOID",
+    "tags": [
+     "하츠네 미쿠"
+    ],
+    "count": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "avg_duration": 268.4,
+    "performances": [
+     {
+      "perf_id": "chzzk:16856404#11273",
+      "session_id": "chzzk-16856404",
+      "date": "2026-12-25",
+      "start_time": "03:07:53",
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=11273",
+      "duration": 268.4,
+      "confidence": "estimated_for_chapter"
+     }
+    ]
+   },
+   {
     "song_id": "KVGGlAp0UOelnaQnw7l4",
     "title": "사랑했는데",
     "artist": "MARETU",
@@ -151810,6 +153951,30 @@
     ]
    },
    {
+    "song_id": "q7Ycg1Si00llYgkDme6U",
+    "title": "신경써 줘",
+    "artist": "마후마후",
+    "genre": "J-POP/애니",
+    "tags": [
+     "아마츠키"
+    ],
+    "count": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "avg_duration": 286.5,
+    "performances": [
+     {
+      "perf_id": "chzzk:16856404#6403",
+      "session_id": "chzzk-16856404",
+      "date": "2026-12-25",
+      "start_time": "01:46:44",
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=6404",
+      "duration": 286.5,
+      "confidence": "estimated_for_chapter"
+     }
+    ]
+   },
+   {
     "song_id": "cYBRm3RFKQ7SB11vULnl",
     "title": "신시대",
     "artist": "나카타 야스타카",
@@ -152219,6 +154384,30 @@
     ]
    },
    {
+    "song_id": "QdSSkRNLRmriMwSyGTqY",
+    "title": "업스트랙 넌센스",
+    "artist": "Neru",
+    "genre": "VOCALOID",
+    "tags": [
+     "카가미네 린"
+    ],
+    "count": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "avg_duration": 229.7,
+    "performances": [
+     {
+      "perf_id": "chzzk:16856404#11916",
+      "session_id": "chzzk-16856404",
+      "date": "2026-12-25",
+      "start_time": "03:18:36",
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=11916",
+      "duration": 229.65,
+      "confidence": "estimated_for_chapter"
+     }
+    ]
+   },
+   {
     "song_id": "toppyng-cmvty615g000701qk75jnzz52",
     "title": "에일리언 에일리언(보사노바)",
     "artist": "자지P",
@@ -152332,30 +154521,6 @@
       "start_time": "01:14:10",
       "url": "https://youtu.be/-vfM59hu5eU?t=4447",
       "duration": 328.7,
-      "confidence": "reference"
-     }
-    ]
-   },
-   {
-    "song_id": "mlKX8Z787MiYqtV861Ry",
-    "title": "여기는 리얼충박멸위원회입니다",
-    "artist": "우타타",
-    "genre": "VOCALOID",
-    "tags": [
-     "오소마츠상"
-    ],
-    "count": 1,
-    "first_date": "2026-10-31",
-    "last_date": "2026-10-31",
-    "avg_duration": 267.0,
-    "performances": [
-     {
-      "perf_id": "chzzk:15954222#24762",
-      "session_id": "chzzk-15954222",
-      "date": "2026-10-31",
-      "start_time": "06:52:42",
-      "url": "https://youtu.be/by5gO3_jhCM?t=24760",
-      "duration": 267.0,
       "confidence": "reference"
      }
     ]
@@ -152665,6 +154830,30 @@
     ]
    },
    {
+    "song_id": "IH1tTLIemVCR854tWcFJ",
+    "title": "이모션을 버려",
+    "artist": "R.I.P",
+    "genre": "VOCALOID",
+    "tags": [
+     "하츠네 미쿠"
+    ],
+    "count": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "avg_duration": 283.5,
+    "performances": [
+     {
+      "perf_id": "chzzk:16856404#10418",
+      "session_id": "chzzk-16856404",
+      "date": "2026-12-25",
+      "start_time": "02:53:39",
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=10419",
+      "duration": 283.5,
+      "confidence": "estimated_for_chapter"
+     }
+    ]
+   },
+   {
     "song_id": "toppyng-cmwl7uvwi000107qcxvp9vamd",
     "title": "익명 M (유메카.ver)",
     "artist": "피노키오",
@@ -152905,6 +155094,30 @@
       "url": "https://youtu.be/lFGqJ4we-rI?t=32747",
       "duration": 276.0,
       "confidence": "reference"
+     }
+    ]
+   },
+   {
+    "song_id": "xufgKEHMpUn9RESjQOqE",
+    "title": "자살충동",
+    "artist": "나시모토 우이",
+    "genre": "VOCALOID",
+    "tags": [
+     "하츠네 미쿠"
+    ],
+    "count": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "avg_duration": 170.0,
+    "performances": [
+     {
+      "perf_id": "chzzk:16856404#13715",
+      "session_id": "chzzk-16856404",
+      "date": "2026-12-25",
+      "start_time": "03:48:35",
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=13715",
+      "duration": 170.0,
+      "confidence": "estimated_for_chapter"
      }
     ]
    },
@@ -168100,6 +170313,231 @@
     ],
     "session_id": "chzzk-16815161",
     "unmeasured_count": 0
+   },
+   {
+    "date": "2026-12-25",
+    "platform": "chzzk",
+    "title": "🍋미국인이지만 한국인딸 키울수잇써🍋",
+    "url": "https://chzzk.naver.com/video/16856404",
+    "song_count": 21,
+    "unmatched": 2,
+    "hours": 9.9,
+    "secs": 35708,
+    "sing_ratio": 0.113,
+    "setlist": [
+     {
+      "t": "여기는 리얼충박멸위원회입니다",
+      "a": "우타타",
+      "s": "01:15:37",
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=4537",
+      "x": false,
+      "id": "mlKX8Z787MiYqtV861Ry",
+      "g": "VOCALOID",
+      "d": 270
+     },
+     {
+      "t": "GOD REST YE MERRY GENTLEMEN",
+      "a": "Pentatonix",
+      "s": "01:25:27",
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=5127",
+      "x": false,
+      "id": "IQ8qCPIHhNleFoAbSEou",
+      "g": "ENGLISH/영어",
+      "d": 146
+     },
+     {
+      "t": "We Wish You a Merry Christmas",
+      "a": "",
+      "s": "01:30:15",
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=5415",
+      "x": true,
+      "id": "",
+      "g": "OTHERS/기타",
+      "d": 102
+     },
+     {
+      "t": "Let It Snow! Let It Snow! Let It Snow!",
+      "a": "",
+      "s": "01:33:40",
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=5620",
+      "x": true,
+      "id": "",
+      "g": "OTHERS/기타",
+      "d": 114
+     },
+     {
+      "t": "누구라도 좋으니까 연애하고 싶어!!",
+      "a": "탁구소년",
+      "s": "01:37:40",
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=5860",
+      "x": false,
+      "id": "eSERHUkxMyRAEl3xPODN",
+      "g": "VOCALOID",
+      "d": 64
+     },
+     {
+      "t": "Oogie Boogie's Song",
+      "a": "에드 아이보리, 켄 페이지",
+      "s": "01:41:16",
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=6076",
+      "x": false,
+      "id": "D8XgYiED6yLgyhbTbNkv",
+      "g": "ENGLISH/영어",
+      "d": 194
+     },
+     {
+      "t": "신경써 줘",
+      "a": "마후마후",
+      "s": "01:46:44",
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=6404",
+      "x": false,
+      "id": "q7Ycg1Si00llYgkDme6U",
+      "g": "J-POP/애니",
+      "d": 286
+     },
+     {
+      "t": "뒈져버리자",
+      "a": "Neru",
+      "s": "01:54:19",
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=6859",
+      "x": false,
+      "id": "Bzw1hnFaq60vVnbnxHsx",
+      "g": "VOCALOID",
+      "d": 201
+     },
+     {
+      "t": "병명은 사랑이었다",
+      "a": "Neru",
+      "s": "02:00:30",
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=7230",
+      "x": false,
+      "id": "dxF1NE5RuOFrYtWrZUcm",
+      "g": "VOCALOID",
+      "d": 228
+     },
+     {
+      "t": "너무 좋아서 멸망",
+      "a": "M!LK",
+      "s": "02:06:56",
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=7616",
+      "x": false,
+      "id": "WTqJSW8dwJUj1Q8OTKTb",
+      "g": "J-POP/애니",
+      "d": 206
+     },
+     {
+      "t": "The Court Jester",
+      "a": "thquib",
+      "s": "02:24:59",
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=8699",
+      "x": false,
+      "id": "GDqWXeH8asFRysJ7AyiV",
+      "g": "VOCALOID",
+      "d": 342
+     },
+     {
+      "t": "Honey I'm Home",
+      "a": "GHOST",
+      "s": "02:38:20",
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=9500",
+      "x": false,
+      "id": "IwPlrt0XZouV1DmJZhoe",
+      "g": "VOCALOID",
+      "d": 212
+     },
+     {
+      "t": "마음 편히 안락사",
+      "a": "PEPOYO",
+      "s": "02:45:53",
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=9953",
+      "x": false,
+      "id": "pkDCSr7XNHjrndPj9aaQ",
+      "g": "VOCALOID",
+      "d": 247
+     },
+     {
+      "t": "이모션을 버려",
+      "a": "R.I.P",
+      "s": "02:53:39",
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=10419",
+      "x": false,
+      "id": "IH1tTLIemVCR854tWcFJ",
+      "g": "VOCALOID",
+      "d": 283
+     },
+     {
+      "t": "빛이여",
+      "a": "키쿠오",
+      "s": "03:07:53",
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=11273",
+      "x": false,
+      "id": "JVYWRtqDwE5bryID3Zpg",
+      "g": "VOCALOID",
+      "d": 268
+     },
+     {
+      "t": "업스트랙 넌센스",
+      "a": "Neru",
+      "s": "03:18:36",
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=11916",
+      "x": false,
+      "id": "QdSSkRNLRmriMwSyGTqY",
+      "g": "VOCALOID",
+      "d": 229
+     },
+     {
+      "t": "로스트 원의 호곡(영어)",
+      "a": "Neru",
+      "s": "03:40:15",
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=13215",
+      "x": false,
+      "id": "kIelvPoIRED1HqH6Y4Q1",
+      "g": "VOCALOID",
+      "d": 211
+     },
+     {
+      "t": "자살충동",
+      "a": "나시모토 우이",
+      "s": "03:48:35",
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=13715",
+      "x": false,
+      "id": "xufgKEHMpUn9RESjQOqE",
+      "g": "VOCALOID",
+      "d": 170
+     },
+     {
+      "t": "5번째의 피에로",
+      "a": "mothy",
+      "s": "03:54:48",
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=14088",
+      "x": false,
+      "id": "AQcFy9dhidJkqxRdRojg",
+      "g": "VOCALOID",
+      "d": 248
+     },
+     {
+      "t": "구 지배자의 캐롤",
+      "a": "크툴루",
+      "s": "04:01:41",
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=14501",
+      "x": false,
+      "id": "k51GTGYixHjnocRtyVMw",
+      "g": "J-POP/애니",
+      "d": 72
+     },
+     {
+      "t": "뉴 지배자의 캐롤",
+      "a": "후지와라 하가네",
+      "s": "04:05:21",
+      "u": "https://chzzk.naver.com/video/16856404?currentTime=14721",
+      "x": false,
+      "id": "O5TX9twWKnvy2PglSfMw",
+      "g": "VOCALOID",
+      "d": 165
+     }
+    ],
+    "session_id": "chzzk-16856404",
+    "unmeasured_count": 0
    }
   ],
   "unknowns": [
@@ -168144,21 +170582,35 @@
     "s": "02:23:46",
     "u": "https://chzzk.naver.com/video/15691598?currentTime=8625",
     "c": "니 팔자야"
+   },
+   {
+    "t": "Let It Snow! Let It Snow! Let It Snow!",
+    "d": "2026-12-25",
+    "s": "01:33:40",
+    "u": "https://chzzk.naver.com/video/16856404?currentTime=5620",
+    "c": "Love Is an Open Door"
+   },
+   {
+    "t": "We Wish You a Merry Christmas",
+    "d": "2026-12-25",
+    "s": "01:30:15",
+    "u": "https://chzzk.naver.com/video/16856404?currentTime=5415",
+    "c": "Where Is The Justice(reprise)"
    }
   ],
   "meta": {
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "4dbb12a77087388a",
+   "source_revision": "07d60a7bdf1a5fb9",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-25T03:53:57.333198+00:00",
-   "sessions": 48,
-   "performances": 1294,
+   "generated_at": "2026-12-26T00:49:47.615408+00:00",
+   "sessions": 49,
+   "performances": 1315,
    "songs": 1037,
    "articles": 21,
    "articles_enabled": true,
-   "thumbnails": 1294
+   "thumbnails": 1315
   }
  }
 }
