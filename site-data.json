@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T02:00:04.061402+00:00",
- "source_revision": "b37ded2b2b9f6792",
+ "generated_at": "2026-12-26T02:03:20.483942+00:00",
+ "source_revision": "ca9f1e714e5fc92b",
  "annotation_revision": "e600bff17d161753",
  "main": {
   "book": [
@@ -52857,10 +52857,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "b37ded2b2b9f6792",
+   "source_revision": "ca9f1e714e5fc92b",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-26T02:00:04.061402+00:00",
+   "generated_at": "2026-12-26T02:03:20.483942+00:00",
    "performances": 1315,
    "songs": 1045,
    "articles": 21,
@@ -123660,17 +123660,17 @@
        {
         "title": "〈God Rest Ye Merry Gentlemen〉",
         "at": 5127,
-        "label": "초반 캐럴 세 곡"
+        "label": "God Rest Ye Merry Gentlemen"
        },
        {
         "title": "〈이모션을 버려〉",
         "at": 10418,
-        "label": "중반부의 어두운 선곡"
+        "label": "이모션을 버려"
        },
        {
         "title": "〈구 지배자의 캐롤〉과 〈뉴 지배자의 캐롤〉",
         "at": 14501,
-        "label": "마지막 두 캐럴"
+        "label": "구 지배자의 캐롤 · 마지막 두 캐럴 시작"
        }
       ]
      },
@@ -123688,17 +123688,17 @@
        {
         "title": "〈업스트랙 넌센스〉",
         "at": 12334,
-        "label": "잼민레카 보컬로이드 ver"
+        "label": "업스트랙 넌센스 · 잼민레카 보컬로이드 버전"
        },
        {
         "title": "〈로스트 원의 호곡〉",
         "at": 12974,
-        "label": "잼민레카 ver"
+        "label": "로스트 원의 호곡 · 잼민레카 버전"
        },
        {
         "title": "〈로스트 원의 호곡〉",
         "at": 13215,
-        "label": "영어 라이브"
+        "label": "로스트 원의 호곡 · 영어 라이브"
        }
       ]
      }
@@ -135828,10 +135828,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "b37ded2b2b9f6792",
+   "source_revision": "ca9f1e714e5fc92b",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-26T02:00:04.061402+00:00",
+   "generated_at": "2026-12-26T02:03:20.483942+00:00",
    "performances": 1315,
    "songs": 1045,
    "articles": 21,
@@ -170671,10 +170671,10 @@
   "meta": {
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "b37ded2b2b9f6792",
+   "source_revision": "ca9f1e714e5fc92b",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-26T02:00:04.061402+00:00",
+   "generated_at": "2026-12-26T02:03:20.483942+00:00",
    "sessions": 49,
    "performances": 1315,
    "songs": 1039,
