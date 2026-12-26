@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T01:41:38.481707+00:00",
- "source_revision": "ca786f988a8e304d",
+ "generated_at": "2026-12-26T01:48:25.577049+00:00",
+ "source_revision": "2f101442908033fa",
  "annotation_revision": "e600bff17d161753",
  "main": {
   "book": [
@@ -52857,10 +52857,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "ca786f988a8e304d",
+   "source_revision": "2f101442908033fa",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-26T01:41:38.481707+00:00",
+   "generated_at": "2026-12-26T01:48:25.577049+00:00",
    "performances": 1315,
    "songs": 1045,
    "articles": 21,
@@ -123650,7 +123650,7 @@
       "id": "chzzk-16856404-christmas-medley-setlist",
       "type": "크리스마스 메들리 선곡",
       "title": "성탄 인사에 크툴루까지…유레카의 기묘한 크리스마스",
-      "summary": "유레카의 12월 25일 크리스마스 메들리는 성탄을 즐기는 이들을 시샘하는 《오소마츠상》 패러디 〈여기는 리얼충박멸위원회입니다〉로 문을 열었다. 익숙한 영어 캐럴과 《크리스마스 악몽》 속 우기 부기의 음산한 노래가 대조를 이룬 가운데, 중반의 반전은 Neru의 〈병명은 사랑이었다〉 바로 뒤에 M!LK의 〈너무 좋아서 멸망〉을 부른 대목이었다. 사랑이 감당하기 힘들다는 정서는 닮았지만, 절박한 보컬로이드 곡에서 익살스러운 아이돌 팝으로 바뀌자 같은 과장이 전혀 다르게 들렸다. 왕좌를 노리는 광대의 〈The Court Jester〉와 GHOST의 음산한 〈Honey I’m Home〉을 지나, 마지막에는 〈Carol of the Bells〉를 크툴루 신화로 비튼 〈구 지배자의 캐롤〉과 〈뉴 지배자의 캐롤〉이 초반의 포근한 성탄 인사와 대비를 이뤘다.",
+      "summary": "유레카의 12월 25일 크리스마스 메들리에서 가장 낯선 대목은 익숙한 캐럴 사이에 놓인 가사들이었다. 《오소마츠상》 패러디 〈여기는 리얼충박멸위원회입니다〉로 문을 연 방송은 〈We Wish You a Merry Christmas〉의 성탄 인사와 《크리스마스 악몽》 속 우기 부기의 노래를 한 무대에 올렸다. 중반부에선 기도가 공포로 뒤틀리는 〈Honey I’m Home〉, 고립된 화자가 고통에서 벗어나길 바라는 〈마음 편히 안락사〉, 악몽 속에서 도움을 구하는 〈빛이여〉가 불안과 절박함을 파고들었다. 평안을 빌어 주는 캐럴 곁에 평안이 절실한 화자들의 노래를 놓은 것이 이날 선곡의 가장 뚜렷한 대비였다. 끝에 이어진 두 ‘지배자의 캐롤’은 성탄 캐럴의 형식에 공포를 담으며 메들리를 닫았다.",
       "image": "thumbs/chzzk-16856404-5415.webp",
       "hero": {
        "title": "〈We Wish You a Merry Christmas〉",
@@ -123663,9 +123663,9 @@
         "label": "초반 캐럴 세 곡"
        },
        {
-        "title": "〈Oogie Boogie’s Song〉",
-        "at": 6076,
-        "label": "크리스마스 악몽"
+        "title": "〈Honey I’m Home〉",
+        "at": 9500,
+        "label": "중반부의 어두운 선곡"
        },
        {
         "title": "〈구 지배자의 캐롤〉과 〈뉴 지배자의 캐롤〉",
@@ -135828,10 +135828,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "ca786f988a8e304d",
+   "source_revision": "2f101442908033fa",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-26T01:41:38.481707+00:00",
+   "generated_at": "2026-12-26T01:48:25.577049+00:00",
    "performances": 1315,
    "songs": 1045,
    "articles": 21,
@@ -170671,10 +170671,10 @@
   "meta": {
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "ca786f988a8e304d",
+   "source_revision": "2f101442908033fa",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-26T01:41:38.481707+00:00",
+   "generated_at": "2026-12-26T01:48:25.577049+00:00",
    "sessions": 49,
    "performances": 1315,
    "songs": 1039,
