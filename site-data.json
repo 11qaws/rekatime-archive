@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T01:48:25.577049+00:00",
- "source_revision": "2f101442908033fa",
+ "generated_at": "2026-12-26T01:53:25.723571+00:00",
+ "source_revision": "da80c058dbdbc59f",
  "annotation_revision": "e600bff17d161753",
  "main": {
   "book": [
@@ -52857,10 +52857,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "2f101442908033fa",
+   "source_revision": "da80c058dbdbc59f",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-26T01:48:25.577049+00:00",
+   "generated_at": "2026-12-26T01:53:25.723571+00:00",
    "performances": 1315,
    "songs": 1045,
    "articles": 21,
@@ -123650,7 +123650,7 @@
       "id": "chzzk-16856404-christmas-medley-setlist",
       "type": "크리스마스 메들리 선곡",
       "title": "성탄 인사에 크툴루까지…유레카의 기묘한 크리스마스",
-      "summary": "유레카의 12월 25일 크리스마스 메들리에서 가장 낯선 대목은 익숙한 캐럴 사이에 놓인 가사들이었다. 《오소마츠상》 패러디 〈여기는 리얼충박멸위원회입니다〉로 문을 연 방송은 〈We Wish You a Merry Christmas〉의 성탄 인사와 《크리스마스 악몽》 속 우기 부기의 노래를 한 무대에 올렸다. 중반부에선 기도가 공포로 뒤틀리는 〈Honey I’m Home〉, 고립된 화자가 고통에서 벗어나길 바라는 〈마음 편히 안락사〉, 악몽 속에서 도움을 구하는 〈빛이여〉가 불안과 절박함을 파고들었다. 평안을 빌어 주는 캐럴 곁에 평안이 절실한 화자들의 노래를 놓은 것이 이날 선곡의 가장 뚜렷한 대비였다. 끝에 이어진 두 ‘지배자의 캐롤’은 성탄 캐럴의 형식에 공포를 담으며 메들리를 닫았다.",
+      "summary": "《오소마츠상》 패러디 〈여기는 리얼충박멸위원회입니다〉로 문을 연 유레카의 12월 25일 크리스마스 메들리는 평안을 비는 영어 캐럴을 지나, 그 평안이 절실한 화자들의 내면으로 파고들었다. 〈이모션을 버려〉가 고립에 지쳐 감정마저 지우고 싶은 마음을 그린다면, 〈빛이여〉에는 악몽 속에서도 도움을 바라는 목소리가 남아 있다. 후반의 〈자살충동〉은 죽음을 생각하면서도 삶을 이어 가는 화자의 모순을 블랙유머로 그렸다. 그렇게 고립과 절망을 다룬 선곡은 마지막에 초자연적 공포로 옮겨 갔다. 익숙한 〈Carol of the Bells〉를 크툴루 신화로 비튼 〈구 지배자의 캐롤〉에 〈뉴 지배자의 캐롤〉이 이어지면서, 성탄의 안부를 건네던 메들리는 기괴한 캐럴 두 곡으로 끝났다.",
       "image": "thumbs/chzzk-16856404-5415.webp",
       "hero": {
        "title": "〈We Wish You a Merry Christmas〉",
@@ -123663,8 +123663,8 @@
         "label": "초반 캐럴 세 곡"
        },
        {
-        "title": "〈Honey I’m Home〉",
-        "at": 9500,
+        "title": "〈이모션을 버려〉",
+        "at": 10418,
         "label": "중반부의 어두운 선곡"
        },
        {
@@ -135828,10 +135828,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "2f101442908033fa",
+   "source_revision": "da80c058dbdbc59f",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-26T01:48:25.577049+00:00",
+   "generated_at": "2026-12-26T01:53:25.723571+00:00",
    "performances": 1315,
    "songs": 1045,
    "articles": 21,
@@ -170671,10 +170671,10 @@
   "meta": {
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "2f101442908033fa",
+   "source_revision": "da80c058dbdbc59f",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-26T01:48:25.577049+00:00",
+   "generated_at": "2026-12-26T01:53:25.723571+00:00",
    "sessions": 49,
    "performances": 1315,
    "songs": 1039,
