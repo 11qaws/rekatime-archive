@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T00:49:47.615408+00:00",
- "source_revision": "07d60a7bdf1a5fb9",
+ "generated_at": "2026-12-26T01:03:15.713132+00:00",
+ "source_revision": "be30d07fa314ad1e",
  "annotation_revision": "e600bff17d161753",
  "main": {
   "book": [
@@ -52321,80 +52321,6 @@
     "duration": 146.8
    },
    {
-    "song_id": "unknown:We Wish You a Merry Christmas",
-    "title": "We Wish You a Merry Christmas",
-    "artist": "가수 미상",
-    "genre": "OTHERS/기타",
-    "tags": [],
-    "takes": [
-     {
-      "session_id": "chzzk-16856404",
-      "perf_id": "chzzk:16856404#5415",
-      "song_num": 3,
-      "date": "2026-12-25",
-      "start_time": "01:30:15",
-      "s": 5415,
-      "duration": 102.15,
-      "performance_type": "vocal",
-      "improvised": false,
-      "url": "https://chzzk.naver.com/video/16856404?currentTime=5415",
-      "embed": "https://chzzk.naver.com/video/16856404?currentTime=5415",
-      "embed_kind": "chzzk",
-      "youtube_offset_seconds": 0.0,
-      "youtube_offset_source": "",
-      "youtube_offset_score": null,
-      "youtube_offset_coverage_ratio": null,
-      "youtube_offset_chzzk_anchor": null,
-      "youtube_offset_timebase": "",
-      "youtube_offset_anchor_count": null,
-      "youtube_offset_anchor_spread_seconds": null,
-      "youtube_offset_min_score": null,
-      "thumb": "chzzk-16856404-5415.webp"
-     }
-    ],
-    "session_count": 1,
-    "first_date": "2026-12-25",
-    "last_date": "2026-12-25",
-    "duration": 102.2
-   },
-   {
-    "song_id": "unknown:Let It Snow! Let It Snow! Let It Snow!",
-    "title": "Let It Snow! Let It Snow! Let It Snow!",
-    "artist": "가수 미상",
-    "genre": "OTHERS/기타",
-    "tags": [],
-    "takes": [
-     {
-      "session_id": "chzzk-16856404",
-      "perf_id": "chzzk:16856404#5620",
-      "song_num": 4,
-      "date": "2026-12-25",
-      "start_time": "01:33:40",
-      "s": 5620,
-      "duration": 114.0,
-      "performance_type": "vocal",
-      "improvised": false,
-      "url": "https://chzzk.naver.com/video/16856404?currentTime=5620",
-      "embed": "https://chzzk.naver.com/video/16856404?currentTime=5620",
-      "embed_kind": "chzzk",
-      "youtube_offset_seconds": 0.0,
-      "youtube_offset_source": "",
-      "youtube_offset_score": null,
-      "youtube_offset_coverage_ratio": null,
-      "youtube_offset_chzzk_anchor": null,
-      "youtube_offset_timebase": "",
-      "youtube_offset_anchor_count": null,
-      "youtube_offset_anchor_spread_seconds": null,
-      "youtube_offset_min_score": null,
-      "thumb": "chzzk-16856404-5620.webp"
-     }
-    ],
-    "session_count": 1,
-    "first_date": "2026-12-25",
-    "last_date": "2026-12-25",
-    "duration": 114.0
-   },
-   {
     "song_id": "eSERHUkxMyRAEl3xPODN",
     "title": "누구라도 좋으니까 연애하고 싶어!!",
     "artist": "탁구소년",
@@ -52826,6 +52752,92 @@
     "first_date": "2026-12-25",
     "last_date": "2026-12-25",
     "duration": 248.0
+   },
+   {
+    "song_id": "special:we_wish_you_a_merry_christmas",
+    "title": "We Wish You a Merry Christmas",
+    "artist": "영국 전승 캐럴",
+    "genre": "ENGLISH/영어",
+    "tags": [
+     "크리스마스",
+     "캐럴",
+     "영어",
+     "노래책외",
+     "확인곡"
+    ],
+    "takes": [
+     {
+      "session_id": "chzzk-16856404",
+      "perf_id": "chzzk:16856404#5415",
+      "song_num": 3,
+      "date": "2026-12-25",
+      "start_time": "01:30:15",
+      "s": 5415,
+      "duration": 102.15,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=5415",
+      "embed": "https://chzzk.naver.com/video/16856404?currentTime=5415",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-16856404-5415.webp"
+     }
+    ],
+    "session_count": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "duration": 102.2
+   },
+   {
+    "song_id": "special:let_it_snow_dean_martin",
+    "title": "Let It Snow! Let It Snow! Let It Snow!",
+    "artist": "Dean Martin",
+    "genre": "ENGLISH/영어",
+    "tags": [
+     "크리스마스",
+     "팝송",
+     "영어",
+     "노래책외",
+     "확인곡"
+    ],
+    "takes": [
+     {
+      "session_id": "chzzk-16856404",
+      "perf_id": "chzzk:16856404#5620",
+      "song_num": 4,
+      "date": "2026-12-25",
+      "start_time": "01:33:40",
+      "s": 5620,
+      "duration": 114.0,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=5620",
+      "embed": "https://chzzk.naver.com/video/16856404?currentTime=5620",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-16856404-5620.webp"
+     }
+    ],
+    "session_count": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "duration": 114.0
    }
   ],
   "gaps": [
@@ -52845,10 +52857,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "07d60a7bdf1a5fb9",
+   "source_revision": "be30d07fa314ad1e",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-26T00:49:47.615408+00:00",
+   "generated_at": "2026-12-26T01:03:15.713132+00:00",
    "performances": 1315,
    "songs": 1045,
    "articles": 21,
@@ -52904,10 +52916,10 @@
      },
      {
       "perf_id": "chzzk:16856404#5415",
-      "song_id": "",
+      "song_id": "special:we_wish_you_a_merry_christmas",
       "t": "We Wish You a Merry Christmas",
-      "a": "",
-      "g": "",
+      "a": "영국 전승 캐럴",
+      "g": "ENGLISH/영어",
       "s": 5415,
       "d": 102,
       "u": "https://chzzk.naver.com/video/16856404?currentTime=5415",
@@ -52920,10 +52932,10 @@
      },
      {
       "perf_id": "chzzk:16856404#5620",
-      "song_id": "",
+      "song_id": "special:let_it_snow_dean_martin",
       "t": "Let It Snow! Let It Snow! Let It Snow!",
-      "a": "",
-      "g": "",
+      "a": "Dean Martin",
+      "g": "ENGLISH/영어",
       "s": 5620,
       "d": 114,
       "u": "https://chzzk.naver.com/video/16856404?currentTime=5620",
@@ -120115,9 +120127,9 @@
     "session_id": "chzzk-16856404",
     "song_num": 3,
     "title": "We Wish You a Merry Christmas",
-    "artist": "",
-    "genre": "",
-    "song_id": null,
+    "artist": "영국 전승 캐럴",
+    "genre": "ENGLISH/영어",
+    "song_id": "special:we_wish_you_a_merry_christmas",
     "performance_type": "vocal",
     "improvised": false,
     "date": "2026-12-25",
@@ -120150,9 +120162,9 @@
     "session_id": "chzzk-16856404",
     "song_num": 4,
     "title": "Let It Snow! Let It Snow! Let It Snow!",
-    "artist": "",
-    "genre": "",
-    "song_id": null,
+    "artist": "Dean Martin",
+    "genre": "ENGLISH/영어",
+    "song_id": "special:let_it_snow_dean_martin",
     "performance_type": "vocal",
     "improvised": false,
     "date": "2026-12-25",
@@ -135788,10 +135800,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "07d60a7bdf1a5fb9",
+   "source_revision": "be30d07fa314ad1e",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-26T00:49:47.615408+00:00",
+   "generated_at": "2026-12-26T01:03:15.713132+00:00",
    "performances": 1315,
    "songs": 1045,
    "articles": 21,
@@ -135805,14 +135817,14 @@
    "date_first": "2026-07-04",
    "date_last": "2026-12-25",
    "broadcast_hours": 386.5,
-   "performances": 1307,
-   "performances_excluded": 8,
-   "unique_songs": 617,
+   "performances": 1309,
+   "performances_excluded": 6,
+   "unique_songs": 619,
    "catalog_songs": 1028,
-   "coverage": 0.6002,
+   "coverage": 0.6021,
    "sing_hours": 79.2,
-   "avg_song_seconds": 218.0,
-   "unknown_titles": 8,
+   "avg_song_seconds": 217.9,
+   "unknown_titles": 6,
    "unmeasured_count": 0
   },
   "gaps": [
@@ -135832,7 +135844,7 @@
     "catalog_count": 507,
     "catalog_share": 0.4932,
     "performed_count": 528,
-    "performed_share": 0.404,
+    "performed_share": 0.4034,
     "unique_songs": 273,
     "coverage": 0.5385
    },
@@ -135842,7 +135854,7 @@
     "catalog_count": 291,
     "catalog_share": 0.2831,
     "performed_count": 476,
-    "performed_share": 0.3642,
+    "performed_share": 0.3636,
     "unique_songs": 199,
     "coverage": 0.6838
    },
@@ -135852,7 +135864,7 @@
     "catalog_count": 146,
     "catalog_share": 0.142,
     "performed_count": 158,
-    "performed_share": 0.1209,
+    "performed_share": 0.1207,
     "unique_songs": 77,
     "coverage": 0.5274
    },
@@ -135862,7 +135874,7 @@
     "catalog_count": 62,
     "catalog_share": 0.0603,
     "performed_count": 93,
-    "performed_share": 0.0712,
+    "performed_share": 0.071,
     "unique_songs": 40,
     "coverage": 0.6452
    },
@@ -135872,7 +135884,7 @@
     "catalog_count": 22,
     "catalog_share": 0.0214,
     "performed_count": 43,
-    "performed_share": 0.0329,
+    "performed_share": 0.0328,
     "unique_songs": 19,
     "coverage": 0.8636
    },
@@ -135881,9 +135893,9 @@
     "color": "#94a3b8",
     "catalog_count": 0,
     "catalog_share": 0.0,
-    "performed_count": 9,
-    "performed_share": 0.0069,
-    "unique_songs": 9,
+    "performed_count": 11,
+    "performed_share": 0.0084,
+    "unique_songs": 11,
     "coverage": 0
    }
   ],
@@ -150167,6 +150179,28 @@
     ]
    },
    {
+    "song_id": "special:let_it_snow_dean_martin",
+    "title": "Let It Snow! Let It Snow! Let It Snow!",
+    "artist": "Dean Martin",
+    "genre": "",
+    "tags": [],
+    "count": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "avg_duration": 114.0,
+    "performances": [
+     {
+      "perf_id": "chzzk:16856404#5620",
+      "session_id": "chzzk-16856404",
+      "date": "2026-12-25",
+      "start_time": "01:33:40",
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=5620",
+      "duration": 114.0,
+      "confidence": "estimated_for_chapter"
+     }
+    ]
+   },
+   {
     "song_id": "2MJpvpfJrgBWKaQXDIvc",
     "title": "Let it Go",
     "artist": "Frozen",
@@ -151002,6 +151036,28 @@
       "url": "https://youtu.be/j12q1M_zScI?t=36",
       "duration": 142.5,
       "confidence": "high"
+     }
+    ]
+   },
+   {
+    "song_id": "special:we_wish_you_a_merry_christmas",
+    "title": "We Wish You a Merry Christmas",
+    "artist": "영국 전승 캐럴",
+    "genre": "",
+    "tags": [],
+    "count": 1,
+    "first_date": "2026-12-25",
+    "last_date": "2026-12-25",
+    "avg_duration": 102.2,
+    "performances": [
+     {
+      "perf_id": "chzzk:16856404#5415",
+      "session_id": "chzzk-16856404",
+      "date": "2026-12-25",
+      "start_time": "01:30:15",
+      "url": "https://chzzk.naver.com/video/16856404?currentTime=5415",
+      "duration": 102.15,
+      "confidence": "estimated_for_chapter"
      }
     ]
    },
@@ -170320,10 +170376,10 @@
     "title": "🍋미국인이지만 한국인딸 키울수잇써🍋",
     "url": "https://chzzk.naver.com/video/16856404",
     "song_count": 21,
-    "unmatched": 2,
+    "unmatched": 0,
     "hours": 9.9,
     "secs": 35708,
-    "sing_ratio": 0.113,
+    "sing_ratio": 0.12,
     "setlist": [
      {
       "t": "여기는 리얼충박멸위원회입니다",
@@ -170347,22 +170403,22 @@
      },
      {
       "t": "We Wish You a Merry Christmas",
-      "a": "",
+      "a": "영국 전승 캐럴",
       "s": "01:30:15",
       "u": "https://chzzk.naver.com/video/16856404?currentTime=5415",
-      "x": true,
-      "id": "",
-      "g": "OTHERS/기타",
+      "x": false,
+      "id": "special:we_wish_you_a_merry_christmas",
+      "g": "ENGLISH/영어",
       "d": 102
      },
      {
       "t": "Let It Snow! Let It Snow! Let It Snow!",
-      "a": "",
+      "a": "Dean Martin",
       "s": "01:33:40",
       "u": "https://chzzk.naver.com/video/16856404?currentTime=5620",
-      "x": true,
-      "id": "",
-      "g": "OTHERS/기타",
+      "x": false,
+      "id": "special:let_it_snow_dean_martin",
+      "g": "ENGLISH/영어",
       "d": 114
      },
      {
@@ -170582,32 +170638,18 @@
     "s": "02:23:46",
     "u": "https://chzzk.naver.com/video/15691598?currentTime=8625",
     "c": "니 팔자야"
-   },
-   {
-    "t": "Let It Snow! Let It Snow! Let It Snow!",
-    "d": "2026-12-25",
-    "s": "01:33:40",
-    "u": "https://chzzk.naver.com/video/16856404?currentTime=5620",
-    "c": "Love Is an Open Door"
-   },
-   {
-    "t": "We Wish You a Merry Christmas",
-    "d": "2026-12-25",
-    "s": "01:30:15",
-    "u": "https://chzzk.naver.com/video/16856404?currentTime=5415",
-    "c": "Where Is The Justice(reprise)"
    }
   ],
   "meta": {
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "07d60a7bdf1a5fb9",
+   "source_revision": "be30d07fa314ad1e",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-26T00:49:47.615408+00:00",
+   "generated_at": "2026-12-26T01:03:15.713132+00:00",
    "sessions": 49,
    "performances": 1315,
-   "songs": 1037,
+   "songs": 1039,
    "articles": 21,
    "articles_enabled": true,
    "thumbnails": 1315
