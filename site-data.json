@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T02:03:20.483942+00:00",
- "source_revision": "ca9f1e714e5fc92b",
+ "generated_at": "2026-12-26T02:11:49.553651+00:00",
+ "source_revision": "b4d3cf2ab768f17a",
  "annotation_revision": "e600bff17d161753",
  "main": {
   "book": [
@@ -52857,10 +52857,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "ca9f1e714e5fc92b",
+   "source_revision": "b4d3cf2ab768f17a",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-26T02:03:20.483942+00:00",
+   "generated_at": "2026-12-26T02:11:49.553651+00:00",
    "performances": 1315,
    "songs": 1045,
    "articles": 21,
@@ -123643,7 +123643,7 @@
    "chzzk-16856404": {
     "publication_status": "publication-ready",
     "privacy": "passed",
-    "kicker": "2026-12-25 · 방송 뉴스",
+    "kicker": "2026-12-25 방송 뉴스",
     "headline": "성탄 인사에 크툴루까지…유레카의 기묘한 크리스마스",
     "sections": [
      {
@@ -123668,9 +123668,14 @@
         "label": "이모션을 버려"
        },
        {
-        "title": "〈구 지배자의 캐롤〉과 〈뉴 지배자의 캐롤〉",
+        "title": "〈구 지배자의 캐롤〉",
         "at": 14501,
-        "label": "구 지배자의 캐롤 · 마지막 두 캐럴 시작"
+        "label": "구 지배자의 캐롤"
+       },
+       {
+        "title": "〈뉴 지배자의 캐롤〉",
+        "at": 14721,
+        "label": "뉴 지배자의 캐롤"
        }
       ]
      },
@@ -123688,17 +123693,17 @@
        {
         "title": "〈업스트랙 넌센스〉",
         "at": 12334,
-        "label": "업스트랙 넌센스 · 잼민레카 보컬로이드 버전"
+        "label": "업스트랙 넌센스 (잼민레카 보컬로이드 버전)"
        },
        {
         "title": "〈로스트 원의 호곡〉",
         "at": 12974,
-        "label": "로스트 원의 호곡 · 잼민레카 버전"
+        "label": "로스트 원의 호곡 (잼민레카 버전)"
        },
        {
         "title": "〈로스트 원의 호곡〉",
         "at": 13215,
-        "label": "로스트 원의 호곡 · 영어 라이브"
+        "label": "로스트 원의 호곡 (영어 라이브)"
        }
       ]
      }
@@ -135828,10 +135833,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "ca9f1e714e5fc92b",
+   "source_revision": "b4d3cf2ab768f17a",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-26T02:03:20.483942+00:00",
+   "generated_at": "2026-12-26T02:11:49.553651+00:00",
    "performances": 1315,
    "songs": 1045,
    "articles": 21,
@@ -170671,10 +170676,10 @@
   "meta": {
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "ca9f1e714e5fc92b",
+   "source_revision": "b4d3cf2ab768f17a",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-26T02:03:20.483942+00:00",
+   "generated_at": "2026-12-26T02:11:49.553651+00:00",
    "sessions": 49,
    "performances": 1315,
    "songs": 1039,
