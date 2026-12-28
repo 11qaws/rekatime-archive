@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-28T09:48:00.519524+00:00",
- "source_revision": "e2e82da9f38f20a2",
+ "generated_at": "2026-12-28T09:50:10.813294+00:00",
+ "source_revision": "fe03b18c37b4e769",
  "annotation_revision": "e600bff17d161753",
  "main": {
   "book": [
@@ -10937,7 +10937,7 @@
     "id": "toppyng-cmy73g8gm001a07tpajtoi6f4",
     "t": "테루의 노래",
     "a": "테시마 아오이",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [],
     "n": 0,
     "added_at": "2026-12-28",
@@ -52867,10 +52867,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "e2e82da9f38f20a2",
+   "source_revision": "fe03b18c37b4e769",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-28T09:48:00.519524+00:00",
+   "generated_at": "2026-12-28T09:50:10.813294+00:00",
    "performances": 1315,
    "songs": 1046,
    "articles": 21,
@@ -134655,7 +134655,7 @@
     "id": "toppyng-cmy73g8gm001a07tpajtoi6f4",
     "t": "테루의 노래",
     "a": "테시마 아오이",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [],
     "n": 0,
     "added_at": "2026-12-28",
@@ -135853,10 +135853,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "e2e82da9f38f20a2",
+   "source_revision": "fe03b18c37b4e769",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-28T09:48:00.519524+00:00",
+   "generated_at": "2026-12-28T09:50:10.813294+00:00",
    "performances": 1315,
    "songs": 1046,
    "articles": 21,
@@ -135904,12 +135904,12 @@
    {
     "genre": "J-POP/애니",
     "color": "#4dd8ff",
-    "catalog_count": 291,
-    "catalog_share": 0.2828,
+    "catalog_count": 292,
+    "catalog_share": 0.2838,
     "performed_count": 476,
     "performed_share": 0.3636,
     "unique_songs": 199,
-    "coverage": 0.6838
+    "coverage": 0.6815
    },
    {
     "genre": "ENGLISH/영어",
@@ -135924,12 +135924,12 @@
    {
     "genre": "OTHERS/기타",
     "color": "#94a3b8",
-    "catalog_count": 63,
-    "catalog_share": 0.0612,
+    "catalog_count": 62,
+    "catalog_share": 0.0603,
     "performed_count": 93,
     "performed_share": 0.071,
     "unique_songs": 40,
-    "coverage": 0.6349
+    "coverage": 0.6452
    },
    {
     "genre": "KOREAN/한국어",
@@ -170696,10 +170696,10 @@
   "meta": {
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "e2e82da9f38f20a2",
+   "source_revision": "fe03b18c37b4e769",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-28T09:48:00.519524+00:00",
+   "generated_at": "2026-12-28T09:50:10.813294+00:00",
    "sessions": 49,
    "performances": 1315,
    "songs": 1039,
