@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-26T02:11:49.553651+00:00",
- "source_revision": "b4d3cf2ab768f17a",
+ "generated_at": "2026-12-28T09:48:00.519524+00:00",
+ "source_revision": "e2e82da9f38f20a2",
  "annotation_revision": "e600bff17d161753",
  "main": {
   "book": [
@@ -10931,6 +10931,16 @@
     "k": [],
     "n": 0,
     "added_at": "2026-12-23",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmy73g8gm001a07tpajtoi6f4",
+    "t": "테루의 노래",
+    "a": "테시마 아오이",
+    "g": "OTHERS/기타",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-12-28",
     "new": true
    },
    {
@@ -52857,12 +52867,12 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "b4d3cf2ab768f17a",
+   "source_revision": "e2e82da9f38f20a2",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-26T02:11:49.553651+00:00",
+   "generated_at": "2026-12-28T09:48:00.519524+00:00",
    "performances": 1315,
-   "songs": 1045,
+   "songs": 1046,
    "articles": 21,
    "articles_enabled": true,
    "thumbnails": 1315
@@ -134642,6 +134652,16 @@
     "new": true
    },
    {
+    "id": "toppyng-cmy73g8gm001a07tpajtoi6f4",
+    "t": "테루의 노래",
+    "a": "테시마 아오이",
+    "g": "OTHERS/기타",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-12-28",
+    "new": true
+   },
+   {
     "id": "tp853KGvAW4gK4aYp3uH",
     "t": "Villian",
     "a": "Stella Jang",
@@ -135833,12 +135853,12 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "b4d3cf2ab768f17a",
+   "source_revision": "e2e82da9f38f20a2",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-26T02:11:49.553651+00:00",
+   "generated_at": "2026-12-28T09:48:00.519524+00:00",
    "performances": 1315,
-   "songs": 1045,
+   "songs": 1046,
    "articles": 21,
    "articles_enabled": true,
    "thumbnails": 1315
@@ -135853,8 +135873,8 @@
    "performances": 1309,
    "performances_excluded": 6,
    "unique_songs": 619,
-   "catalog_songs": 1028,
-   "coverage": 0.6021,
+   "catalog_songs": 1029,
+   "coverage": 0.6016,
    "sing_hours": 79.2,
    "avg_song_seconds": 217.9,
    "unknown_titles": 6,
@@ -135875,7 +135895,7 @@
     "genre": "VOCALOID",
     "color": "#00ffa3",
     "catalog_count": 507,
-    "catalog_share": 0.4932,
+    "catalog_share": 0.4927,
     "performed_count": 528,
     "performed_share": 0.4034,
     "unique_songs": 273,
@@ -135885,7 +135905,7 @@
     "genre": "J-POP/애니",
     "color": "#4dd8ff",
     "catalog_count": 291,
-    "catalog_share": 0.2831,
+    "catalog_share": 0.2828,
     "performed_count": 476,
     "performed_share": 0.3636,
     "unique_songs": 199,
@@ -135895,7 +135915,7 @@
     "genre": "ENGLISH/영어",
     "color": "#c08cff",
     "catalog_count": 146,
-    "catalog_share": 0.142,
+    "catalog_share": 0.1419,
     "performed_count": 158,
     "performed_share": 0.1207,
     "unique_songs": 77,
@@ -135904,12 +135924,12 @@
    {
     "genre": "OTHERS/기타",
     "color": "#94a3b8",
-    "catalog_count": 62,
-    "catalog_share": 0.0603,
+    "catalog_count": 63,
+    "catalog_share": 0.0612,
     "performed_count": 93,
     "performed_share": 0.071,
     "unique_songs": 40,
-    "coverage": 0.6452
+    "coverage": 0.6349
    },
    {
     "genre": "KOREAN/한국어",
@@ -170676,10 +170696,10 @@
   "meta": {
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "b4d3cf2ab768f17a",
+   "source_revision": "e2e82da9f38f20a2",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-26T02:11:49.553651+00:00",
+   "generated_at": "2026-12-28T09:48:00.519524+00:00",
    "sessions": 49,
    "performances": 1315,
    "songs": 1039,
