@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T12:54:03.533400+00:00",
- "source_revision": "66426d36dd7bbf4b",
+ "generated_at": "2026-12-31T12:55:08.133740+00:00",
+ "source_revision": "6de2fa0abc4ce02d",
  "annotation_revision": "e600bff17d161753",
  "main": {
   "book": [
@@ -10947,7 +10947,7 @@
     "id": "toppyng-cmybkdywx000908pj6c6jzazh",
     "t": "지금은 없는 영애 록산느",
     "a": "하츠키 유라",
-    "g": "미분류",
+    "g": "J-POP/애니",
     "k": [],
     "n": 0,
     "added_at": "2026-12-31",
@@ -53552,10 +53552,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "66426d36dd7bbf4b",
+   "source_revision": "6de2fa0abc4ce02d",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-31T12:54:03.533400+00:00",
+   "generated_at": "2026-12-31T12:55:08.133740+00:00",
    "performances": 1340,
    "songs": 1047,
    "articles": 21,
@@ -136666,7 +136666,7 @@
     "id": "toppyng-cmybkdywx000908pj6c6jzazh",
     "t": "지금은 없는 영애 록산느",
     "a": "하츠키 유라",
-    "g": "미분류",
+    "g": "J-POP/애니",
     "k": [],
     "n": 0,
     "added_at": "2026-12-31",
@@ -137864,10 +137864,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "66426d36dd7bbf4b",
+   "source_revision": "6de2fa0abc4ce02d",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-31T12:54:03.533400+00:00",
+   "generated_at": "2026-12-31T12:55:08.133740+00:00",
    "performances": 1340,
    "songs": 1047,
    "articles": 21,
@@ -137915,12 +137915,12 @@
    {
     "genre": "J-POP/애니",
     "color": "#4dd8ff",
-    "catalog_count": 309,
-    "catalog_share": 0.3,
+    "catalog_count": 310,
+    "catalog_share": 0.301,
     "performed_count": 519,
     "performed_share": 0.3873,
     "unique_songs": 217,
-    "coverage": 0.6861
+    "coverage": 0.6839
    },
    {
     "genre": "ENGLISH/영어",
@@ -137955,12 +137955,12 @@
    {
     "genre": "미분류",
     "color": "#94a3b8",
-    "catalog_count": 5,
-    "catalog_share": 0.0049,
+    "catalog_count": 4,
+    "catalog_share": 0.0039,
     "performed_count": 4,
     "performed_share": 0.003,
     "unique_songs": 4,
-    "coverage": 0.2
+    "coverage": 0.25
    }
   ],
   "songs": [
@@ -173272,10 +173272,10 @@
   "meta": {
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "66426d36dd7bbf4b",
+   "source_revision": "6de2fa0abc4ce02d",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-31T12:54:03.533400+00:00",
+   "generated_at": "2026-12-31T12:55:08.133740+00:00",
    "sessions": 50,
    "performances": 1340,
    "songs": 1040,
