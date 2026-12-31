@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-30T13:35:09.145194+00:00",
- "source_revision": "4ac0a6241b8c430e",
+ "generated_at": "2026-12-31T12:54:03.533400+00:00",
+ "source_revision": "66426d36dd7bbf4b",
  "annotation_revision": "e600bff17d161753",
  "main": {
   "book": [
@@ -34,7 +34,7 @@
     "id": "0Kuwie6ZpvLDisLoRA0b",
     "t": "Ark",
     "a": "Sound Horizon",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [
      "낙원으로의 전주곡",
      "엘리시온"
@@ -69,7 +69,7 @@
     "id": "0VFZR76OOMXMNAikHad9",
     "t": "순환하는 세계의 레퀴엠 1장",
     "a": "히토시즈쿠x야마",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "카가미네 렌"
     ],
@@ -343,7 +343,7 @@
     "id": "1kUzDeF4G10QwLzArCKi",
     "t": "한국을 빛낸 100명의 위인들",
     "a": "박인호",
-    "g": "OTHERS/기타",
+    "g": "KOREAN/한국어",
     "k": [],
     "n": 4,
     "added_at": "2026-08-12",
@@ -689,7 +689,7 @@
     "id": "3VgGiGezY5oFxCI8jWkQ",
     "t": "빙그레^^ 조사대의 테마",
     "a": "WONDERFUL★OPPORTUNITY!",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "카가미네 린",
      "카가미네 렌"
@@ -748,7 +748,7 @@
     "id": "3lkHyLMJew0gRKttkne5",
     "t": "Where Is The Justice(reprise)",
     "a": "데스노트 (뮤지컬)",
-    "g": "OTHERS/기타",
+    "g": "미분류",
     "k": [],
     "n": 0,
     "added_at": "2026-08-12",
@@ -1055,7 +1055,7 @@
     "id": "5RPMy97JUhXLzry5SIf2",
     "t": "스칼렛 경찰의 게토 패트롤 24시",
     "a": "IOSYS",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [
      "동방 프로젝트"
     ],
@@ -1321,7 +1321,7 @@
     "id": "74lG1Q0zHQDpZE0PKsfg",
     "t": "악식녀 콘치타",
     "a": "mothy",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "에빌리오스",
      "MEIKO",
@@ -1419,7 +1419,7 @@
     "id": "7joJM9PZl2ewskcE92Gh",
     "t": "악의 하인",
     "a": "mothy",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "에빌리오스",
      "카가미네 린",
@@ -1601,7 +1601,7 @@
     "id": "8vjPXJsbJnbqHJgn6j9e",
     "t": "계략 버스트",
     "a": "히토시즈쿠x야마",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "카가미네 린",
      "카가미네 렌"
@@ -1923,7 +1923,7 @@
     "id": "ACWNK5CDBH97XduhV5sC",
     "t": "수수께끼 내기",
     "a": "히나타 하루하나",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "카가미네 렌"
     ],
@@ -2670,7 +2670,7 @@
     "id": "Dovdl3ScCRlhNLECWoKy",
     "t": "최고의 우정",
     "a": "햐다인",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [
      "일상"
     ],
@@ -2920,7 +2920,7 @@
     "id": "Fr7Qt7VpA6LCcdGoiq1H",
     "t": "자그마한 나",
     "a": "마사라다",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "카사네 테토"
     ],
@@ -3013,7 +3013,7 @@
     "id": "GRuUgLgI30c9b5BqxA5T",
     "t": "글루카곤",
     "a": "EZFG",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "메구리네 루카"
     ],
@@ -3037,7 +3037,7 @@
     "id": "Gi1LuFy97nniVMnNcVei",
     "t": "잊혀지지 못할 언어 (영어)",
     "a": "미래고대악단",
-    "g": "OTHERS/기타",
+    "g": "ENGLISH/영어",
     "k": [],
     "n": 7,
     "added_at": "2026-08-12",
@@ -3346,7 +3346,7 @@
     "id": "IKbmeFedhFlYmKRKyU7R",
     "t": "심해소녀",
     "a": "유우유",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "하츠네 미쿠"
     ],
@@ -3380,7 +3380,7 @@
     "id": "ITf1auG4ZcZFtxA5uWGd",
     "t": "익명M",
     "a": "피노키오",
-    "g": "OTHERS/기타",
+    "g": "미분류",
     "k": [
      "하츠네 미쿠",
      "아루파"
@@ -4203,7 +4203,7 @@
     "id": "MU0bfmy3lTZnxPcc0pMR",
     "t": "데빗 비트",
     "a": "아보카도6",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "카로카도"
     ],
@@ -4369,7 +4369,7 @@
     "id": "NGPNye9fJdf0eRlJNJZA",
     "t": "Rockabye",
     "a": "Anne Marie",
-    "g": "OTHERS/기타",
+    "g": "ENGLISH/영어",
     "k": [],
     "n": 2,
     "added_at": "2026-08-12",
@@ -4518,7 +4518,7 @@
     "id": "O6pEA9gSvEzLjsKEzb3G",
     "t": "고스트 룰",
     "a": "DECO*27",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "하츠네 미쿠"
     ],
@@ -4771,7 +4771,7 @@
     "id": "Pv8r9hnERY2HqJebxBe0",
     "t": "숲의 작은 레스토랑",
     "a": "모리야마 나오타로",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [],
     "n": 2,
     "added_at": "2026-08-12",
@@ -4936,7 +4936,7 @@
     "id": "QlMYHFeI14Rfs5h0ly9e",
     "t": "초저녁의 노래",
     "a": "Sound Horizon",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [
      "메르헨"
     ],
@@ -5428,7 +5428,7 @@
     "id": "TPzvpBt2P6EgmcIVzh55",
     "t": "Queen of Mean",
     "a": "Descendants",
-    "g": "OTHERS/기타",
+    "g": "ENGLISH/영어",
     "k": [],
     "n": 1,
     "added_at": "2026-08-12",
@@ -5794,7 +5794,7 @@
     "id": "VubDBUGqXV21YxEluiv5",
     "t": "망가진 인형의 행진",
     "a": "소녀이론관측소",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [
      "동방 프로젝트"
     ],
@@ -6447,7 +6447,7 @@
     "id": "ZCZSjnCqYZLQNcoPEJZO",
     "t": "죽음과 탄식과 바람의 수도 -일리온-",
     "a": "Sound Horizon",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [
      "미라"
     ],
@@ -6635,7 +6635,7 @@
     "id": "Zo97z4WY6TjcXRgYCmgq",
     "t": "여기는 영원히 행복해지는 방법",
     "a": "우타타",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "하츠네 미쿠"
     ],
@@ -7201,7 +7201,7 @@
     "id": "d8PbVHRB8Xk0fYppKXtR",
     "t": "뇌내혁명걸",
     "a": "MARETU",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "하츠네 미쿠"
     ],
@@ -7358,7 +7358,7 @@
     "id": "dgwtsGBOxE2slfMdhPdA",
     "t": "퇴폐적 인생찬가",
     "a": "Ro2noki",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "카사네 테토"
     ],
@@ -7658,7 +7658,7 @@
     "id": "fDkAm7vHZe59eiAzGE1E",
     "t": "사무라이 하트",
     "a": "SPYAIR",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [
      "은혼"
     ],
@@ -7739,7 +7739,7 @@
     "id": "fcp5Hx8rr9ZHboiKYjxc",
     "t": "무슨 말을 해도 들어주든 아카네쨩",
     "a": "GYARI",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "코토노하 아카네",
      "코토노하 아오이",
@@ -8289,7 +8289,7 @@
     "id": "iPTx55MXzz4JZ8lAy47F",
     "t": "노예시장 -듀로이-",
     "a": "Sound Horizon",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [
      "미라"
     ],
@@ -8311,7 +8311,7 @@
     "id": "iQlgMtXo8RjrD44g8xPg",
     "t": "괴수의 꽃노래",
     "a": "Vaundy",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [],
     "n": 3,
     "added_at": "2026-08-12",
@@ -8440,7 +8440,7 @@
     "id": "j4l0DulOpePbP4D0JYP1",
     "t": "있지 윌리엄 (어레인지)",
     "a": "Omoi",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "하츠네 미쿠"
     ],
@@ -8484,7 +8484,7 @@
     "id": "jD4lMfibJ7ZxUnnm60l3",
     "t": "숙성 로리신 레퀴엠",
     "a": "IOSYS",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [
      "시구레 우이"
     ],
@@ -8496,7 +8496,7 @@
     "id": "jPB5rJjTOPRQWtKidMPp",
     "t": "열이상",
     "a": "이요와",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "아다치 레이"
     ],
@@ -8740,7 +8740,7 @@
     "id": "kL7AGhSwiZnSZFFLeEfe",
     "t": "RPG",
     "a": "마후마후",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [
      "마후마후",
      "소라루",
@@ -9008,7 +9008,7 @@
     "id": "leqcZ36DSzO738GdJX4r",
     "t": "망가진 인형의 행진 (어레인지)",
     "a": "초코팬",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [
      "동방 프로젝트"
     ],
@@ -9229,7 +9229,7 @@
     "id": "mMq9hGayAozy7JOdyihu",
     "t": "처단하겠다AAAAA아!",
     "a": "WONDERFUL★OPPORTUNITY!",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "카가미네 린",
      "카가미네 렌"
@@ -9380,7 +9380,7 @@
     "id": "mwOeNvkhV4wNNEWrdn4r",
     "t": "손을(테오)",
     "a": "Omoi",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "하츠네 미쿠"
     ],
@@ -9471,7 +9471,7 @@
     "id": "nYMz5w7YPocRP0BPFAB6",
     "t": "빛과 어둠의 동화",
     "a": "Sound Horizon",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [
      "이드에 도달하는 숲에 도달하는 이드",
      "할로윈"
@@ -9971,7 +9971,7 @@
     "id": "qdT4puzjXklqxDKGiWu6",
     "t": "최종귀축 여동생 플랑도르 S",
     "a": "COOL&CREATE",
-    "g": "OTHERS/기타",
+    "g": "ENGLISH/영어",
     "k": [
      "동방 프로젝트"
     ],
@@ -10099,7 +10099,7 @@
     "id": "s6oqpuMtNND72kDo3Itw",
     "t": "물거품 자장가",
     "a": "FAKE TYPE",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [
      "Ado",
      "원피스"
@@ -10124,7 +10124,7 @@
     "id": "sFibAauc2s2qNGCf9bZZ",
     "t": "마슈마로",
     "a": "DECO*27",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "하츠네 미쿠"
     ],
@@ -10198,7 +10198,7 @@
     "id": "sbEwvLHYDSJdHBRdGPSe",
     "t": "수수께끼 내기 2018 edition",
     "a": "히나타 하루하나",
-    "g": "OTHERS/기타",
+    "g": "미분류",
     "k": [
      "카가미네 린"
     ],
@@ -10347,7 +10347,7 @@
     "id": "toppyng-cmup2wine01b23jpfn4ctj8b1",
     "t": "Where Is The Justice(reprise)",
     "a": "데스노트 (뮤지컬) (일본어)",
-    "g": "OTHERS/기타",
+    "g": "미분류",
     "k": [],
     "n": 0,
     "added_at": "2026-10-25",
@@ -10417,7 +10417,7 @@
     "id": "toppyng-cmup2wk1s01nw3jpfzkcahmss",
     "t": "스칼렛 경찰의 게토 패트롤 24 24시",
     "a": "IOSYS",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [],
     "n": 1,
     "added_at": "2026-10-25",
@@ -10547,7 +10547,7 @@
     "id": "toppyng-cmvnhzltm000f01ouagnwue4d",
     "t": "surges",
     "a": "Orangestar",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [],
     "n": 3,
     "added_at": "2026-10-25",
@@ -10597,7 +10597,7 @@
     "id": "toppyng-cmvty615g000701qk75jnzz52",
     "t": "에일리언 에일리언(보사노바)",
     "a": "자지P",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [],
     "n": 1,
     "added_at": "2026-10-29",
@@ -10647,7 +10647,7 @@
     "id": "toppyng-cmvu5prbv000r01qkgfey7r6b",
     "t": "월드 이즈 마인 CPK Remix",
     "a": "ryo",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [],
     "n": 2,
     "added_at": "2026-10-29",
@@ -10827,7 +10827,7 @@
     "id": "toppyng-cmwl7uvwi000107qcxvp9vamd",
     "t": "익명 M (유메카.ver)",
     "a": "피노키오",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [],
     "n": 1,
     "added_at": "2026-11-18",
@@ -10941,6 +10941,16 @@
     "k": [],
     "n": 0,
     "added_at": "2026-12-28",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmybkdywx000908pj6c6jzazh",
+    "t": "지금은 없는 영애 록산느",
+    "a": "하츠키 유라",
+    "g": "미분류",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-12-31",
     "new": true
    },
    {
@@ -11108,7 +11118,7 @@
     "id": "uXhXTXQqBFaTFSq41Qqe",
     "t": "죽여버렸다!",
     "a": "나츠야마 요츠기",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "하츠네 미쿠"
     ],
@@ -11181,7 +11191,7 @@
     "id": "uvXZksqq0zuwp5TH56Dn",
     "t": "당신은 그 안에",
     "a": "드리머",
-    "g": "OTHERS/기타",
+    "g": "KOREAN/한국어",
     "k": [],
     "n": 1,
     "added_at": "2026-08-12",
@@ -11481,7 +11491,7 @@
     "id": "x3xMA7Fnctrh2L36bTrI",
     "t": "순환하는 세계의 레퀴엠 2장",
     "a": "히토시즈쿠x야마",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "카가미네 린",
      "카가미네 렌"
@@ -11494,7 +11504,7 @@
     "id": "xGKkcQNePmyuyUHbq86Q",
     "t": "순환하는 세계의 레퀴엠 3장",
     "a": "히토시즈쿠x야마",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "카가미네 린",
      "카가미네 렌"
@@ -11957,7 +11967,7 @@
     "id": "zMS6IEEtt0fEcMXDLuHb",
     "t": "해피 신디사이저",
     "a": "EasyPop",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "메구리네 루카",
      "GUMI"
@@ -12118,7 +12128,7 @@
     "id": "ztwP9xiRALgmfXCUAyoF",
     "t": "Tot Musica",
     "a": "사와노 히로유키",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [
      "Ado",
      "원피스"
@@ -15878,7 +15888,7 @@
     "song_id": "Gi1LuFy97nniVMnNcVei",
     "title": "잊혀지지 못할 언어 (영어)",
     "artist": "미래고대악단",
-    "genre": "OTHERS/기타",
+    "genre": "ENGLISH/영어",
     "tags": [],
     "takes": [
      {
@@ -16791,7 +16801,7 @@
     "song_id": "7joJM9PZl2ewskcE92Gh",
     "title": "악의 하인",
     "artist": "mothy",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "에빌리오스",
      "카가미네 린",
@@ -16952,7 +16962,7 @@
     "song_id": "zMS6IEEtt0fEcMXDLuHb",
     "title": "해피 신디사이저",
     "artist": "EasyPop",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "메구리네 루카",
      "GUMI"
@@ -22840,7 +22850,7 @@
     "song_id": "1kUzDeF4G10QwLzArCKi",
     "title": "한국을 빛낸 100명의 위인들",
     "artist": "박인호",
-    "genre": "OTHERS/기타",
+    "genre": "KOREAN/한국어",
     "tags": [],
     "takes": [
      {
@@ -24406,7 +24416,7 @@
     "song_id": "d8PbVHRB8Xk0fYppKXtR",
     "title": "뇌내혁명걸",
     "artist": "MARETU",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "하츠네 미쿠"
     ],
@@ -25827,7 +25837,7 @@
     "song_id": "iQlgMtXo8RjrD44g8xPg",
     "title": "괴수의 꽃노래",
     "artist": "Vaundy",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "tags": [],
     "takes": [
      {
@@ -26648,7 +26658,7 @@
     "song_id": "jPB5rJjTOPRQWtKidMPp",
     "title": "열이상",
     "artist": "이요와",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "아다치 레이"
     ],
@@ -27191,7 +27201,7 @@
     "song_id": "MU0bfmy3lTZnxPcc0pMR",
     "title": "데빗 비트",
     "artist": "아보카도6",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "카로카도"
     ],
@@ -27450,7 +27460,7 @@
     "song_id": "jD4lMfibJ7ZxUnnm60l3",
     "title": "숙성 로리신 레퀴엠",
     "artist": "IOSYS",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "tags": [
      "시구레 우이"
     ],
@@ -30211,7 +30221,7 @@
     "song_id": "toppyng-cmvnhzltm000f01ouagnwue4d",
     "title": "surges",
     "artist": "Orangestar",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [],
     "takes": [
      {
@@ -33479,7 +33489,7 @@
     "song_id": "s6oqpuMtNND72kDo3Itw",
     "title": "물거품 자장가",
     "artist": "FAKE TYPE",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "tags": [
      "Ado",
      "원피스"
@@ -33606,7 +33616,7 @@
     "song_id": "sFibAauc2s2qNGCf9bZZ",
     "title": "마슈마로",
     "artist": "DECO*27",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "하츠네 미쿠"
     ],
@@ -34129,7 +34139,7 @@
     "song_id": "nYMz5w7YPocRP0BPFAB6",
     "title": "빛과 어둠의 동화",
     "artist": "Sound Horizon",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "tags": [
      "이드에 도달하는 숲에 도달하는 이드",
      "할로윈"
@@ -34257,7 +34267,7 @@
     "song_id": "ztwP9xiRALgmfXCUAyoF",
     "title": "Tot Musica",
     "artist": "사와노 히로유키",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "tags": [
      "Ado",
      "원피스"
@@ -34887,7 +34897,7 @@
     "song_id": "fDkAm7vHZe59eiAzGE1E",
     "title": "사무라이 하트",
     "artist": "SPYAIR",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "tags": [
      "은혼"
     ],
@@ -35264,7 +35274,7 @@
     "song_id": "mwOeNvkhV4wNNEWrdn4r",
     "title": "손을(테오)",
     "artist": "Omoi",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "하츠네 미쿠"
     ],
@@ -35512,7 +35522,7 @@
     "song_id": "mMq9hGayAozy7JOdyihu",
     "title": "처단하겠다AAAAA아!",
     "artist": "WONDERFUL★OPPORTUNITY!",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "카가미네 린",
      "카가미네 렌"
@@ -35700,7 +35710,7 @@
     "song_id": "uXhXTXQqBFaTFSq41Qqe",
     "title": "죽여버렸다!",
     "artist": "나츠야마 요츠기",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "하츠네 미쿠"
     ],
@@ -35952,7 +35962,7 @@
     "song_id": "3VgGiGezY5oFxCI8jWkQ",
     "title": "빙그레^^ 조사대의 테마",
     "artist": "WONDERFUL★OPPORTUNITY!",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "카가미네 린",
      "카가미네 렌"
@@ -36142,7 +36152,7 @@
     "song_id": "dgwtsGBOxE2slfMdhPdA",
     "title": "퇴폐적 인생찬가",
     "artist": "Ro2noki",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "카사네 테토"
     ],
@@ -36583,7 +36593,7 @@
     "song_id": "Pv8r9hnERY2HqJebxBe0",
     "title": "숲의 작은 레스토랑",
     "artist": "모리야마 나오타로",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "tags": [],
     "takes": [
      {
@@ -36644,7 +36654,7 @@
     "song_id": "qdT4puzjXklqxDKGiWu6",
     "title": "최종귀축 여동생 플랑도르 S",
     "artist": "COOL&CREATE",
-    "genre": "OTHERS/기타",
+    "genre": "ENGLISH/영어",
     "tags": [
      "동방 프로젝트"
     ],
@@ -37019,7 +37029,7 @@
     "song_id": "NGPNye9fJdf0eRlJNJZA",
     "title": "Rockabye",
     "artist": "Anne Marie",
-    "genre": "OTHERS/기타",
+    "genre": "ENGLISH/영어",
     "tags": [],
     "takes": [
      {
@@ -38290,7 +38300,7 @@
     "song_id": "0Kuwie6ZpvLDisLoRA0b",
     "title": "Ark",
     "artist": "Sound Horizon",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "tags": [
      "낙원으로의 전주곡",
      "엘리시온"
@@ -38480,7 +38490,7 @@
     "song_id": "toppyng-cmvu5prbv000r01qkgfey7r6b",
     "title": "월드 이즈 마인 CPK Remix",
     "artist": "ryo",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [],
     "takes": [
      {
@@ -39232,7 +39242,7 @@
     "song_id": "IKbmeFedhFlYmKRKyU7R",
     "title": "심해소녀",
     "artist": "유우유",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "하츠네 미쿠"
     ],
@@ -42106,7 +42116,7 @@
     "song_id": "GRuUgLgI30c9b5BqxA5T",
     "title": "글루카곤",
     "artist": "EZFG",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "메구리네 루카"
     ],
@@ -45055,7 +45065,7 @@
     "song_id": "ITf1auG4ZcZFtxA5uWGd",
     "title": "익명M",
     "artist": "피노키오",
-    "genre": "OTHERS/기타",
+    "genre": "미분류",
     "tags": [
      "하츠네 미쿠",
      "아루파"
@@ -45726,7 +45736,7 @@
     "song_id": "unknown:This Is the Moment",
     "title": "This Is the Moment",
     "artist": "Jekyll & Hyde (musical)",
-    "genre": "OTHERS/기타",
+    "genre": "미분류",
     "tags": [],
     "takes": [
      {
@@ -46272,7 +46282,7 @@
     "song_id": "unknown:상어 가족",
     "title": "상어 가족",
     "artist": "핑크퐁",
-    "genre": "OTHERS/기타",
+    "genre": "미분류",
     "tags": [],
     "takes": [
      {
@@ -46579,7 +46589,7 @@
     "song_id": "unknown:Avid",
     "title": "Avid",
     "artist": "SawanoHiroyuki[nZk]:mizuki",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "tags": [],
     "takes": [
      {
@@ -46616,7 +46626,7 @@
     "song_id": "unknown:좋니",
     "title": "좋니",
     "artist": "윤종신",
-    "genre": "OTHERS/기타",
+    "genre": "미분류",
     "tags": [],
     "takes": [
      {
@@ -46653,7 +46663,7 @@
     "song_id": "unknown:Waving Through a Window",
     "title": "Waving Through a Window",
     "artist": "Ben Platt",
-    "genre": "OTHERS/기타",
+    "genre": "ENGLISH/영어",
     "tags": [],
     "takes": [
      {
@@ -46764,7 +46774,7 @@
     "song_id": "x3xMA7Fnctrh2L36bTrI",
     "title": "순환하는 세계의 레퀴엠 2장",
     "artist": "히토시즈쿠x야마",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "카가미네 린",
      "카가미네 렌"
@@ -49455,7 +49465,7 @@
     "song_id": "QlMYHFeI14Rfs5h0ly9e",
     "title": "초저녁의 노래",
     "artist": "Sound Horizon",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "tags": [
      "메르헨"
     ],
@@ -49880,7 +49890,7 @@
     "song_id": "toppyng-cmwl7uvwi000107qcxvp9vamd",
     "title": "익명 M (유메카.ver)",
     "artist": "피노키오",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [],
     "takes": [
      {
@@ -49917,7 +49927,7 @@
     "song_id": "toppyng-cmup2wk1s01nw3jpfzkcahmss",
     "title": "스칼렛 경찰의 게토 패트롤 24 24시",
     "artist": "IOSYS",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "tags": [],
     "takes": [
      {
@@ -50623,7 +50633,7 @@
     "song_id": "Fr7Qt7VpA6LCcdGoiq1H",
     "title": "자그마한 나",
     "artist": "마사라다",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "카사네 테토"
     ],
@@ -50741,7 +50751,7 @@
     "song_id": "unknown:악의 하인 (피아노.ver)",
     "title": "악의 하인 (피아노.ver)",
     "artist": "mothy",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [],
     "takes": [
      {
@@ -50891,7 +50901,7 @@
     "song_id": "uvXZksqq0zuwp5TH56Dn",
     "title": "당신은 그 안에",
     "artist": "드리머",
-    "genre": "OTHERS/기타",
+    "genre": "KOREAN/한국어",
     "tags": [],
     "takes": [
      {
@@ -51589,7 +51599,7 @@
     "song_id": "TPzvpBt2P6EgmcIVzh55",
     "title": "Queen of Mean",
     "artist": "Descendants",
-    "genre": "OTHERS/기타",
+    "genre": "ENGLISH/영어",
     "tags": [],
     "takes": [
      {
@@ -52392,7 +52402,7 @@
     "song_id": "toppyng-cmvty615g000701qk75jnzz52",
     "title": "에일리언 에일리언(보사노바)",
     "artist": "자지P",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [],
     "takes": [
      {
@@ -53542,12 +53552,12 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "4ac0a6241b8c430e",
+   "source_revision": "66426d36dd7bbf4b",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-30T13:35:09.145194+00:00",
+   "generated_at": "2026-12-31T12:54:03.533400+00:00",
    "performances": 1340,
-   "songs": 1046,
+   "songs": 1047,
    "articles": 21,
    "articles_enabled": true,
    "thumbnails": 1340
@@ -54820,7 +54830,7 @@
       "song_id": "IKbmeFedhFlYmKRKyU7R",
       "t": "심해소녀",
       "a": "유우유",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 5668,
       "d": 214,
       "u": "https://youtu.be/cUwOIozYqO4?t=5665",
@@ -55060,7 +55070,7 @@
       "song_id": "toppyng-cmvnhzltm000f01ouagnwue4d",
       "t": "surges",
       "a": "Orangestar",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 689,
       "d": 178,
       "u": "https://youtu.be/-vfM59hu5eU?t=686",
@@ -55092,7 +55102,7 @@
       "song_id": "0Kuwie6ZpvLDisLoRA0b",
       "t": "Ark",
       "a": "Sound Horizon",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "s": 1395,
       "d": 322,
       "u": "https://youtu.be/-vfM59hu5eU?t=1392",
@@ -55172,7 +55182,7 @@
       "song_id": "toppyng-cmvu5prbv000r01qkgfey7r6b",
       "t": "월드 이즈 마인 CPK Remix",
       "a": "ryo",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 3688,
       "d": 226,
       "u": "https://youtu.be/-vfM59hu5eU?t=3685",
@@ -55236,7 +55246,7 @@
       "song_id": "Gi1LuFy97nniVMnNcVei",
       "t": "잊혀지지 못할 언어 (영어)",
       "a": "미래고대악단",
-      "g": "OTHERS/기타",
+      "g": "ENGLISH/영어",
       "s": 5408,
       "d": 234,
       "u": "https://youtu.be/-vfM59hu5eU?t=5405",
@@ -55828,7 +55838,7 @@
       "song_id": "toppyng-cmvty615g000701qk75jnzz52",
       "t": "에일리언 에일리언(보사노바)",
       "a": "자지P",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 22472,
       "d": 207,
       "u": "https://youtu.be/-vfM59hu5eU?t=22469",
@@ -55924,7 +55934,7 @@
       "song_id": "d8PbVHRB8Xk0fYppKXtR",
       "t": "뇌내혁명걸",
       "a": "MARETU",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 24499,
       "d": 225,
       "u": "https://youtu.be/-vfM59hu5eU?t=24496",
@@ -56820,7 +56830,7 @@
       "song_id": "NGPNye9fJdf0eRlJNJZA",
       "t": "Rockabye",
       "a": "Anne Marie",
-      "g": "ENGLISH/영어 / 고쳐라",
+      "g": "ENGLISH/영어",
       "s": 10136,
       "d": 248,
       "u": "https://youtu.be/PiN_61Mumyk?t=10132",
@@ -57316,7 +57326,7 @@
       "song_id": "TPzvpBt2P6EgmcIVzh55",
       "t": "Queen of Mean",
       "a": "Descendants",
-      "g": "ENGLISH/영어 / 고쳐라",
+      "g": "ENGLISH/영어",
       "s": 22921,
       "d": 182,
       "u": "https://youtu.be/PiN_61Mumyk?t=22917",
@@ -57812,7 +57822,7 @@
       "song_id": "qdT4puzjXklqxDKGiWu6",
       "t": "최종귀축 여동생 플랑도르 S",
       "a": "COOL&CREATE",
-      "g": "OTHERS/기타",
+      "g": "ENGLISH/영어",
       "s": 4798,
       "d": 200,
       "u": "https://youtu.be/KamyCvZfz_g?t=4796",
@@ -58004,7 +58014,7 @@
       "song_id": "Gi1LuFy97nniVMnNcVei",
       "t": "잊혀지지 못할 언어 (영어)",
       "a": "미래고대악단",
-      "g": "OTHERS/기타",
+      "g": "ENGLISH/영어",
       "s": 9474,
       "d": 235,
       "u": "https://youtu.be/KamyCvZfz_g?t=9472",
@@ -58036,7 +58046,7 @@
       "song_id": "Pv8r9hnERY2HqJebxBe0",
       "t": "숲의 작은 레스토랑",
       "a": "모리야마 나오타로",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "s": 10214,
       "d": 189,
       "u": "https://youtu.be/KamyCvZfz_g?t=10213",
@@ -58308,7 +58318,7 @@
       "song_id": "1kUzDeF4G10QwLzArCKi",
       "t": "한국을 빛낸 100명의 위인들",
       "a": "박인호",
-      "g": "OTHERS/기타",
+      "g": "KOREAN/한국어",
       "s": 16357,
       "d": 272,
       "u": "https://youtu.be/KamyCvZfz_g?t=16355",
@@ -58420,7 +58430,7 @@
       "song_id": "",
       "t": "악의 하인 (피아노.ver)",
       "a": "mothy",
-      "g": "",
+      "g": "VOCALOID",
       "s": 10473,
       "d": 289,
       "u": "https://youtu.be/qJJBTtrIFtA?t=10469",
@@ -58660,7 +58670,7 @@
       "song_id": "toppyng-cmwl7uvwi000107qcxvp9vamd",
       "t": "익명 M (유메카.ver)",
       "a": "피노키오",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 4925,
       "d": 156,
       "u": "https://youtu.be/lFGqJ4we-rI?t=4922",
@@ -58724,7 +58734,7 @@
       "song_id": "toppyng-cmup2wk1s01nw3jpfzkcahmss",
       "t": "스칼렛 경찰의 게토 패트롤 24 24시",
       "a": "IOSYS",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "s": 6543,
       "d": 123,
       "u": "https://youtu.be/lFGqJ4we-rI?t=6540",
@@ -58756,7 +58766,7 @@
       "song_id": "zMS6IEEtt0fEcMXDLuHb",
       "t": "해피 신디사이저",
       "a": "EasyPop",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 7419,
       "d": 230,
       "u": "https://youtu.be/lFGqJ4we-rI?t=7416",
@@ -58884,7 +58894,7 @@
       "song_id": "jD4lMfibJ7ZxUnnm60l3",
       "t": "숙성 로리신 레퀴엠",
       "a": "IOSYS",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "s": 11001,
       "d": 267,
       "u": "https://youtu.be/lFGqJ4we-rI?t=10998",
@@ -59012,7 +59022,7 @@
       "song_id": "Gi1LuFy97nniVMnNcVei",
       "t": "잊혀지지 못할 언어 (영어)",
       "a": "미래고대악단",
-      "g": "OTHERS/기타",
+      "g": "ENGLISH/영어",
       "s": 14767,
       "d": 234,
       "u": "https://youtu.be/lFGqJ4we-rI?t=14764",
@@ -59092,7 +59102,7 @@
       "song_id": "mMq9hGayAozy7JOdyihu",
       "t": "처단하겠다AAAAA아!",
       "a": "WONDERFUL★OPPORTUNITY!",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 17322,
       "d": 198,
       "u": "https://youtu.be/lFGqJ4we-rI?t=17319",
@@ -59140,7 +59150,7 @@
       "song_id": "3VgGiGezY5oFxCI8jWkQ",
       "t": "빙그레^^ 조사대의 테마",
       "a": "WONDERFUL★OPPORTUNITY!",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 19121,
       "d": 203,
       "u": "https://youtu.be/lFGqJ4we-rI?t=19118",
@@ -59188,7 +59198,7 @@
       "song_id": "dgwtsGBOxE2slfMdhPdA",
       "t": "퇴폐적 인생찬가",
       "a": "Ro2noki",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 21632,
       "d": 210,
       "u": "https://youtu.be/lFGqJ4we-rI?t=21629",
@@ -59204,7 +59214,7 @@
       "song_id": "uXhXTXQqBFaTFSq41Qqe",
       "t": "죽여버렸다!",
       "a": "나츠야마 요츠기",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 22284,
       "d": 195,
       "u": "https://youtu.be/lFGqJ4we-rI?t=22281",
@@ -59364,7 +59374,7 @@
       "song_id": "1kUzDeF4G10QwLzArCKi",
       "t": "한국을 빛낸 100명의 위인들",
       "a": "박인호",
-      "g": "OTHERS/기타",
+      "g": "KOREAN/한국어",
       "s": 26963,
       "d": 251,
       "u": "https://youtu.be/lFGqJ4we-rI?t=26960",
@@ -59556,7 +59566,7 @@
       "song_id": "Fr7Qt7VpA6LCcdGoiq1H",
       "t": "자그마한 나",
       "a": "마사라다",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 32750,
       "d": 276,
       "u": "https://youtu.be/lFGqJ4we-rI?t=32747",
@@ -59894,7 +59904,7 @@
       "song_id": "MU0bfmy3lTZnxPcc0pMR",
       "t": "데빗 비트",
       "a": "아보카도6",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 16765,
       "d": 142,
       "u": "https://youtu.be/A6Yfpw3mUpI?t=16763",
@@ -60006,7 +60016,7 @@
       "song_id": "mwOeNvkhV4wNNEWrdn4r",
       "t": "손을(테오)",
       "a": "Omoi",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 20696,
       "d": 208,
       "u": "https://youtu.be/A6Yfpw3mUpI?t=20694",
@@ -60102,7 +60112,7 @@
       "song_id": "d8PbVHRB8Xk0fYppKXtR",
       "t": "뇌내혁명걸",
       "a": "MARETU",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 23952,
       "d": 216,
       "u": "https://youtu.be/A6Yfpw3mUpI?t=23950",
@@ -60408,7 +60418,7 @@
       "song_id": "fDkAm7vHZe59eiAzGE1E",
       "t": "사무라이 하트",
       "a": "SPYAIR",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "s": 16220,
       "d": 188,
       "u": "https://youtu.be/YF5ibQlndpE?t=16216",
@@ -60584,7 +60594,7 @@
       "song_id": "QlMYHFeI14Rfs5h0ly9e",
       "t": "초저녁의 노래",
       "a": "Sound Horizon",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "s": 20690,
       "d": 621,
       "u": "https://youtu.be/YF5ibQlndpE?t=20686",
@@ -60698,7 +60708,7 @@
       "song_id": "toppyng-cmvnhzltm000f01ouagnwue4d",
       "t": "surges",
       "a": "Orangestar",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 6210,
       "d": 119,
       "u": "https://youtu.be/HAoetHgsKRQ?t=6208",
@@ -60826,7 +60836,7 @@
       "song_id": "Pv8r9hnERY2HqJebxBe0",
       "t": "숲의 작은 레스토랑",
       "a": "모리야마 나오타로",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "s": 10204,
       "d": 151,
       "u": "https://youtu.be/HAoetHgsKRQ?t=10202",
@@ -60858,7 +60868,7 @@
       "song_id": "qdT4puzjXklqxDKGiWu6",
       "t": "최종귀축 여동생 플랑도르 S",
       "a": "COOL&CREATE",
-      "g": "OTHERS/기타",
+      "g": "ENGLISH/영어",
       "s": 11254,
       "d": 320,
       "u": "https://youtu.be/HAoetHgsKRQ?t=11252",
@@ -61226,7 +61236,7 @@
       "song_id": "jPB5rJjTOPRQWtKidMPp",
       "t": "열이상",
       "a": "이요와",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 24980,
       "d": 240,
       "u": "https://youtu.be/HAoetHgsKRQ?t=24978",
@@ -61564,7 +61574,7 @@
       "song_id": "nYMz5w7YPocRP0BPFAB6",
       "t": "빛과 어둠의 동화",
       "a": "Sound Horizon",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "s": 12021,
       "d": 452,
       "u": "https://youtu.be/by5gO3_jhCM?t=12019",
@@ -61676,7 +61686,7 @@
       "song_id": "ztwP9xiRALgmfXCUAyoF",
       "t": "Tot Musica",
       "a": "사와노 히로유키",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "s": 14480,
       "d": 193,
       "u": "https://youtu.be/by5gO3_jhCM?t=14478",
@@ -61724,7 +61734,7 @@
       "song_id": "MU0bfmy3lTZnxPcc0pMR",
       "t": "데빗 비트",
       "a": "아보카도6",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 19703,
       "d": 142,
       "u": "https://youtu.be/by5gO3_jhCM?t=19701",
@@ -61868,7 +61878,7 @@
       "song_id": "dgwtsGBOxE2slfMdhPdA",
       "t": "퇴폐적 인생찬가",
       "a": "Ro2noki",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 22741,
       "d": 210,
       "u": "https://youtu.be/by5gO3_jhCM?t=22739",
@@ -62366,7 +62376,7 @@
       "song_id": "zMS6IEEtt0fEcMXDLuHb",
       "t": "해피 신디사이저",
       "a": "EasyPop",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 7759,
       "d": 286,
       "u": "https://youtu.be/_S6jVb5RSNI?t=7754",
@@ -62542,7 +62552,7 @@
       "song_id": "1kUzDeF4G10QwLzArCKi",
       "t": "한국을 빛낸 100명의 위인들",
       "a": "박인호",
-      "g": "OTHERS/기타",
+      "g": "KOREAN/한국어",
       "s": 11886,
       "d": 78,
       "u": "https://youtu.be/_S6jVb5RSNI?t=11881",
@@ -62558,7 +62568,7 @@
       "song_id": "1kUzDeF4G10QwLzArCKi",
       "t": "한국을 빛낸 100명의 위인들",
       "a": "박인호",
-      "g": "OTHERS/기타",
+      "g": "KOREAN/한국어",
       "s": 12134,
       "d": 259,
       "u": "https://youtu.be/_S6jVb5RSNI?t=12129",
@@ -63488,7 +63498,7 @@
       "song_id": "sFibAauc2s2qNGCf9bZZ",
       "t": "마슈마로",
       "a": "DECO*27",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 25253,
       "d": 169,
       "u": "https://youtu.be/vB3isf8kHW0?t=25248",
@@ -63536,7 +63546,7 @@
       "song_id": "s6oqpuMtNND72kDo3Itw",
       "t": "물거품 자장가",
       "a": "FAKE TYPE",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "s": 26548,
       "d": 170,
       "u": "https://youtu.be/vB3isf8kHW0?t=26543",
@@ -63714,7 +63724,7 @@
       "song_id": "",
       "t": "Avid",
       "a": "SawanoHiroyuki[nZk]:mizuki",
-      "g": "",
+      "g": "J-POP/애니",
       "s": 6188,
       "d": 273,
       "u": "https://youtu.be/FdfKDsJQFYg?t=6182",
@@ -63778,7 +63788,7 @@
       "song_id": "",
       "t": "좋니",
       "a": "윤종신",
-      "g": "",
+      "g": "미분류",
       "s": 8626,
       "d": 300,
       "u": "https://youtu.be/FdfKDsJQFYg?t=8622",
@@ -63954,7 +63964,7 @@
       "song_id": "",
       "t": "Waving Through a Window",
       "a": "Ben Platt",
-      "g": "",
+      "g": "ENGLISH/영어",
       "s": 12977,
       "d": 270,
       "u": "https://youtu.be/FdfKDsJQFYg?t=12972",
@@ -64034,7 +64044,7 @@
       "song_id": "x3xMA7Fnctrh2L36bTrI",
       "t": "순환하는 세계의 레퀴엠 2장",
       "a": "히토시즈쿠x야마",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 16122,
       "d": 379,
       "u": "https://youtu.be/FdfKDsJQFYg?t=16117",
@@ -64050,7 +64060,7 @@
       "song_id": "7joJM9PZl2ewskcE92Gh",
       "t": "악의 하인",
       "a": "mothy",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 16631,
       "d": 260,
       "u": "https://youtu.be/FdfKDsJQFYg?t=16627",
@@ -64098,7 +64108,7 @@
       "song_id": "iQlgMtXo8RjrD44g8xPg",
       "t": "괴수의 꽃노래",
       "a": "Vaundy",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "s": 11360,
       "d": 229,
       "u": "https://youtu.be/vZ6ClYOvhJs?t=11355",
@@ -64178,7 +64188,7 @@
       "song_id": "toppyng-cmvnhzltm000f01ouagnwue4d",
       "t": "surges",
       "a": "Orangestar",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 13266,
       "d": 141,
       "u": "https://youtu.be/vZ6ClYOvhJs?t=13261",
@@ -64242,7 +64252,7 @@
       "song_id": "MU0bfmy3lTZnxPcc0pMR",
       "t": "데빗 비트",
       "a": "아보카도6",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 14762,
       "d": 184,
       "u": "https://youtu.be/vZ6ClYOvhJs?t=14757",
@@ -64274,7 +64284,7 @@
       "song_id": "Gi1LuFy97nniVMnNcVei",
       "t": "잊혀지지 못할 언어 (영어)",
       "a": "미래고대악단",
-      "g": "OTHERS/기타",
+      "g": "ENGLISH/영어",
       "s": 15651,
       "d": 238,
       "u": "https://youtu.be/vZ6ClYOvhJs?t=15646",
@@ -64434,7 +64444,7 @@
       "song_id": "7joJM9PZl2ewskcE92Gh",
       "t": "악의 하인",
       "a": "mothy",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 20029,
       "d": 289,
       "u": "https://youtu.be/vZ6ClYOvhJs?t=20024",
@@ -64820,7 +64830,7 @@
       "song_id": "zMS6IEEtt0fEcMXDLuHb",
       "t": "해피 신디사이저",
       "a": "EasyPop",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 46776,
       "d": 230,
       "u": "https://chzzk.naver.com/video/15509266?currentTime=46775",
@@ -65236,7 +65246,7 @@
       "song_id": "",
       "t": "상어 가족",
       "a": "핑크퐁",
-      "g": "",
+      "g": "미분류",
       "s": 19266,
       "d": 80,
       "u": "https://youtu.be/hikZgbndIp8?t=19261",
@@ -65496,7 +65506,7 @@
       "song_id": "Gi1LuFy97nniVMnNcVei",
       "t": "잊혀지지 못할 언어 (영어)",
       "a": "미래고대악단",
-      "g": "OTHERS/기타",
+      "g": "ENGLISH/영어",
       "s": 14400,
       "d": 256,
       "u": "https://youtu.be/IYC2d0VZnRU?t=14395",
@@ -66042,7 +66052,7 @@
       "song_id": "",
       "t": "This Is the Moment",
       "a": "Jekyll & Hyde (musical)",
-      "g": "",
+      "g": "미분류",
       "s": 20140,
       "d": 182,
       "u": "https://youtu.be/GVM_pfr3cQ0?t=20137",
@@ -66058,7 +66068,7 @@
       "song_id": "ztwP9xiRALgmfXCUAyoF",
       "t": "Tot Musica",
       "a": "사와노 히로유키",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "s": 20710,
       "d": 189,
       "u": "https://youtu.be/GVM_pfr3cQ0?t=20707",
@@ -66204,7 +66214,7 @@
       "song_id": "zMS6IEEtt0fEcMXDLuHb",
       "t": "해피 신디사이저",
       "a": "EasyPop",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 11588,
       "d": 225,
       "u": "https://youtu.be/dD6Q0TTXg8s?t=11584",
@@ -66252,7 +66262,7 @@
       "song_id": "7joJM9PZl2ewskcE92Gh",
       "t": "악의 하인",
       "a": "mothy",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 13447,
       "d": 317,
       "u": "https://youtu.be/dD6Q0TTXg8s?t=13443",
@@ -66880,7 +66890,7 @@
       "song_id": "ITf1auG4ZcZFtxA5uWGd",
       "t": "익명M",
       "a": "피노키오",
-      "g": "OTHERS/기타",
+      "g": "미분류",
       "s": 8620,
       "d": 155,
       "u": "https://youtu.be/uOxdIC2jryM?t=8616",
@@ -67184,7 +67194,7 @@
       "song_id": "jPB5rJjTOPRQWtKidMPp",
       "t": "열이상",
       "a": "이요와",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 20096,
       "d": 239,
       "u": "https://youtu.be/uOxdIC2jryM?t=20092",
@@ -67232,7 +67242,7 @@
       "song_id": "1kUzDeF4G10QwLzArCKi",
       "t": "한국을 빛낸 100명의 위인들",
       "a": "박인호",
-      "g": "OTHERS/기타",
+      "g": "KOREAN/한국어",
       "s": 21125,
       "d": 277,
       "u": "https://youtu.be/uOxdIC2jryM?t=21120",
@@ -67314,7 +67324,7 @@
       "song_id": "s6oqpuMtNND72kDo3Itw",
       "t": "물거품 자장가",
       "a": "FAKE TYPE",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "s": 4973,
       "d": 206,
       "u": "https://youtu.be/trHphc3aY2g?t=4971",
@@ -67442,7 +67452,7 @@
       "song_id": "toppyng-cmvu5prbv000r01qkgfey7r6b",
       "t": "월드 이즈 마인 CPK Remix",
       "a": "ryo",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 8029,
       "d": 224,
       "u": "https://youtu.be/trHphc3aY2g?t=8024",
@@ -67634,7 +67644,7 @@
       "song_id": "sFibAauc2s2qNGCf9bZZ",
       "t": "마슈마로",
       "a": "DECO*27",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 13966,
       "d": 163,
       "u": "https://youtu.be/trHphc3aY2g?t=13964",
@@ -68246,7 +68256,7 @@
       "song_id": "d8PbVHRB8Xk0fYppKXtR",
       "t": "뇌내혁명걸",
       "a": "MARETU",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 7651,
       "d": 213,
       "u": "https://youtu.be/OKegqxeOarE?t=7647",
@@ -68808,7 +68818,7 @@
       "song_id": "Gi1LuFy97nniVMnNcVei",
       "t": "잊혀지지 못할 언어 (영어)",
       "a": "미래고대악단",
-      "g": "OTHERS/기타",
+      "g": "ENGLISH/영어",
       "s": 13201,
       "d": 247,
       "u": "https://youtu.be/bUH3GDvbGWY?t=13196",
@@ -68840,7 +68850,7 @@
       "song_id": "3VgGiGezY5oFxCI8jWkQ",
       "t": "빙그레^^ 조사대의 테마",
       "a": "WONDERFUL★OPPORTUNITY!",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 14242,
       "d": 203,
       "u": "https://youtu.be/bUH3GDvbGWY?t=14237",
@@ -68968,7 +68978,7 @@
       "song_id": "mwOeNvkhV4wNNEWrdn4r",
       "t": "손을(테오)",
       "a": "Omoi",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 17866,
       "d": 203,
       "u": "https://youtu.be/bUH3GDvbGWY?t=17861",
@@ -68984,7 +68994,7 @@
       "song_id": "nYMz5w7YPocRP0BPFAB6",
       "t": "빛과 어둠의 동화",
       "a": "Sound Horizon",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "s": 18814,
       "d": 85,
       "u": "https://youtu.be/bUH3GDvbGWY?t=18810",
@@ -69338,7 +69348,7 @@
       "song_id": "Gi1LuFy97nniVMnNcVei",
       "t": "잊혀지지 못할 언어 (영어)",
       "a": "미래고대악단",
-      "g": "OTHERS/기타",
+      "g": "ENGLISH/영어",
       "s": 8886,
       "d": 421,
       "u": "https://chzzk.naver.com/video/14617716?currentTime=8885",
@@ -70124,7 +70134,7 @@
       "song_id": "7joJM9PZl2ewskcE92Gh",
       "t": "악의 하인",
       "a": "mothy",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 8894,
       "d": 237,
       "u": "https://chzzk.naver.com/video/14575080?currentTime=8894",
@@ -70364,7 +70374,7 @@
       "song_id": "0Kuwie6ZpvLDisLoRA0b",
       "t": "Ark",
       "a": "Sound Horizon",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "s": 14970,
       "d": 308,
       "u": "https://chzzk.naver.com/video/14575080?currentTime=14969",
@@ -70812,7 +70822,7 @@
       "song_id": "d8PbVHRB8Xk0fYppKXtR",
       "t": "뇌내혁명걸",
       "a": "MARETU",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 24624,
       "d": 212,
       "u": "https://chzzk.naver.com/video/14575080?currentTime=24624",
@@ -70892,7 +70902,7 @@
       "song_id": "iQlgMtXo8RjrD44g8xPg",
       "t": "괴수의 꽃노래",
       "a": "Vaundy",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "s": 26390,
       "d": 248,
       "u": "https://chzzk.naver.com/video/14575080?currentTime=26390",
@@ -71036,7 +71046,7 @@
       "song_id": "uXhXTXQqBFaTFSq41Qqe",
       "t": "죽여버렸다!",
       "a": "나츠야마 요츠기",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 29124,
       "d": 192,
       "u": "https://chzzk.naver.com/video/14575080?currentTime=29124",
@@ -71084,7 +71094,7 @@
       "song_id": "IKbmeFedhFlYmKRKyU7R",
       "t": "심해소녀",
       "a": "유우유",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 30265,
       "d": 230,
       "u": "https://chzzk.naver.com/video/14575080?currentTime=30264",
@@ -71324,7 +71334,7 @@
       "song_id": "iQlgMtXo8RjrD44g8xPg",
       "t": "괴수의 꽃노래",
       "a": "Vaundy",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "s": 36243,
       "d": 220,
       "u": "https://chzzk.naver.com/video/14575080?currentTime=36243",
@@ -72753,7 +72763,7 @@
       "song_id": "zMS6IEEtt0fEcMXDLuHb",
       "t": "해피 신디사이저",
       "a": "EasyPop",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 16607,
       "d": 229,
       "u": "https://chzzk.naver.com/video/14489268?currentTime=16607",
@@ -72769,7 +72779,7 @@
       "song_id": "GRuUgLgI30c9b5BqxA5T",
       "t": "글루카곤",
       "a": "EZFG",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 16968,
       "d": 202,
       "u": "https://chzzk.naver.com/video/14489268?currentTime=16967",
@@ -72961,7 +72971,7 @@
       "song_id": "7joJM9PZl2ewskcE92Gh",
       "t": "악의 하인",
       "a": "mothy",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 21514,
       "d": 251,
       "u": "https://chzzk.naver.com/video/14489268?currentTime=21514",
@@ -73348,7 +73358,7 @@
       "song_id": "zMS6IEEtt0fEcMXDLuHb",
       "t": "해피 신디사이저",
       "a": "EasyPop",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 7202,
       "d": 227,
       "u": "https://youtu.be/ZFMg5irJJU8?t=7202",
@@ -73444,7 +73454,7 @@
       "song_id": "mMq9hGayAozy7JOdyihu",
       "t": "처단하겠다AAAAA아!",
       "a": "WONDERFUL★OPPORTUNITY!",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 9664,
       "d": 196,
       "u": "https://youtu.be/ZFMg5irJJU8?t=9663",
@@ -73572,7 +73582,7 @@
       "song_id": "jD4lMfibJ7ZxUnnm60l3",
       "t": "숙성 로리신 레퀴엠",
       "a": "IOSYS",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "s": 12594,
       "d": 276,
       "u": "https://youtu.be/ZFMg5irJJU8?t=12593",
@@ -74614,7 +74624,7 @@
       "song_id": "jPB5rJjTOPRQWtKidMPp",
       "t": "열이상",
       "a": "이요와",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "s": 11291,
       "d": 239,
       "u": "https://youtu.be/UBCB2e0Aik4?t=11290",
@@ -75014,7 +75024,7 @@
       "song_id": "fDkAm7vHZe59eiAzGE1E",
       "t": "사무라이 하트",
       "a": "SPYAIR",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "s": 24150,
       "d": 224,
       "u": "https://youtu.be/UBCB2e0Aik4?t=24149",
@@ -75142,7 +75152,7 @@
       "song_id": "jD4lMfibJ7ZxUnnm60l3",
       "t": "숙성 로리신 레퀴엠",
       "a": "IOSYS",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "s": 27062,
       "d": 276,
       "u": "https://youtu.be/UBCB2e0Aik4?t=27061",
@@ -77899,7 +77909,7 @@
     "song_num": 18,
     "title": "열이상",
     "artist": "이요와",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "jPB5rJjTOPRQWtKidMPp",
     "performance_type": "vocal",
     "improvised": false,
@@ -78774,7 +78784,7 @@
     "song_num": 43,
     "title": "사무라이 하트",
     "artist": "SPYAIR",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "song_id": "fDkAm7vHZe59eiAzGE1E",
     "performance_type": "vocal",
     "improvised": false,
@@ -79054,7 +79064,7 @@
     "song_num": 50,
     "title": "숙성 로리신 레퀴엠",
     "artist": "IOSYS",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "song_id": "jD4lMfibJ7ZxUnnm60l3",
     "performance_type": "vocal",
     "improvised": false,
@@ -80699,7 +80709,7 @@
     "song_num": 17,
     "title": "해피 신디사이저",
     "artist": "EasyPop",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "zMS6IEEtt0fEcMXDLuHb",
     "performance_type": "vocal",
     "improvised": false,
@@ -80909,7 +80919,7 @@
     "song_num": 23,
     "title": "처단하겠다AAAAA아!",
     "artist": "WONDERFUL★OPPORTUNITY!",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "mMq9hGayAozy7JOdyihu",
     "performance_type": "vocal",
     "improvised": false,
@@ -81189,7 +81199,7 @@
     "song_num": 31,
     "title": "숙성 로리신 레퀴엠",
     "artist": "IOSYS",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "song_id": "jD4lMfibJ7ZxUnnm60l3",
     "performance_type": "vocal",
     "improvised": false,
@@ -82589,7 +82599,7 @@
     "song_num": 24,
     "title": "해피 신디사이저",
     "artist": "EasyPop",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "zMS6IEEtt0fEcMXDLuHb",
     "performance_type": "vocal",
     "improvised": false,
@@ -82624,7 +82634,7 @@
     "song_num": 25,
     "title": "글루카곤",
     "artist": "EZFG",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "GRuUgLgI30c9b5BqxA5T",
     "performance_type": "vocal",
     "improvised": false,
@@ -83044,7 +83054,7 @@
     "song_num": 37,
     "title": "악의 하인",
     "artist": "mothy",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "7joJM9PZl2ewskcE92Gh",
     "performance_type": "vocal",
     "improvised": false,
@@ -86159,7 +86169,7 @@
     "song_num": 22,
     "title": "악의 하인",
     "artist": "mothy",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "7joJM9PZl2ewskcE92Gh",
     "performance_type": "vocal",
     "improvised": false,
@@ -86684,7 +86694,7 @@
     "song_num": 37,
     "title": "Ark",
     "artist": "Sound Horizon",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "song_id": "0Kuwie6ZpvLDisLoRA0b",
     "performance_type": "vocal",
     "improvised": false,
@@ -87664,7 +87674,7 @@
     "song_num": 65,
     "title": "뇌내혁명걸",
     "artist": "MARETU",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "d8PbVHRB8Xk0fYppKXtR",
     "performance_type": "vocal",
     "improvised": false,
@@ -87839,7 +87849,7 @@
     "song_num": 70,
     "title": "괴수의 꽃노래",
     "artist": "Vaundy",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "song_id": "iQlgMtXo8RjrD44g8xPg",
     "performance_type": "vocal",
     "improvised": false,
@@ -88154,7 +88164,7 @@
     "song_num": 79,
     "title": "죽여버렸다!",
     "artist": "나츠야마 요츠기",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "uXhXTXQqBFaTFSq41Qqe",
     "performance_type": "vocal",
     "improvised": false,
@@ -88259,7 +88269,7 @@
     "song_num": 82,
     "title": "심해소녀",
     "artist": "유우유",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "IKbmeFedhFlYmKRKyU7R",
     "performance_type": "vocal",
     "improvised": false,
@@ -88784,7 +88794,7 @@
     "song_num": 97,
     "title": "괴수의 꽃노래",
     "artist": "Vaundy",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "song_id": "iQlgMtXo8RjrD44g8xPg",
     "performance_type": "vocal",
     "improvised": false,
@@ -89449,7 +89459,7 @@
     "song_num": 17,
     "title": "잊혀지지 못할 언어 (영어)",
     "artist": "미래고대악단",
-    "genre": "OTHERS/기타",
+    "genre": "ENGLISH/영어",
     "song_id": "Gi1LuFy97nniVMnNcVei",
     "performance_type": "vocal",
     "improvised": false,
@@ -90989,7 +90999,7 @@
     "song_num": 18,
     "title": "잊혀지지 못할 언어 (영어)",
     "artist": "미래고대악단",
-    "genre": "OTHERS/기타",
+    "genre": "ENGLISH/영어",
     "song_id": "Gi1LuFy97nniVMnNcVei",
     "performance_type": "vocal",
     "improvised": false,
@@ -91059,7 +91069,7 @@
     "song_num": 20,
     "title": "빙그레^^ 조사대의 테마",
     "artist": "WONDERFUL★OPPORTUNITY!",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "3VgGiGezY5oFxCI8jWkQ",
     "performance_type": "vocal",
     "improvised": false,
@@ -91339,7 +91349,7 @@
     "song_num": 28,
     "title": "손을(테오)",
     "artist": "Omoi",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "mwOeNvkhV4wNNEWrdn4r",
     "performance_type": "vocal",
     "improvised": false,
@@ -91374,7 +91384,7 @@
     "song_num": 29,
     "title": "빛과 어둠의 동화",
     "artist": "Sound Horizon",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "song_id": "nYMz5w7YPocRP0BPFAB6",
     "performance_type": "vocal",
     "improvised": false,
@@ -91794,7 +91804,7 @@
     "song_num": 8,
     "title": "뇌내혁명걸",
     "artist": "MARETU",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "d8PbVHRB8Xk0fYppKXtR",
     "performance_type": "vocal",
     "improvised": false,
@@ -93194,7 +93204,7 @@
     "song_num": 2,
     "title": "물거품 자장가",
     "artist": "FAKE TYPE",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "song_id": "s6oqpuMtNND72kDo3Itw",
     "performance_type": "vocal",
     "improvised": false,
@@ -93474,7 +93484,7 @@
     "song_num": 10,
     "title": "월드 이즈 마인 CPK Remix",
     "artist": "ryo",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "toppyng-cmvu5prbv000r01qkgfey7r6b",
     "performance_type": "vocal",
     "improvised": false,
@@ -93894,7 +93904,7 @@
     "song_num": 22,
     "title": "마슈마로",
     "artist": "DECO*27",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "sFibAauc2s2qNGCf9bZZ",
     "performance_type": "vocal",
     "improvised": false,
@@ -94419,7 +94429,7 @@
     "song_num": 9,
     "title": "익명M",
     "artist": "피노키오",
-    "genre": "OTHERS/기타",
+    "genre": "미분류",
     "song_id": "ITf1auG4ZcZFtxA5uWGd",
     "performance_type": "vocal",
     "improvised": false,
@@ -95084,7 +95094,7 @@
     "song_num": 28,
     "title": "열이상",
     "artist": "이요와",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "jPB5rJjTOPRQWtKidMPp",
     "performance_type": "vocal",
     "improvised": false,
@@ -95189,7 +95199,7 @@
     "song_num": 31,
     "title": "한국을 빛낸 100명의 위인들",
     "artist": "박인호",
-    "genre": "OTHERS/기타",
+    "genre": "KOREAN/한국어",
     "song_id": "1kUzDeF4G10QwLzArCKi",
     "performance_type": "vocal",
     "improvised": false,
@@ -96064,7 +96074,7 @@
     "song_num": 8,
     "title": "해피 신디사이저",
     "artist": "EasyPop",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "zMS6IEEtt0fEcMXDLuHb",
     "performance_type": "vocal",
     "improvised": false,
@@ -96169,7 +96179,7 @@
     "song_num": 11,
     "title": "악의 하인",
     "artist": "mothy",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "7joJM9PZl2ewskcE92Gh",
     "performance_type": "vocal",
     "improvised": false,
@@ -97044,7 +97054,7 @@
     "song_num": 12,
     "title": "This Is the Moment",
     "artist": "Jekyll & Hyde (musical)",
-    "genre": "",
+    "genre": "미분류",
     "song_id": null,
     "performance_type": "vocal",
     "improvised": false,
@@ -97079,7 +97089,7 @@
     "song_num": 13,
     "title": "Tot Musica",
     "artist": "사와노 히로유키",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "song_id": "ztwP9xiRALgmfXCUAyoF",
     "performance_type": "vocal",
     "improvised": false,
@@ -97184,7 +97194,7 @@
     "song_num": 3,
     "title": "잊혀지지 못할 언어 (영어)",
     "artist": "미래고대악단",
-    "genre": "OTHERS/기타",
+    "genre": "ENGLISH/영어",
     "song_id": "Gi1LuFy97nniVMnNcVei",
     "performance_type": "vocal",
     "improvised": false,
@@ -98304,7 +98314,7 @@
     "song_num": 1,
     "title": "상어 가족",
     "artist": "핑크퐁",
-    "genre": "",
+    "genre": "미분류",
     "song_id": null,
     "performance_type": "vocal",
     "improvised": false,
@@ -99074,7 +99084,7 @@
     "song_num": 8,
     "title": "해피 신디사이저",
     "artist": "EasyPop",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "zMS6IEEtt0fEcMXDLuHb",
     "performance_type": "vocal",
     "improvised": false,
@@ -99214,7 +99224,7 @@
     "song_num": 2,
     "title": "괴수의 꽃노래",
     "artist": "Vaundy",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "song_id": "iQlgMtXo8RjrD44g8xPg",
     "performance_type": "vocal",
     "improvised": false,
@@ -99389,7 +99399,7 @@
     "song_num": 7,
     "title": "surges",
     "artist": "Orangestar",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "toppyng-cmvnhzltm000f01ouagnwue4d",
     "performance_type": "vocal",
     "improvised": false,
@@ -99529,7 +99539,7 @@
     "song_num": 11,
     "title": "데빗 비트",
     "artist": "아보카도6",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "MU0bfmy3lTZnxPcc0pMR",
     "performance_type": "vocal",
     "improvised": false,
@@ -99599,7 +99609,7 @@
     "song_num": 13,
     "title": "잊혀지지 못할 언어 (영어)",
     "artist": "미래고대악단",
-    "genre": "OTHERS/기타",
+    "genre": "ENGLISH/영어",
     "song_id": "Gi1LuFy97nniVMnNcVei",
     "performance_type": "vocal",
     "improvised": false,
@@ -99949,7 +99959,7 @@
     "song_num": 23,
     "title": "악의 하인",
     "artist": "mothy",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "7joJM9PZl2ewskcE92Gh",
     "performance_type": "vocal",
     "improvised": false,
@@ -100474,7 +100484,7 @@
     "song_num": 1,
     "title": "Avid",
     "artist": "SawanoHiroyuki[nZk]:mizuki",
-    "genre": "",
+    "genre": "J-POP/애니",
     "song_id": null,
     "performance_type": "vocal",
     "improvised": false,
@@ -100614,7 +100624,7 @@
     "song_num": 5,
     "title": "좋니",
     "artist": "윤종신",
-    "genre": "",
+    "genre": "미분류",
     "song_id": null,
     "performance_type": "vocal",
     "improvised": false,
@@ -100999,7 +101009,7 @@
     "song_num": 16,
     "title": "Waving Through a Window",
     "artist": "Ben Platt",
-    "genre": "",
+    "genre": "ENGLISH/영어",
     "song_id": null,
     "performance_type": "vocal",
     "improvised": false,
@@ -101174,7 +101184,7 @@
     "song_num": 21,
     "title": "순환하는 세계의 레퀴엠 2장",
     "artist": "히토시즈쿠x야마",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "x3xMA7Fnctrh2L36bTrI",
     "performance_type": "vocal",
     "improvised": false,
@@ -101209,7 +101219,7 @@
     "song_num": 22,
     "title": "악의 하인",
     "artist": "mothy",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "7joJM9PZl2ewskcE92Gh",
     "performance_type": "vocal",
     "improvised": false,
@@ -102854,7 +102864,7 @@
     "song_num": 47,
     "title": "마슈마로",
     "artist": "DECO*27",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "sFibAauc2s2qNGCf9bZZ",
     "performance_type": "vocal",
     "improvised": false,
@@ -102959,7 +102969,7 @@
     "song_num": 50,
     "title": "물거품 자장가",
     "artist": "FAKE TYPE",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "song_id": "s6oqpuMtNND72kDo3Itw",
     "performance_type": "vocal",
     "improvised": false,
@@ -103764,7 +103774,7 @@
     "song_num": 16,
     "title": "해피 신디사이저",
     "artist": "EasyPop",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "zMS6IEEtt0fEcMXDLuHb",
     "performance_type": "vocal",
     "improvised": false,
@@ -104149,7 +104159,7 @@
     "song_num": 26,
     "title": "한국을 빛낸 100명의 위인들",
     "artist": "박인호",
-    "genre": "OTHERS/기타",
+    "genre": "KOREAN/한국어",
     "song_id": "1kUzDeF4G10QwLzArCKi",
     "performance_type": "vocal",
     "improvised": false,
@@ -104184,7 +104194,7 @@
     "song_num": 27,
     "title": "한국을 빛낸 100명의 위인들",
     "artist": "박인호",
-    "genre": "OTHERS/기타",
+    "genre": "KOREAN/한국어",
     "song_id": "1kUzDeF4G10QwLzArCKi",
     "performance_type": "vocal",
     "improvised": false,
@@ -105199,7 +105209,7 @@
     "song_num": null,
     "title": "빛과 어둠의 동화",
     "artist": "Sound Horizon",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "song_id": "nYMz5w7YPocRP0BPFAB6",
     "performance_type": "vocal",
     "improvised": false,
@@ -105444,7 +105454,7 @@
     "song_num": null,
     "title": "Tot Musica",
     "artist": "사와노 히로유키",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "song_id": "ztwP9xiRALgmfXCUAyoF",
     "performance_type": "vocal",
     "improvised": false,
@@ -105549,7 +105559,7 @@
     "song_num": null,
     "title": "데빗 비트",
     "artist": "아보카도6",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "MU0bfmy3lTZnxPcc0pMR",
     "performance_type": "vocal",
     "improvised": false,
@@ -105864,7 +105874,7 @@
     "song_num": null,
     "title": "퇴폐적 인생찬가",
     "artist": "Ro2noki",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "dgwtsGBOxE2slfMdhPdA",
     "performance_type": "vocal",
     "improvised": false,
@@ -106634,7 +106644,7 @@
     "song_num": null,
     "title": "surges",
     "artist": "Orangestar",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "toppyng-cmvnhzltm000f01ouagnwue4d",
     "performance_type": "vocal",
     "improvised": false,
@@ -106914,7 +106924,7 @@
     "song_num": null,
     "title": "숲의 작은 레스토랑",
     "artist": "모리야마 나오타로",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "song_id": "Pv8r9hnERY2HqJebxBe0",
     "performance_type": "vocal",
     "improvised": false,
@@ -106984,7 +106994,7 @@
     "song_num": null,
     "title": "최종귀축 여동생 플랑도르 S",
     "artist": "COOL&CREATE",
-    "genre": "OTHERS/기타",
+    "genre": "ENGLISH/영어",
     "song_id": "qdT4puzjXklqxDKGiWu6",
     "performance_type": "vocal",
     "improvised": false,
@@ -107789,7 +107799,7 @@
     "song_num": null,
     "title": "열이상",
     "artist": "이요와",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "jPB5rJjTOPRQWtKidMPp",
     "performance_type": "vocal",
     "improvised": false,
@@ -107929,7 +107939,7 @@
     "song_num": null,
     "title": "사무라이 하트",
     "artist": "SPYAIR",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "song_id": "fDkAm7vHZe59eiAzGE1E",
     "performance_type": "vocal",
     "improvised": false,
@@ -108314,7 +108324,7 @@
     "song_num": null,
     "title": "초저녁의 노래",
     "artist": "Sound Horizon",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "song_id": "QlMYHFeI14Rfs5h0ly9e",
     "performance_type": "vocal",
     "improvised": false,
@@ -108384,7 +108394,7 @@
     "song_num": null,
     "title": "데빗 비트",
     "artist": "아보카도6",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "MU0bfmy3lTZnxPcc0pMR",
     "performance_type": "vocal",
     "improvised": false,
@@ -108629,7 +108639,7 @@
     "song_num": null,
     "title": "손을(테오)",
     "artist": "Omoi",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "mwOeNvkhV4wNNEWrdn4r",
     "performance_type": "vocal",
     "improvised": false,
@@ -108839,7 +108849,7 @@
     "song_num": null,
     "title": "뇌내혁명걸",
     "artist": "MARETU",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "d8PbVHRB8Xk0fYppKXtR",
     "performance_type": "vocal",
     "improvised": false,
@@ -109784,7 +109794,7 @@
     "song_num": 1,
     "title": "익명 M (유메카.ver)",
     "artist": "피노키오",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "toppyng-cmwl7uvwi000107qcxvp9vamd",
     "performance_type": "vocal",
     "improvised": false,
@@ -109924,7 +109934,7 @@
     "song_num": 5,
     "title": "스칼렛 경찰의 게토 패트롤 24 24시",
     "artist": "IOSYS",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "song_id": "toppyng-cmup2wk1s01nw3jpfzkcahmss",
     "performance_type": "vocal",
     "improvised": false,
@@ -109994,7 +110004,7 @@
     "song_num": 7,
     "title": "해피 신디사이저",
     "artist": "EasyPop",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "zMS6IEEtt0fEcMXDLuHb",
     "performance_type": "vocal",
     "improvised": false,
@@ -110274,7 +110284,7 @@
     "song_num": 15,
     "title": "숙성 로리신 레퀴엠",
     "artist": "IOSYS",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "song_id": "jD4lMfibJ7ZxUnnm60l3",
     "performance_type": "vocal",
     "improvised": false,
@@ -110554,7 +110564,7 @@
     "song_num": 23,
     "title": "잊혀지지 못할 언어 (영어)",
     "artist": "미래고대악단",
-    "genre": "OTHERS/기타",
+    "genre": "ENGLISH/영어",
     "song_id": "Gi1LuFy97nniVMnNcVei",
     "performance_type": "vocal",
     "improvised": false,
@@ -110729,7 +110739,7 @@
     "song_num": 28,
     "title": "처단하겠다AAAAA아!",
     "artist": "WONDERFUL★OPPORTUNITY!",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "mMq9hGayAozy7JOdyihu",
     "performance_type": "vocal",
     "improvised": false,
@@ -110834,7 +110844,7 @@
     "song_num": 32,
     "title": "빙그레^^ 조사대의 테마",
     "artist": "WONDERFUL★OPPORTUNITY!",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "3VgGiGezY5oFxCI8jWkQ",
     "performance_type": "vocal",
     "improvised": false,
@@ -110939,7 +110949,7 @@
     "song_num": 36,
     "title": "퇴폐적 인생찬가",
     "artist": "Ro2noki",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "dgwtsGBOxE2slfMdhPdA",
     "performance_type": "vocal",
     "improvised": false,
@@ -110974,7 +110984,7 @@
     "song_num": 37,
     "title": "죽여버렸다!",
     "artist": "나츠야마 요츠기",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "uXhXTXQqBFaTFSq41Qqe",
     "performance_type": "vocal",
     "improvised": false,
@@ -111324,7 +111334,7 @@
     "song_num": 47,
     "title": "한국을 빛낸 100명의 위인들",
     "artist": "박인호",
-    "genre": "OTHERS/기타",
+    "genre": "KOREAN/한국어",
     "song_id": "1kUzDeF4G10QwLzArCKi",
     "performance_type": "vocal",
     "improvised": false,
@@ -111744,7 +111754,7 @@
     "song_num": 61,
     "title": "자그마한 나",
     "artist": "마사라다",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "Fr7Qt7VpA6LCcdGoiq1H",
     "performance_type": "vocal",
     "improvised": false,
@@ -112164,7 +112174,7 @@
     "song_num": null,
     "title": "악의 하인 (피아노.ver)",
     "artist": "mothy",
-    "genre": "",
+    "genre": "VOCALOID",
     "song_id": null,
     "performance_type": "vocal",
     "improvised": false,
@@ -113004,7 +113014,7 @@
     "song_num": 13,
     "title": "최종귀축 여동생 플랑도르 S",
     "artist": "COOL&CREATE",
-    "genre": "OTHERS/기타",
+    "genre": "ENGLISH/영어",
     "song_id": "qdT4puzjXklqxDKGiWu6",
     "performance_type": "vocal",
     "improvised": false,
@@ -113424,7 +113434,7 @@
     "song_num": 25,
     "title": "잊혀지지 못할 언어 (영어)",
     "artist": "미래고대악단",
-    "genre": "OTHERS/기타",
+    "genre": "ENGLISH/영어",
     "song_id": "Gi1LuFy97nniVMnNcVei",
     "performance_type": "vocal",
     "improvised": false,
@@ -113494,7 +113504,7 @@
     "song_num": 27,
     "title": "숲의 작은 레스토랑",
     "artist": "모리야마 나오타로",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "song_id": "Pv8r9hnERY2HqJebxBe0",
     "performance_type": "vocal",
     "improvised": false,
@@ -114089,7 +114099,7 @@
     "song_num": 44,
     "title": "한국을 빛낸 100명의 위인들",
     "artist": "박인호",
-    "genre": "OTHERS/기타",
+    "genre": "KOREAN/한국어",
     "song_id": "1kUzDeF4G10QwLzArCKi",
     "performance_type": "vocal",
     "improvised": false,
@@ -114999,7 +115009,7 @@
     "song_num": null,
     "title": "Rockabye",
     "artist": "Anne Marie",
-    "genre": "ENGLISH/영어 / 고쳐라",
+    "genre": "ENGLISH/영어",
     "song_id": "NGPNye9fJdf0eRlJNJZA",
     "performance_type": "vocal",
     "improvised": false,
@@ -116084,7 +116094,7 @@
     "song_num": null,
     "title": "Queen of Mean",
     "artist": "Descendants",
-    "genre": "ENGLISH/영어 / 고쳐라",
+    "genre": "ENGLISH/영어",
     "song_id": "TPzvpBt2P6EgmcIVzh55",
     "performance_type": "vocal",
     "improvised": false,
@@ -116714,7 +116724,7 @@
     "song_num": null,
     "title": "surges",
     "artist": "Orangestar",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "toppyng-cmvnhzltm000f01ouagnwue4d",
     "performance_type": "vocal",
     "improvised": false,
@@ -116784,7 +116794,7 @@
     "song_num": null,
     "title": "Ark",
     "artist": "Sound Horizon",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "song_id": "0Kuwie6ZpvLDisLoRA0b",
     "performance_type": "vocal",
     "improvised": false,
@@ -116959,7 +116969,7 @@
     "song_num": null,
     "title": "월드 이즈 마인 CPK Remix",
     "artist": "ryo",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "toppyng-cmvu5prbv000r01qkgfey7r6b",
     "performance_type": "vocal",
     "improvised": false,
@@ -117099,7 +117109,7 @@
     "song_num": null,
     "title": "잊혀지지 못할 언어 (영어)",
     "artist": "미래고대악단",
-    "genre": "OTHERS/기타",
+    "genre": "ENGLISH/영어",
     "song_id": "Gi1LuFy97nniVMnNcVei",
     "performance_type": "vocal",
     "improvised": false,
@@ -118394,7 +118404,7 @@
     "song_num": null,
     "title": "에일리언 에일리언(보사노바)",
     "artist": "자지P",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "toppyng-cmvty615g000701qk75jnzz52",
     "performance_type": "vocal",
     "improvised": false,
@@ -118604,7 +118614,7 @@
     "song_num": null,
     "title": "뇌내혁명걸",
     "artist": "MARETU",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "d8PbVHRB8Xk0fYppKXtR",
     "performance_type": "vocal",
     "improvised": false,
@@ -120144,7 +120154,7 @@
     "song_num": 14,
     "title": "심해소녀",
     "artist": "유우유",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "song_id": "IKbmeFedhFlYmKRKyU7R",
     "performance_type": "vocal",
     "improvised": false,
@@ -125743,7 +125753,7 @@
     "id": "0Kuwie6ZpvLDisLoRA0b",
     "t": "Ark",
     "a": "Sound Horizon",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [
      "낙원으로의 전주곡",
      "엘리시온"
@@ -125778,7 +125788,7 @@
     "id": "0VFZR76OOMXMNAikHad9",
     "t": "순환하는 세계의 레퀴엠 1장",
     "a": "히토시즈쿠x야마",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "카가미네 렌"
     ],
@@ -126052,7 +126062,7 @@
     "id": "1kUzDeF4G10QwLzArCKi",
     "t": "한국을 빛낸 100명의 위인들",
     "a": "박인호",
-    "g": "OTHERS/기타",
+    "g": "KOREAN/한국어",
     "k": [],
     "n": 4,
     "added_at": "2026-08-12",
@@ -126398,7 +126408,7 @@
     "id": "3VgGiGezY5oFxCI8jWkQ",
     "t": "빙그레^^ 조사대의 테마",
     "a": "WONDERFUL★OPPORTUNITY!",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "카가미네 린",
      "카가미네 렌"
@@ -126457,7 +126467,7 @@
     "id": "3lkHyLMJew0gRKttkne5",
     "t": "Where Is The Justice(reprise)",
     "a": "데스노트 (뮤지컬)",
-    "g": "OTHERS/기타",
+    "g": "미분류",
     "k": [],
     "n": 0,
     "added_at": "2026-08-12",
@@ -126764,7 +126774,7 @@
     "id": "5RPMy97JUhXLzry5SIf2",
     "t": "스칼렛 경찰의 게토 패트롤 24시",
     "a": "IOSYS",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [
      "동방 프로젝트"
     ],
@@ -127030,7 +127040,7 @@
     "id": "74lG1Q0zHQDpZE0PKsfg",
     "t": "악식녀 콘치타",
     "a": "mothy",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "에빌리오스",
      "MEIKO",
@@ -127128,7 +127138,7 @@
     "id": "7joJM9PZl2ewskcE92Gh",
     "t": "악의 하인",
     "a": "mothy",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "에빌리오스",
      "카가미네 린",
@@ -127310,7 +127320,7 @@
     "id": "8vjPXJsbJnbqHJgn6j9e",
     "t": "계략 버스트",
     "a": "히토시즈쿠x야마",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "카가미네 린",
      "카가미네 렌"
@@ -127632,7 +127642,7 @@
     "id": "ACWNK5CDBH97XduhV5sC",
     "t": "수수께끼 내기",
     "a": "히나타 하루하나",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "카가미네 렌"
     ],
@@ -128379,7 +128389,7 @@
     "id": "Dovdl3ScCRlhNLECWoKy",
     "t": "최고의 우정",
     "a": "햐다인",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [
      "일상"
     ],
@@ -128629,7 +128639,7 @@
     "id": "Fr7Qt7VpA6LCcdGoiq1H",
     "t": "자그마한 나",
     "a": "마사라다",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "카사네 테토"
     ],
@@ -128722,7 +128732,7 @@
     "id": "GRuUgLgI30c9b5BqxA5T",
     "t": "글루카곤",
     "a": "EZFG",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "메구리네 루카"
     ],
@@ -128746,7 +128756,7 @@
     "id": "Gi1LuFy97nniVMnNcVei",
     "t": "잊혀지지 못할 언어 (영어)",
     "a": "미래고대악단",
-    "g": "OTHERS/기타",
+    "g": "ENGLISH/영어",
     "k": [],
     "n": 7,
     "added_at": "2026-08-12",
@@ -129055,7 +129065,7 @@
     "id": "IKbmeFedhFlYmKRKyU7R",
     "t": "심해소녀",
     "a": "유우유",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "하츠네 미쿠"
     ],
@@ -129089,7 +129099,7 @@
     "id": "ITf1auG4ZcZFtxA5uWGd",
     "t": "익명M",
     "a": "피노키오",
-    "g": "OTHERS/기타",
+    "g": "미분류",
     "k": [
      "하츠네 미쿠",
      "아루파"
@@ -129912,7 +129922,7 @@
     "id": "MU0bfmy3lTZnxPcc0pMR",
     "t": "데빗 비트",
     "a": "아보카도6",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "카로카도"
     ],
@@ -130078,7 +130088,7 @@
     "id": "NGPNye9fJdf0eRlJNJZA",
     "t": "Rockabye",
     "a": "Anne Marie",
-    "g": "OTHERS/기타",
+    "g": "ENGLISH/영어",
     "k": [],
     "n": 2,
     "added_at": "2026-08-12",
@@ -130227,7 +130237,7 @@
     "id": "O6pEA9gSvEzLjsKEzb3G",
     "t": "고스트 룰",
     "a": "DECO*27",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "하츠네 미쿠"
     ],
@@ -130480,7 +130490,7 @@
     "id": "Pv8r9hnERY2HqJebxBe0",
     "t": "숲의 작은 레스토랑",
     "a": "모리야마 나오타로",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [],
     "n": 2,
     "added_at": "2026-08-12",
@@ -130645,7 +130655,7 @@
     "id": "QlMYHFeI14Rfs5h0ly9e",
     "t": "초저녁의 노래",
     "a": "Sound Horizon",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [
      "메르헨"
     ],
@@ -131137,7 +131147,7 @@
     "id": "TPzvpBt2P6EgmcIVzh55",
     "t": "Queen of Mean",
     "a": "Descendants",
-    "g": "OTHERS/기타",
+    "g": "ENGLISH/영어",
     "k": [],
     "n": 1,
     "added_at": "2026-08-12",
@@ -131503,7 +131513,7 @@
     "id": "VubDBUGqXV21YxEluiv5",
     "t": "망가진 인형의 행진",
     "a": "소녀이론관측소",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [
      "동방 프로젝트"
     ],
@@ -132156,7 +132166,7 @@
     "id": "ZCZSjnCqYZLQNcoPEJZO",
     "t": "죽음과 탄식과 바람의 수도 -일리온-",
     "a": "Sound Horizon",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [
      "미라"
     ],
@@ -132344,7 +132354,7 @@
     "id": "Zo97z4WY6TjcXRgYCmgq",
     "t": "여기는 영원히 행복해지는 방법",
     "a": "우타타",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "하츠네 미쿠"
     ],
@@ -132910,7 +132920,7 @@
     "id": "d8PbVHRB8Xk0fYppKXtR",
     "t": "뇌내혁명걸",
     "a": "MARETU",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "하츠네 미쿠"
     ],
@@ -133067,7 +133077,7 @@
     "id": "dgwtsGBOxE2slfMdhPdA",
     "t": "퇴폐적 인생찬가",
     "a": "Ro2noki",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "카사네 테토"
     ],
@@ -133367,7 +133377,7 @@
     "id": "fDkAm7vHZe59eiAzGE1E",
     "t": "사무라이 하트",
     "a": "SPYAIR",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [
      "은혼"
     ],
@@ -133448,7 +133458,7 @@
     "id": "fcp5Hx8rr9ZHboiKYjxc",
     "t": "무슨 말을 해도 들어주든 아카네쨩",
     "a": "GYARI",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "코토노하 아카네",
      "코토노하 아오이",
@@ -133998,7 +134008,7 @@
     "id": "iPTx55MXzz4JZ8lAy47F",
     "t": "노예시장 -듀로이-",
     "a": "Sound Horizon",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [
      "미라"
     ],
@@ -134020,7 +134030,7 @@
     "id": "iQlgMtXo8RjrD44g8xPg",
     "t": "괴수의 꽃노래",
     "a": "Vaundy",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [],
     "n": 3,
     "added_at": "2026-08-12",
@@ -134149,7 +134159,7 @@
     "id": "j4l0DulOpePbP4D0JYP1",
     "t": "있지 윌리엄 (어레인지)",
     "a": "Omoi",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "하츠네 미쿠"
     ],
@@ -134193,7 +134203,7 @@
     "id": "jD4lMfibJ7ZxUnnm60l3",
     "t": "숙성 로리신 레퀴엠",
     "a": "IOSYS",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [
      "시구레 우이"
     ],
@@ -134205,7 +134215,7 @@
     "id": "jPB5rJjTOPRQWtKidMPp",
     "t": "열이상",
     "a": "이요와",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "아다치 레이"
     ],
@@ -134449,7 +134459,7 @@
     "id": "kL7AGhSwiZnSZFFLeEfe",
     "t": "RPG",
     "a": "마후마후",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [
      "마후마후",
      "소라루",
@@ -134717,7 +134727,7 @@
     "id": "leqcZ36DSzO738GdJX4r",
     "t": "망가진 인형의 행진 (어레인지)",
     "a": "초코팬",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [
      "동방 프로젝트"
     ],
@@ -134938,7 +134948,7 @@
     "id": "mMq9hGayAozy7JOdyihu",
     "t": "처단하겠다AAAAA아!",
     "a": "WONDERFUL★OPPORTUNITY!",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "카가미네 린",
      "카가미네 렌"
@@ -135089,7 +135099,7 @@
     "id": "mwOeNvkhV4wNNEWrdn4r",
     "t": "손을(테오)",
     "a": "Omoi",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "하츠네 미쿠"
     ],
@@ -135180,7 +135190,7 @@
     "id": "nYMz5w7YPocRP0BPFAB6",
     "t": "빛과 어둠의 동화",
     "a": "Sound Horizon",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [
      "이드에 도달하는 숲에 도달하는 이드",
      "할로윈"
@@ -135680,7 +135690,7 @@
     "id": "qdT4puzjXklqxDKGiWu6",
     "t": "최종귀축 여동생 플랑도르 S",
     "a": "COOL&CREATE",
-    "g": "OTHERS/기타",
+    "g": "ENGLISH/영어",
     "k": [
      "동방 프로젝트"
     ],
@@ -135808,7 +135818,7 @@
     "id": "s6oqpuMtNND72kDo3Itw",
     "t": "물거품 자장가",
     "a": "FAKE TYPE",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [
      "Ado",
      "원피스"
@@ -135833,7 +135843,7 @@
     "id": "sFibAauc2s2qNGCf9bZZ",
     "t": "마슈마로",
     "a": "DECO*27",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "하츠네 미쿠"
     ],
@@ -135907,7 +135917,7 @@
     "id": "sbEwvLHYDSJdHBRdGPSe",
     "t": "수수께끼 내기 2018 edition",
     "a": "히나타 하루하나",
-    "g": "OTHERS/기타",
+    "g": "미분류",
     "k": [
      "카가미네 린"
     ],
@@ -136056,7 +136066,7 @@
     "id": "toppyng-cmup2wine01b23jpfn4ctj8b1",
     "t": "Where Is The Justice(reprise)",
     "a": "데스노트 (뮤지컬) (일본어)",
-    "g": "OTHERS/기타",
+    "g": "미분류",
     "k": [],
     "n": 0,
     "added_at": "2026-10-25",
@@ -136126,7 +136136,7 @@
     "id": "toppyng-cmup2wk1s01nw3jpfzkcahmss",
     "t": "스칼렛 경찰의 게토 패트롤 24 24시",
     "a": "IOSYS",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [],
     "n": 1,
     "added_at": "2026-10-25",
@@ -136256,7 +136266,7 @@
     "id": "toppyng-cmvnhzltm000f01ouagnwue4d",
     "t": "surges",
     "a": "Orangestar",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [],
     "n": 3,
     "added_at": "2026-10-25",
@@ -136306,7 +136316,7 @@
     "id": "toppyng-cmvty615g000701qk75jnzz52",
     "t": "에일리언 에일리언(보사노바)",
     "a": "자지P",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [],
     "n": 1,
     "added_at": "2026-10-29",
@@ -136356,7 +136366,7 @@
     "id": "toppyng-cmvu5prbv000r01qkgfey7r6b",
     "t": "월드 이즈 마인 CPK Remix",
     "a": "ryo",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [],
     "n": 2,
     "added_at": "2026-10-29",
@@ -136536,7 +136546,7 @@
     "id": "toppyng-cmwl7uvwi000107qcxvp9vamd",
     "t": "익명 M (유메카.ver)",
     "a": "피노키오",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [],
     "n": 1,
     "added_at": "2026-11-18",
@@ -136650,6 +136660,16 @@
     "k": [],
     "n": 0,
     "added_at": "2026-12-28",
+    "new": true
+   },
+   {
+    "id": "toppyng-cmybkdywx000908pj6c6jzazh",
+    "t": "지금은 없는 영애 록산느",
+    "a": "하츠키 유라",
+    "g": "미분류",
+    "k": [],
+    "n": 0,
+    "added_at": "2026-12-31",
     "new": true
    },
    {
@@ -136817,7 +136837,7 @@
     "id": "uXhXTXQqBFaTFSq41Qqe",
     "t": "죽여버렸다!",
     "a": "나츠야마 요츠기",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "하츠네 미쿠"
     ],
@@ -136890,7 +136910,7 @@
     "id": "uvXZksqq0zuwp5TH56Dn",
     "t": "당신은 그 안에",
     "a": "드리머",
-    "g": "OTHERS/기타",
+    "g": "KOREAN/한국어",
     "k": [],
     "n": 1,
     "added_at": "2026-08-12",
@@ -137190,7 +137210,7 @@
     "id": "x3xMA7Fnctrh2L36bTrI",
     "t": "순환하는 세계의 레퀴엠 2장",
     "a": "히토시즈쿠x야마",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "카가미네 린",
      "카가미네 렌"
@@ -137203,7 +137223,7 @@
     "id": "xGKkcQNePmyuyUHbq86Q",
     "t": "순환하는 세계의 레퀴엠 3장",
     "a": "히토시즈쿠x야마",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "카가미네 린",
      "카가미네 렌"
@@ -137666,7 +137686,7 @@
     "id": "zMS6IEEtt0fEcMXDLuHb",
     "t": "해피 신디사이저",
     "a": "EasyPop",
-    "g": "OTHERS/기타",
+    "g": "VOCALOID",
     "k": [
      "메구리네 루카",
      "GUMI"
@@ -137827,7 +137847,7 @@
     "id": "ztwP9xiRALgmfXCUAyoF",
     "t": "Tot Musica",
     "a": "사와노 히로유키",
-    "g": "OTHERS/기타",
+    "g": "J-POP/애니",
     "k": [
      "Ado",
      "원피스"
@@ -137844,12 +137864,12 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "4ac0a6241b8c430e",
+   "source_revision": "66426d36dd7bbf4b",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-30T13:35:09.145194+00:00",
+   "generated_at": "2026-12-31T12:54:03.533400+00:00",
    "performances": 1340,
-   "songs": 1046,
+   "songs": 1047,
    "articles": 21,
    "articles_enabled": true,
    "thumbnails": 1340
@@ -137864,8 +137884,8 @@
    "performances": 1334,
    "performances_excluded": 6,
    "unique_songs": 624,
-   "catalog_songs": 1029,
-   "coverage": 0.6064,
+   "catalog_songs": 1030,
+   "coverage": 0.6058,
    "sing_hours": 80.7,
    "avg_song_seconds": 217.9,
    "unknown_titles": 6,
@@ -137885,62 +137905,62 @@
    {
     "genre": "VOCALOID",
     "color": "#00ffa3",
-    "catalog_count": 507,
-    "catalog_share": 0.4927,
-    "performed_count": 536,
-    "performed_share": 0.4018,
-    "unique_songs": 275,
-    "coverage": 0.5424
+    "catalog_count": 535,
+    "catalog_share": 0.5194,
+    "performed_count": 584,
+    "performed_share": 0.4358,
+    "unique_songs": 296,
+    "coverage": 0.5495
    },
    {
     "genre": "J-POP/애니",
     "color": "#4dd8ff",
-    "catalog_count": 292,
-    "catalog_share": 0.2838,
-    "performed_count": 492,
-    "performed_share": 0.3688,
-    "unique_songs": 202,
-    "coverage": 0.6918
+    "catalog_count": 309,
+    "catalog_share": 0.3,
+    "performed_count": 519,
+    "performed_share": 0.3873,
+    "unique_songs": 217,
+    "coverage": 0.6861
    },
    {
     "genre": "ENGLISH/영어",
     "color": "#c08cff",
-    "catalog_count": 146,
-    "catalog_share": 0.1419,
-    "performed_count": 159,
-    "performed_share": 0.1192,
-    "unique_songs": 77,
-    "coverage": 0.5274
-   },
-   {
-    "genre": "OTHERS/기타",
-    "color": "#94a3b8",
-    "catalog_count": 62,
-    "catalog_share": 0.0603,
-    "performed_count": 93,
-    "performed_share": 0.0697,
-    "unique_songs": 40,
-    "coverage": 0.6452
+    "catalog_count": 150,
+    "catalog_share": 0.1456,
+    "performed_count": 177,
+    "performed_share": 0.1321,
+    "unique_songs": 87,
+    "coverage": 0.54
    },
    {
     "genre": "KOREAN/한국어",
     "color": "#ffcc4d",
-    "catalog_count": 22,
-    "catalog_share": 0.0214,
-    "performed_count": 43,
-    "performed_share": 0.0322,
-    "unique_songs": 19,
-    "coverage": 0.8636
+    "catalog_count": 24,
+    "catalog_share": 0.0233,
+    "performed_count": 50,
+    "performed_share": 0.0373,
+    "unique_songs": 22,
+    "coverage": 0.875
+   },
+   {
+    "genre": "OTHERS/기타",
+    "color": "#94a3b8",
+    "catalog_count": 7,
+    "catalog_share": 0.0068,
+    "performed_count": 6,
+    "performed_share": 0.0045,
+    "unique_songs": 4,
+    "coverage": 0.5714
    },
    {
     "genre": "미분류",
     "color": "#94a3b8",
-    "catalog_count": 0,
-    "catalog_share": 0.0,
-    "performed_count": 11,
-    "performed_share": 0.0082,
-    "unique_songs": 11,
-    "coverage": 0
+    "catalog_count": 5,
+    "catalog_share": 0.0049,
+    "performed_count": 4,
+    "performed_share": 0.003,
+    "unique_songs": 4,
+    "coverage": 0.2
    }
   ],
   "songs": [
@@ -139724,7 +139744,7 @@
     "song_id": "Gi1LuFy97nniVMnNcVei",
     "title": "잊혀지지 못할 언어 (영어)",
     "artist": "미래고대악단",
-    "genre": "OTHERS/기타",
+    "genre": "ENGLISH/영어",
     "tags": [],
     "count": 7,
     "first_date": "2026-08-09",
@@ -140483,7 +140503,7 @@
     "song_id": "7joJM9PZl2ewskcE92Gh",
     "title": "악의 하인",
     "artist": "mothy",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "에빌리오스",
      "카가미네 린",
@@ -140897,7 +140917,7 @@
     "song_id": "zMS6IEEtt0fEcMXDLuHb",
     "title": "해피 신디사이저",
     "artist": "EasyPop",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "메구리네 루카",
      "GUMI"
@@ -141380,7 +141400,7 @@
     "song_id": "iQlgMtXo8RjrD44g8xPg",
     "title": "괴수의 꽃노래",
     "artist": "Vaundy",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "tags": [],
     "count": 5,
     "first_date": "2026-08-04",
@@ -142034,7 +142054,7 @@
     "song_id": "1kUzDeF4G10QwLzArCKi",
     "title": "한국을 빛낸 100명의 위인들",
     "artist": "박인호",
-    "genre": "OTHERS/기타",
+    "genre": "KOREAN/한국어",
     "tags": [],
     "count": 5,
     "first_date": "2026-08-30",
@@ -142795,7 +142815,7 @@
     "song_id": "d8PbVHRB8Xk0fYppKXtR",
     "title": "뇌내혁명걸",
     "artist": "MARETU",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "하츠네 미쿠"
     ],
@@ -144620,7 +144640,7 @@
     "song_id": "toppyng-cmvnhzltm000f01ouagnwue4d",
     "title": "surges",
     "artist": "Orangestar",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [],
     "count": 3,
     "first_date": "2026-10-11",
@@ -144866,7 +144886,7 @@
     "song_id": "MU0bfmy3lTZnxPcc0pMR",
     "title": "데빗 비트",
     "artist": "아보카도6",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "카로카도"
     ],
@@ -145612,7 +145632,7 @@
     "song_id": "jD4lMfibJ7ZxUnnm60l3",
     "title": "숙성 로리신 레퀴엠",
     "artist": "IOSYS",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "tags": [
      "시구레 우이"
     ],
@@ -145903,7 +145923,7 @@
     "song_id": "jPB5rJjTOPRQWtKidMPp",
     "title": "열이상",
     "artist": "이요와",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "아다치 레이"
     ],
@@ -146910,7 +146930,7 @@
     "song_id": "0Kuwie6ZpvLDisLoRA0b",
     "title": "Ark",
     "artist": "Sound Horizon",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "tags": [
      "낙원으로의 전주곡",
      "엘리시온"
@@ -147816,7 +147836,7 @@
     "song_id": "NGPNye9fJdf0eRlJNJZA",
     "title": "Rockabye",
     "artist": "Anne Marie",
-    "genre": "OTHERS/기타",
+    "genre": "ENGLISH/영어",
     "tags": [],
     "count": 2,
     "first_date": "2026-08-18",
@@ -148004,7 +148024,7 @@
     "song_id": "ztwP9xiRALgmfXCUAyoF",
     "title": "Tot Musica",
     "artist": "사와노 히로유키",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "tags": [
      "Ado",
      "원피스"
@@ -149075,7 +149095,7 @@
     "song_id": "sFibAauc2s2qNGCf9bZZ",
     "title": "마슈마로",
     "artist": "DECO*27",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "하츠네 미쿠"
     ],
@@ -149273,7 +149293,7 @@
     "song_id": "s6oqpuMtNND72kDo3Itw",
     "title": "물거품 자장가",
     "artist": "FAKE TYPE",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "tags": [
      "Ado",
      "원피스"
@@ -149567,7 +149587,7 @@
     "song_id": "3VgGiGezY5oFxCI8jWkQ",
     "title": "빙그레^^ 조사대의 테마",
     "artist": "WONDERFUL★OPPORTUNITY!",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "카가미네 린",
      "카가미네 렌"
@@ -149601,7 +149621,7 @@
     "song_id": "nYMz5w7YPocRP0BPFAB6",
     "title": "빛과 어둠의 동화",
     "artist": "Sound Horizon",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "tags": [
      "이드에 도달하는 숲에 도달하는 이드",
      "할로윈"
@@ -149635,7 +149655,7 @@
     "song_id": "fDkAm7vHZe59eiAzGE1E",
     "title": "사무라이 하트",
     "artist": "SPYAIR",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "tags": [
      "은혼"
     ],
@@ -149828,7 +149848,7 @@
     "song_id": "mwOeNvkhV4wNNEWrdn4r",
     "title": "손을(테오)",
     "artist": "Omoi",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "하츠네 미쿠"
     ],
@@ -149861,7 +149881,7 @@
     "song_id": "Pv8r9hnERY2HqJebxBe0",
     "title": "숲의 작은 레스토랑",
     "artist": "모리야마 나오타로",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "tags": [],
     "count": 2,
     "first_date": "2026-11-01",
@@ -150026,7 +150046,7 @@
     "song_id": "IKbmeFedhFlYmKRKyU7R",
     "title": "심해소녀",
     "artist": "유우유",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "하츠네 미쿠"
     ],
@@ -150488,7 +150508,7 @@
     "song_id": "toppyng-cmvu5prbv000r01qkgfey7r6b",
     "title": "월드 이즈 마인 CPK Remix",
     "artist": "ryo",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [],
     "count": 2,
     "first_date": "2026-08-21",
@@ -150718,7 +150738,7 @@
     "song_id": "uXhXTXQqBFaTFSq41Qqe",
     "title": "죽여버렸다!",
     "artist": "나츠야마 요츠기",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "하츠네 미쿠"
     ],
@@ -150784,7 +150804,7 @@
     "song_id": "mMq9hGayAozy7JOdyihu",
     "title": "처단하겠다AAAAA아!",
     "artist": "WONDERFUL★OPPORTUNITY!",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "카가미네 린",
      "카가미네 렌"
@@ -150885,7 +150905,7 @@
     "song_id": "qdT4puzjXklqxDKGiWu6",
     "title": "최종귀축 여동생 플랑도르 S",
     "artist": "COOL&CREATE",
-    "genre": "OTHERS/기타",
+    "genre": "ENGLISH/영어",
     "tags": [
      "동방 프로젝트"
     ],
@@ -151085,7 +151105,7 @@
     "song_id": "dgwtsGBOxE2slfMdhPdA",
     "title": "퇴폐적 인생찬가",
     "artist": "Ro2noki",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "카사네 테토"
     ],
@@ -152251,7 +152271,7 @@
     "song_id": "special:god_knows_haruhi",
     "title": "God knows...",
     "artist": "스즈미야 하루히 (CV. 히라노 아야)",
-    "genre": "",
+    "genre": "J-POP/애니",
     "tags": [],
     "count": 1,
     "first_date": "2026-09-05",
@@ -152551,7 +152571,7 @@
     "song_id": "special:let_it_snow_dean_martin",
     "title": "Let It Snow! Let It Snow! Let It Snow!",
     "artist": "Dean Martin",
-    "genre": "",
+    "genre": "ENGLISH/영어",
     "tags": [],
     "count": 1,
     "first_date": "2026-12-25",
@@ -152833,7 +152853,7 @@
     "song_id": "special:Popular",
     "title": "Popular",
     "artist": "Wicked OST (Ariana Grande)",
-    "genre": "",
+    "genre": "ENGLISH/영어",
     "tags": [],
     "count": 1,
     "first_date": "2026-07-28",
@@ -152928,7 +152948,7 @@
     "song_id": "TPzvpBt2P6EgmcIVzh55",
     "title": "Queen of Mean",
     "artist": "Descendants",
-    "genre": "OTHERS/기타",
+    "genre": "ENGLISH/영어",
     "tags": [],
     "count": 1,
     "first_date": "2026-12-01",
@@ -152950,7 +152970,7 @@
     "song_id": "special:redred_cortis",
     "title": "REDRED",
     "artist": "CORTIS",
-    "genre": "",
+    "genre": "KOREAN/한국어",
     "tags": [],
     "count": 1,
     "first_date": "2026-09-05",
@@ -153040,7 +153060,7 @@
     "song_id": "special:sos_fuyuko",
     "title": "SOS",
     "artist": "마유즈미 후유코 (CV. 유키무라 에리)",
-    "genre": "",
+    "genre": "J-POP/애니",
     "tags": [],
     "count": 1,
     "first_date": "2026-09-05",
@@ -153294,7 +153314,7 @@
     "song_id": "special:phantom_of_the_opera",
     "title": "The Phantom of the Opera",
     "artist": "Andrew Lloyd Webber",
-    "genre": "",
+    "genre": "ENGLISH/영어",
     "tags": [],
     "count": 1,
     "first_date": "2026-07-04",
@@ -153436,7 +153456,7 @@
     "song_id": "special:we_wish_you_a_merry_christmas",
     "title": "We Wish You a Merry Christmas",
     "artist": "영국 전승 캐럴",
-    "genre": "",
+    "genre": "ENGLISH/영어",
     "tags": [],
     "count": 1,
     "first_date": "2026-12-25",
@@ -153891,7 +153911,7 @@
     "song_id": "GRuUgLgI30c9b5BqxA5T",
     "title": "글루카곤",
     "artist": "EZFG",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "메구리네 루카"
     ],
@@ -154447,7 +154467,7 @@
     "song_id": "uvXZksqq0zuwp5TH56Dn",
     "title": "당신은 그 안에",
     "artist": "드리머",
-    "genre": "OTHERS/기타",
+    "genre": "KOREAN/한국어",
     "tags": [],
     "count": 1,
     "first_date": "2026-11-29",
@@ -155888,7 +155908,7 @@
     "song_id": "special:sign_is_b_new_arrange",
     "title": "사인은 B",
     "artist": "B小町",
-    "genre": "",
+    "genre": "J-POP/애니",
     "tags": [],
     "count": 1,
     "first_date": "2026-09-07",
@@ -156168,7 +156188,7 @@
     "song_id": "x3xMA7Fnctrh2L36bTrI",
     "title": "순환하는 세계의 레퀴엠 2장",
     "artist": "히토시즈쿠x야마",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "카가미네 린",
      "카가미네 렌"
@@ -156237,7 +156257,7 @@
     "song_id": "toppyng-cmup2wk1s01nw3jpfzkcahmss",
     "title": "스칼렛 경찰의 게토 패트롤 24 24시",
     "artist": "IOSYS",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "tags": [],
     "count": 1,
     "first_date": "2026-11-22",
@@ -156548,7 +156568,7 @@
     "song_id": "special:servant_of_evil_piano_english_joydreamer",
     "title": "악의 하인 (피아노 영어 버전)",
     "artist": "mothy / English lyrics: JoyDreamer",
-    "genre": "",
+    "genre": "ENGLISH/영어",
     "tags": [],
     "count": 1,
     "first_date": "2026-08-14",
@@ -156787,7 +156807,7 @@
     "song_id": "toppyng-cmvty615g000701qk75jnzz52",
     "title": "에일리언 에일리언(보사노바)",
     "artist": "자지P",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [],
     "count": 1,
     "first_date": "2026-12-02",
@@ -156929,7 +156949,7 @@
     "song_id": "special:summer_festival_child_eureka",
     "title": "여름 축제 (잼민레카 ver.)",
     "artist": "Whiteberry",
-    "genre": "",
+    "genre": "J-POP/애니",
     "tags": [],
     "count": 1,
     "first_date": "2026-08-18",
@@ -157141,7 +157161,7 @@
     "song_id": "special:우타이테님_종합_테스트",
     "title": "우타이테님 종합 테스트",
     "artist": "키무라와이P",
-    "genre": "",
+    "genre": "VOCALOID",
     "tags": [],
     "count": 1,
     "first_date": "2026-07-20",
@@ -157233,7 +157253,7 @@
     "song_id": "toppyng-cmwl7uvwi000107qcxvp9vamd",
     "title": "익명 M (유메카.ver)",
     "artist": "피노키오",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [],
     "count": 1,
     "first_date": "2026-11-22",
@@ -157255,7 +157275,7 @@
     "song_id": "ITf1auG4ZcZFtxA5uWGd",
     "title": "익명M",
     "artist": "피노키오",
-    "genre": "OTHERS/기타",
+    "genre": "미분류",
     "tags": [
      "하츠네 미쿠",
      "아루파"
@@ -157453,7 +157473,7 @@
     "song_id": "Fr7Qt7VpA6LCcdGoiq1H",
     "title": "자그마한 나",
     "artist": "마사라다",
-    "genre": "OTHERS/기타",
+    "genre": "VOCALOID",
     "tags": [
      "카사네 테토"
     ],
@@ -158043,7 +158063,7 @@
     "song_id": "QlMYHFeI14Rfs5h0ly9e",
     "title": "초저녁의 노래",
     "artist": "Sound Horizon",
-    "genre": "OTHERS/기타",
+    "genre": "J-POP/애니",
     "tags": [
      "메르헨"
     ],
@@ -159682,7 +159702,7 @@
       "u": "https://youtu.be/UBCB2e0Aik4?t=11290",
       "x": false,
       "id": "jPB5rJjTOPRQWtKidMPp",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 238
      },
      {
@@ -159932,7 +159952,7 @@
       "u": "https://youtu.be/UBCB2e0Aik4?t=24149",
       "x": false,
       "id": "fDkAm7vHZe59eiAzGE1E",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "d": 223
      },
      {
@@ -160012,7 +160032,7 @@
       "u": "https://youtu.be/UBCB2e0Aik4?t=27061",
       "x": false,
       "id": "jD4lMfibJ7ZxUnnm60l3",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "d": 276
      },
      {
@@ -160512,7 +160532,7 @@
       "u": "https://youtu.be/ZFMg5irJJU8?t=7202",
       "x": false,
       "id": "zMS6IEEtt0fEcMXDLuHb",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 227
      },
      {
@@ -160572,7 +160592,7 @@
       "u": "https://youtu.be/ZFMg5irJJU8?t=9663",
       "x": false,
       "id": "mMq9hGayAozy7JOdyihu",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 196
      },
      {
@@ -160652,7 +160672,7 @@
       "u": "https://youtu.be/ZFMg5irJJU8?t=12593",
       "x": false,
       "id": "jD4lMfibJ7ZxUnnm60l3",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "d": 275
      },
      {
@@ -161067,7 +161087,7 @@
       "u": "https://chzzk.naver.com/video/14489268?currentTime=16607",
       "x": false,
       "id": "zMS6IEEtt0fEcMXDLuHb",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 228
      },
      {
@@ -161077,7 +161097,7 @@
       "u": "https://chzzk.naver.com/video/14489268?currentTime=16967",
       "x": false,
       "id": "GRuUgLgI30c9b5BqxA5T",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 201
      },
      {
@@ -161197,7 +161217,7 @@
       "u": "https://chzzk.naver.com/video/14489268?currentTime=21514",
       "x": false,
       "id": "7joJM9PZl2ewskcE92Gh",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 250
      },
      {
@@ -162117,7 +162137,7 @@
       "u": "https://chzzk.naver.com/video/14575080?currentTime=8894",
       "x": false,
       "id": "7joJM9PZl2ewskcE92Gh",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 237
      },
      {
@@ -162267,7 +162287,7 @@
       "u": "https://chzzk.naver.com/video/14575080?currentTime=14969",
       "x": false,
       "id": "0Kuwie6ZpvLDisLoRA0b",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "d": 308
      },
      {
@@ -162547,7 +162567,7 @@
       "u": "https://chzzk.naver.com/video/14575080?currentTime=24624",
       "x": false,
       "id": "d8PbVHRB8Xk0fYppKXtR",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 212
      },
      {
@@ -162597,7 +162617,7 @@
       "u": "https://chzzk.naver.com/video/14575080?currentTime=26390",
       "x": false,
       "id": "iQlgMtXo8RjrD44g8xPg",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "d": 247
      },
      {
@@ -162687,7 +162707,7 @@
       "u": "https://chzzk.naver.com/video/14575080?currentTime=29124",
       "x": false,
       "id": "uXhXTXQqBFaTFSq41Qqe",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 192
      },
      {
@@ -162717,7 +162737,7 @@
       "u": "https://chzzk.naver.com/video/14575080?currentTime=30264",
       "x": false,
       "id": "IKbmeFedhFlYmKRKyU7R",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 229
      },
      {
@@ -162867,7 +162887,7 @@
       "u": "https://chzzk.naver.com/video/14575080?currentTime=36243",
       "x": false,
       "id": "iQlgMtXo8RjrD44g8xPg",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "d": 219
      },
      {
@@ -163072,7 +163092,7 @@
       "u": "https://chzzk.naver.com/video/14617716?currentTime=8885",
       "x": false,
       "id": "Gi1LuFy97nniVMnNcVei",
-      "g": "OTHERS/기타",
+      "g": "ENGLISH/영어",
       "d": 421
      },
      {
@@ -163527,7 +163547,7 @@
       "u": "https://youtu.be/bUH3GDvbGWY?t=13196",
       "x": false,
       "id": "Gi1LuFy97nniVMnNcVei",
-      "g": "OTHERS/기타",
+      "g": "ENGLISH/영어",
       "d": 246
      },
      {
@@ -163547,7 +163567,7 @@
       "u": "https://youtu.be/bUH3GDvbGWY?t=14237",
       "x": false,
       "id": "3VgGiGezY5oFxCI8jWkQ",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 203
      },
      {
@@ -163627,7 +163647,7 @@
       "u": "https://youtu.be/bUH3GDvbGWY?t=17861",
       "x": false,
       "id": "mwOeNvkhV4wNNEWrdn4r",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 202
      },
      {
@@ -163637,7 +163657,7 @@
       "u": "https://youtu.be/bUH3GDvbGWY?t=18810",
       "x": false,
       "id": "nYMz5w7YPocRP0BPFAB6",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "d": 84
      },
      {
@@ -163772,7 +163792,7 @@
       "u": "https://youtu.be/OKegqxeOarE?t=7647",
       "x": false,
       "id": "d8PbVHRB8Xk0fYppKXtR",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 212
      },
      {
@@ -164202,7 +164222,7 @@
       "u": "https://youtu.be/trHphc3aY2g?t=4971",
       "x": false,
       "id": "s6oqpuMtNND72kDo3Itw",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "d": 205
      },
      {
@@ -164282,7 +164302,7 @@
       "u": "https://youtu.be/trHphc3aY2g?t=8024",
       "x": false,
       "id": "toppyng-cmvu5prbv000r01qkgfey7r6b",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 223
      },
      {
@@ -164402,7 +164422,7 @@
       "u": "https://youtu.be/trHphc3aY2g?t=13964",
       "x": false,
       "id": "sFibAauc2s2qNGCf9bZZ",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 162
      },
      {
@@ -164567,7 +164587,7 @@
       "u": "https://youtu.be/uOxdIC2jryM?t=8616",
       "x": false,
       "id": "ITf1auG4ZcZFtxA5uWGd",
-      "g": "OTHERS/기타",
+      "g": "미분류",
       "d": 155
      },
      {
@@ -164757,7 +164777,7 @@
       "u": "https://youtu.be/uOxdIC2jryM?t=20092",
       "x": false,
       "id": "jPB5rJjTOPRQWtKidMPp",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 238
      },
      {
@@ -164787,7 +164807,7 @@
       "u": "https://youtu.be/uOxdIC2jryM?t=21120",
       "x": false,
       "id": "1kUzDeF4G10QwLzArCKi",
-      "g": "OTHERS/기타",
+      "g": "KOREAN/한국어",
       "d": 276
      },
      {
@@ -165067,7 +165087,7 @@
       "u": "https://youtu.be/dD6Q0TTXg8s?t=11584",
       "x": false,
       "id": "zMS6IEEtt0fEcMXDLuHb",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 225
      },
      {
@@ -165097,7 +165117,7 @@
       "u": "https://youtu.be/dD6Q0TTXg8s?t=13443",
       "x": false,
       "id": "7joJM9PZl2ewskcE92Gh",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 317
      },
      {
@@ -165362,7 +165382,7 @@
       "u": "https://youtu.be/GVM_pfr3cQ0?t=20137",
       "x": true,
       "id": "",
-      "g": "OTHERS/기타",
+      "g": "미분류",
       "d": 182
      },
      {
@@ -165372,7 +165392,7 @@
       "u": "https://youtu.be/GVM_pfr3cQ0?t=20707",
       "x": false,
       "id": "ztwP9xiRALgmfXCUAyoF",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "d": 189
      }
     ],
@@ -165417,7 +165437,7 @@
       "u": "https://youtu.be/IYC2d0VZnRU?t=14395",
       "x": false,
       "id": "Gi1LuFy97nniVMnNcVei",
-      "g": "OTHERS/기타",
+      "g": "ENGLISH/영어",
       "d": 256
      },
      {
@@ -165767,7 +165787,7 @@
       "u": "https://youtu.be/hikZgbndIp8?t=19261",
       "x": true,
       "id": "",
-      "g": "OTHERS/기타",
+      "g": "미분류",
       "d": 80
      },
      {
@@ -166107,7 +166127,7 @@
       "u": "https://chzzk.naver.com/video/15509266?currentTime=46775",
       "x": false,
       "id": "zMS6IEEtt0fEcMXDLuHb",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 230
      }
     ],
@@ -166192,7 +166212,7 @@
       "u": "https://youtu.be/vZ6ClYOvhJs?t=11355",
       "x": false,
       "id": "iQlgMtXo8RjrD44g8xPg",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "d": 228
      },
      {
@@ -166242,7 +166262,7 @@
       "u": "https://youtu.be/vZ6ClYOvhJs?t=13261",
       "x": false,
       "id": "toppyng-cmvnhzltm000f01ouagnwue4d",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 140
      },
      {
@@ -166282,7 +166302,7 @@
       "u": "https://youtu.be/vZ6ClYOvhJs?t=14757",
       "x": false,
       "id": "MU0bfmy3lTZnxPcc0pMR",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 183
      },
      {
@@ -166302,7 +166322,7 @@
       "u": "https://youtu.be/vZ6ClYOvhJs?t=15646",
       "x": false,
       "id": "Gi1LuFy97nniVMnNcVei",
-      "g": "OTHERS/기타",
+      "g": "ENGLISH/영어",
       "d": 237
      },
      {
@@ -166402,7 +166422,7 @@
       "u": "https://youtu.be/vZ6ClYOvhJs?t=20024",
       "x": false,
       "id": "7joJM9PZl2ewskcE92Gh",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 288
      },
      {
@@ -166567,7 +166587,7 @@
       "u": "https://youtu.be/FdfKDsJQFYg?t=6182",
       "x": true,
       "id": "",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "d": 272
      },
      {
@@ -166607,7 +166627,7 @@
       "u": "https://youtu.be/FdfKDsJQFYg?t=8622",
       "x": true,
       "id": "",
-      "g": "OTHERS/기타",
+      "g": "미분류",
       "d": 299
      },
      {
@@ -166717,7 +166737,7 @@
       "u": "https://youtu.be/FdfKDsJQFYg?t=12972",
       "x": true,
       "id": "",
-      "g": "OTHERS/기타",
+      "g": "ENGLISH/영어",
       "d": 270
      },
      {
@@ -166767,7 +166787,7 @@
       "u": "https://youtu.be/FdfKDsJQFYg?t=16117",
       "x": false,
       "id": "x3xMA7Fnctrh2L36bTrI",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 379
      },
      {
@@ -166777,7 +166797,7 @@
       "u": "https://youtu.be/FdfKDsJQFYg?t=16627",
       "x": false,
       "id": "7joJM9PZl2ewskcE92Gh",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 259
      }
     ],
@@ -167262,7 +167282,7 @@
       "u": "https://youtu.be/vB3isf8kHW0?t=25248",
       "x": false,
       "id": "sFibAauc2s2qNGCf9bZZ",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 169
      },
      {
@@ -167292,7 +167312,7 @@
       "u": "https://youtu.be/vB3isf8kHW0?t=26543",
       "x": false,
       "id": "s6oqpuMtNND72kDo3Itw",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "d": 170
      },
      {
@@ -167537,7 +167557,7 @@
       "u": "https://youtu.be/_S6jVb5RSNI?t=7754",
       "x": false,
       "id": "zMS6IEEtt0fEcMXDLuHb",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 285
      },
      {
@@ -167647,7 +167667,7 @@
       "u": "https://youtu.be/_S6jVb5RSNI?t=11881",
       "x": false,
       "id": "1kUzDeF4G10QwLzArCKi",
-      "g": "OTHERS/기타",
+      "g": "KOREAN/한국어",
       "d": 78
      },
      {
@@ -167657,7 +167677,7 @@
       "u": "https://youtu.be/_S6jVb5RSNI?t=12129",
       "x": false,
       "id": "1kUzDeF4G10QwLzArCKi",
-      "g": "OTHERS/기타",
+      "g": "KOREAN/한국어",
       "d": 259
      },
      {
@@ -167962,7 +167982,7 @@
       "u": "https://youtu.be/by5gO3_jhCM?t=12019",
       "x": false,
       "id": "nYMz5w7YPocRP0BPFAB6",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "d": 452
      },
      {
@@ -168032,7 +168052,7 @@
       "u": "https://youtu.be/by5gO3_jhCM?t=14478",
       "x": false,
       "id": "ztwP9xiRALgmfXCUAyoF",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "d": 193
      },
      {
@@ -168062,7 +168082,7 @@
       "u": "https://youtu.be/by5gO3_jhCM?t=19701",
       "x": false,
       "id": "MU0bfmy3lTZnxPcc0pMR",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 142
      },
      {
@@ -168152,7 +168172,7 @@
       "u": "https://youtu.be/by5gO3_jhCM?t=22739",
       "x": false,
       "id": "dgwtsGBOxE2slfMdhPdA",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 210
      },
      {
@@ -168387,7 +168407,7 @@
       "u": "https://youtu.be/HAoetHgsKRQ?t=6208",
       "x": false,
       "id": "toppyng-cmvnhzltm000f01ouagnwue4d",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 119
      },
      {
@@ -168467,7 +168487,7 @@
       "u": "https://youtu.be/HAoetHgsKRQ?t=10202",
       "x": false,
       "id": "Pv8r9hnERY2HqJebxBe0",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "d": 150
      },
      {
@@ -168487,7 +168507,7 @@
       "u": "https://youtu.be/HAoetHgsKRQ?t=11252",
       "x": false,
       "id": "qdT4puzjXklqxDKGiWu6",
-      "g": "OTHERS/기타",
+      "g": "ENGLISH/영어",
       "d": 319
      },
      {
@@ -168717,7 +168737,7 @@
       "u": "https://youtu.be/HAoetHgsKRQ?t=24978",
       "x": false,
       "id": "jPB5rJjTOPRQWtKidMPp",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 240
      },
      {
@@ -168772,7 +168792,7 @@
       "u": "https://youtu.be/YF5ibQlndpE?t=16216",
       "x": false,
       "id": "fDkAm7vHZe59eiAzGE1E",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "d": 188
      },
      {
@@ -168882,7 +168902,7 @@
       "u": "https://youtu.be/YF5ibQlndpE?t=20686",
       "x": false,
       "id": "QlMYHFeI14Rfs5h0ly9e",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "d": 621
      }
     ],
@@ -168917,7 +168937,7 @@
       "u": "https://youtu.be/A6Yfpw3mUpI?t=16763",
       "x": false,
       "id": "MU0bfmy3lTZnxPcc0pMR",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 141
      },
      {
@@ -168987,7 +169007,7 @@
       "u": "https://youtu.be/A6Yfpw3mUpI?t=20694",
       "x": false,
       "id": "mwOeNvkhV4wNNEWrdn4r",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 208
      },
      {
@@ -169047,7 +169067,7 @@
       "u": "https://youtu.be/A6Yfpw3mUpI?t=23950",
       "x": false,
       "id": "d8PbVHRB8Xk0fYppKXtR",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 215
      },
      {
@@ -169347,7 +169367,7 @@
       "u": "https://youtu.be/lFGqJ4we-rI?t=4922",
       "x": false,
       "id": "toppyng-cmwl7uvwi000107qcxvp9vamd",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 156
      },
      {
@@ -169387,7 +169407,7 @@
       "u": "https://youtu.be/lFGqJ4we-rI?t=6540",
       "x": false,
       "id": "toppyng-cmup2wk1s01nw3jpfzkcahmss",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "d": 123
      },
      {
@@ -169407,7 +169427,7 @@
       "u": "https://youtu.be/lFGqJ4we-rI?t=7416",
       "x": false,
       "id": "zMS6IEEtt0fEcMXDLuHb",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 230
      },
      {
@@ -169487,7 +169507,7 @@
       "u": "https://youtu.be/lFGqJ4we-rI?t=10998",
       "x": false,
       "id": "jD4lMfibJ7ZxUnnm60l3",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "d": 267
      },
      {
@@ -169567,7 +169587,7 @@
       "u": "https://youtu.be/lFGqJ4we-rI?t=14764",
       "x": false,
       "id": "Gi1LuFy97nniVMnNcVei",
-      "g": "OTHERS/기타",
+      "g": "ENGLISH/영어",
       "d": 234
      },
      {
@@ -169617,7 +169637,7 @@
       "u": "https://youtu.be/lFGqJ4we-rI?t=17319",
       "x": false,
       "id": "mMq9hGayAozy7JOdyihu",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 198
      },
      {
@@ -169647,7 +169667,7 @@
       "u": "https://youtu.be/lFGqJ4we-rI?t=19118",
       "x": false,
       "id": "3VgGiGezY5oFxCI8jWkQ",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 203
      },
      {
@@ -169677,7 +169697,7 @@
       "u": "https://youtu.be/lFGqJ4we-rI?t=21629",
       "x": false,
       "id": "dgwtsGBOxE2slfMdhPdA",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 210
      },
      {
@@ -169687,7 +169707,7 @@
       "u": "https://youtu.be/lFGqJ4we-rI?t=22281",
       "x": false,
       "id": "uXhXTXQqBFaTFSq41Qqe",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 195
      },
      {
@@ -169787,7 +169807,7 @@
       "u": "https://youtu.be/lFGqJ4we-rI?t=26960",
       "x": false,
       "id": "1kUzDeF4G10QwLzArCKi",
-      "g": "OTHERS/기타",
+      "g": "KOREAN/한국어",
       "d": 251
      },
      {
@@ -169907,7 +169927,7 @@
       "u": "https://youtu.be/lFGqJ4we-rI?t=32747",
       "x": false,
       "id": "Fr7Qt7VpA6LCcdGoiq1H",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 276
      },
      {
@@ -170057,7 +170077,7 @@
       "u": "https://youtu.be/qJJBTtrIFtA?t=10469",
       "x": true,
       "id": "",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 289
      },
      {
@@ -170312,7 +170332,7 @@
       "u": "https://youtu.be/KamyCvZfz_g?t=4796",
       "x": false,
       "id": "qdT4puzjXklqxDKGiWu6",
-      "g": "OTHERS/기타",
+      "g": "ENGLISH/영어",
       "d": 200
      },
      {
@@ -170432,7 +170452,7 @@
       "u": "https://youtu.be/KamyCvZfz_g?t=9472",
       "x": false,
       "id": "Gi1LuFy97nniVMnNcVei",
-      "g": "OTHERS/기타",
+      "g": "ENGLISH/영어",
       "d": 235
      },
      {
@@ -170452,7 +170472,7 @@
       "u": "https://youtu.be/KamyCvZfz_g?t=10213",
       "x": false,
       "id": "Pv8r9hnERY2HqJebxBe0",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "d": 189
      },
      {
@@ -170622,7 +170642,7 @@
       "u": "https://youtu.be/KamyCvZfz_g?t=16355",
       "x": false,
       "id": "1kUzDeF4G10QwLzArCKi",
-      "g": "OTHERS/기타",
+      "g": "KOREAN/한국어",
       "d": 272
      },
      {
@@ -170897,7 +170917,7 @@
       "u": "https://youtu.be/PiN_61Mumyk?t=10132",
       "x": false,
       "id": "NGPNye9fJdf0eRlJNJZA",
-      "g": "ENGLISH/영어 / 고쳐라",
+      "g": "ENGLISH/영어",
       "d": 247
      },
      {
@@ -171207,7 +171227,7 @@
       "u": "https://youtu.be/PiN_61Mumyk?t=22917",
       "x": false,
       "id": "TPzvpBt2P6EgmcIVzh55",
-      "g": "ENGLISH/영어 / 고쳐라",
+      "g": "ENGLISH/영어",
       "d": 182
      },
      {
@@ -171402,7 +171422,7 @@
       "u": "https://youtu.be/-vfM59hu5eU?t=686",
       "x": false,
       "id": "toppyng-cmvnhzltm000f01ouagnwue4d",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 178
      },
      {
@@ -171422,7 +171442,7 @@
       "u": "https://youtu.be/-vfM59hu5eU?t=1392",
       "x": false,
       "id": "0Kuwie6ZpvLDisLoRA0b",
-      "g": "OTHERS/기타",
+      "g": "J-POP/애니",
       "d": 321
      },
      {
@@ -171472,7 +171492,7 @@
       "u": "https://youtu.be/-vfM59hu5eU?t=3685",
       "x": false,
       "id": "toppyng-cmvu5prbv000r01qkgfey7r6b",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 225
      },
      {
@@ -171512,7 +171532,7 @@
       "u": "https://youtu.be/-vfM59hu5eU?t=5405",
       "x": false,
       "id": "Gi1LuFy97nniVMnNcVei",
-      "g": "OTHERS/기타",
+      "g": "ENGLISH/영어",
       "d": 233
      },
      {
@@ -171882,7 +171902,7 @@
       "u": "https://youtu.be/-vfM59hu5eU?t=22469",
       "x": false,
       "id": "toppyng-cmvty615g000701qk75jnzz52",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 207
      },
      {
@@ -171942,7 +171962,7 @@
       "u": "https://youtu.be/-vfM59hu5eU?t=24496",
       "x": false,
       "id": "d8PbVHRB8Xk0fYppKXtR",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 224
      },
      {
@@ -172397,7 +172417,7 @@
       "u": "https://youtu.be/cUwOIozYqO4?t=5665",
       "x": false,
       "id": "IKbmeFedhFlYmKRKyU7R",
-      "g": "OTHERS/기타",
+      "g": "VOCALOID",
       "d": 214
      },
      {
@@ -173252,10 +173272,10 @@
   "meta": {
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "4ac0a6241b8c430e",
+   "source_revision": "66426d36dd7bbf4b",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-30T13:35:09.145194+00:00",
+   "generated_at": "2026-12-31T12:54:03.533400+00:00",
    "sessions": 50,
    "performances": 1340,
    "songs": 1040,
