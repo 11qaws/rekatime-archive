@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2026-12-31T12:57:03.834950+00:00",
- "source_revision": "4e6da0168f65cffa",
+ "generated_at": "2027-01-01T00:15:29.220076+00:00",
+ "source_revision": "039759a41039b576",
  "annotation_revision": "e600bff17d161753",
  "main": {
   "book": [
@@ -3854,7 +3854,7 @@
     "k": [
      "합창(6인)"
     ],
-    "n": 0,
+    "n": 1,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -53543,6 +53543,45 @@
     "first_date": "2026-12-27",
     "last_date": "2026-12-27",
     "duration": 191.8
+   },
+   {
+    "song_id": "KbqAMDY3xzy3WPzFV3XP",
+    "title": "Connecting",
+    "artist": "halyosy",
+    "genre": "VOCALOID",
+    "tags": [
+     "합창(6인)"
+    ],
+    "takes": [
+     {
+      "session_id": "chzzk-16947944",
+      "perf_id": "chzzk:16947944#7612",
+      "song_num": 1,
+      "date": "2026-12-31",
+      "start_time": "02:06:52",
+      "s": 7612,
+      "duration": 298.4,
+      "performance_type": "vocal",
+      "improvised": false,
+      "url": "https://chzzk.naver.com/video/16947944?currentTime=7611",
+      "embed": "https://chzzk.naver.com/video/16947944?currentTime=7611",
+      "embed_kind": "chzzk",
+      "youtube_offset_seconds": 0.0,
+      "youtube_offset_source": "",
+      "youtube_offset_score": null,
+      "youtube_offset_coverage_ratio": null,
+      "youtube_offset_chzzk_anchor": null,
+      "youtube_offset_timebase": "",
+      "youtube_offset_anchor_count": null,
+      "youtube_offset_anchor_spread_seconds": null,
+      "youtube_offset_min_score": null,
+      "thumb": "chzzk-16947944-7612.webp"
+     }
+    ],
+    "session_count": 1,
+    "first_date": "2026-12-31",
+    "last_date": "2026-12-31",
+    "duration": 298.4
    }
   ],
   "gaps": [
@@ -53556,23 +53595,55 @@
    }
   ],
   "meta": {
-   "sessions": 50,
+   "sessions": 51,
    "date_first": "2026-07-04",
-   "date_last": "2026-12-27",
+   "date_last": "2026-12-31",
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "4e6da0168f65cffa",
+   "source_revision": "039759a41039b576",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-31T12:57:03.834950+00:00",
-   "performances": 1340,
+   "generated_at": "2027-01-01T00:15:29.220076+00:00",
+   "performances": 1341,
    "songs": 1048,
    "articles": 21,
    "articles_enabled": true,
-   "thumbnails": 1340
+   "thumbnails": 1341
   },
   "sessions": [
+   {
+    "session_id": "chzzk-16947944",
+    "video_id": "16947944",
+    "date": "2026-12-31",
+    "platform": "chzzk",
+    "title": "🍋유레카 님님 타료샵샵🍋",
+    "song_count": 1,
+    "url": "https://chzzk.naver.com/video/16947944",
+    "youtube_url": "",
+    "duration": 8550.0,
+    "hls": "",
+    "hls_exp": 0,
+    "gone": false,
+    "blocks": [
+     {
+      "perf_id": "chzzk:16947944#7612",
+      "song_id": "KbqAMDY3xzy3WPzFV3XP",
+      "t": "Connecting",
+      "a": "halyosy",
+      "g": "VOCALOID",
+      "s": 7612,
+      "d": 298,
+      "u": "https://chzzk.naver.com/video/16947944?currentTime=7611",
+      "thumb": "chzzk-16947944-7612.webp",
+      "performance_type": "vocal",
+      "improvised": false,
+      "embed_kind": "chzzk",
+      "youtube_url": "",
+      "youtube_offset_seconds": 0.0
+     }
+    ]
+   },
    {
     "session_id": "chzzk-16882415",
     "video_id": "16882415",
@@ -122782,6 +122853,41 @@
     "is_first": false,
     "gap_days": 25,
     "is_retry": false
+   },
+   {
+    "perf_id": "chzzk:16947944#7612",
+    "session_id": "chzzk-16947944",
+    "song_num": 1,
+    "title": "Connecting",
+    "artist": "halyosy",
+    "genre": "VOCALOID",
+    "song_id": "KbqAMDY3xzy3WPzFV3XP",
+    "performance_type": "vocal",
+    "improvised": false,
+    "date": "2026-12-31",
+    "start_time": "02:06:52",
+    "song_start": 7611.5,
+    "duration": 298.4,
+    "url": "https://chzzk.naver.com/video/16947944?currentTime=7611",
+    "youtube_url": "",
+    "youtube_offset_seconds": 0.0,
+    "youtube_offset_source": "",
+    "youtube_offset_score": null,
+    "youtube_offset_coverage_ratio": null,
+    "youtube_offset_chzzk_anchor": null,
+    "youtube_offset_timebase": "",
+    "youtube_offset_anchor_count": null,
+    "youtube_offset_anchor_spread_seconds": null,
+    "youtube_offset_min_score": null,
+    "seek_reliable": true,
+    "embed": "https://chzzk.naver.com/video/16947944?currentTime=7611",
+    "embed_kind": "chzzk",
+    "thumb": "chzzk-16947944-7612.webp",
+    "session_count": 1,
+    "take_count": 1,
+    "is_first": true,
+    "gap_days": null,
+    "is_retry": false
    }
   ],
   "thumbs": {
@@ -124124,7 +124230,8 @@
    "chzzk-16882415-10084.webp": "thumbs/chzzk-16882415-10084.webp",
    "chzzk-16882415-4644.webp": "thumbs/chzzk-16882415-4644.webp",
    "chzzk-16882415-8152.webp": "thumbs/chzzk-16882415-8152.webp",
-   "chzzk-16882415-12726.webp": "thumbs/chzzk-16882415-12726.webp"
+   "chzzk-16882415-12726.webp": "thumbs/chzzk-16882415-12726.webp",
+   "chzzk-16947944-7612.webp": "thumbs/chzzk-16947944-7612.webp"
   },
   "placeholder": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='180'><rect width='320' height='180' fill='%231D2024'/></svg>",
   "articles": {
@@ -129583,7 +129690,7 @@
     "k": [
      "합창(6인)"
     ],
-    "n": 0,
+    "n": 1,
     "added_at": "2026-08-12",
     "new": false
    },
@@ -137878,36 +137985,36 @@
    }
   ],
   "meta": {
-   "sessions": 50,
+   "sessions": 51,
    "date_first": "2026-07-04",
-   "date_last": "2026-12-27",
+   "date_last": "2026-12-31",
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "4e6da0168f65cffa",
+   "source_revision": "039759a41039b576",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-31T12:57:03.834950+00:00",
-   "performances": 1340,
+   "generated_at": "2027-01-01T00:15:29.220076+00:00",
+   "performances": 1341,
    "songs": 1048,
    "articles": 21,
    "articles_enabled": true,
-   "thumbnails": 1340
+   "thumbnails": 1341
   }
  },
  "stats": {
   "overview": {
-   "sessions": 50,
+   "sessions": 51,
    "date_first": "2026-07-04",
-   "date_last": "2026-12-27",
-   "broadcast_hours": 390.5,
-   "performances": 1334,
+   "date_last": "2026-12-31",
+   "broadcast_hours": 392.9,
+   "performances": 1335,
    "performances_excluded": 6,
-   "unique_songs": 624,
+   "unique_songs": 625,
    "catalog_songs": 1031,
-   "coverage": 0.6052,
-   "sing_hours": 80.7,
-   "avg_song_seconds": 217.9,
+   "coverage": 0.6062,
+   "sing_hours": 80.8,
+   "avg_song_seconds": 218.0,
    "unknown_titles": 6,
    "unmeasured_count": 0
   },
@@ -137927,10 +138034,10 @@
     "color": "#00ffa3",
     "catalog_count": 536,
     "catalog_share": 0.5199,
-    "performed_count": 584,
-    "performed_share": 0.4358,
-    "unique_songs": 296,
-    "coverage": 0.5485
+    "performed_count": 585,
+    "performed_share": 0.4362,
+    "unique_songs": 297,
+    "coverage": 0.5504
    },
    {
     "genre": "J-POP/애니",
@@ -137938,7 +138045,7 @@
     "catalog_count": 310,
     "catalog_share": 0.3007,
     "performed_count": 519,
-    "performed_share": 0.3873,
+    "performed_share": 0.387,
     "unique_songs": 217,
     "coverage": 0.6839
    },
@@ -137948,7 +138055,7 @@
     "catalog_count": 150,
     "catalog_share": 0.1455,
     "performed_count": 177,
-    "performed_share": 0.1321,
+    "performed_share": 0.132,
     "unique_songs": 87,
     "coverage": 0.54
    },
@@ -151893,6 +152000,30 @@
       "start_time": "02:40:30",
       "url": "https://youtu.be/YzJm-mk52WM?t=9627",
       "duration": 172.92,
+      "confidence": "high"
+     }
+    ]
+   },
+   {
+    "song_id": "KbqAMDY3xzy3WPzFV3XP",
+    "title": "Connecting",
+    "artist": "halyosy",
+    "genre": "VOCALOID",
+    "tags": [
+     "합창(6인)"
+    ],
+    "count": 1,
+    "first_date": "2026-12-31",
+    "last_date": "2026-12-31",
+    "avg_duration": 298.4,
+    "performances": [
+     {
+      "perf_id": "chzzk:16947944#7612",
+      "session_id": "chzzk-16947944",
+      "date": "2026-12-31",
+      "start_time": "02:06:52",
+      "url": "https://chzzk.naver.com/video/16947944?currentTime=7611",
+      "duration": 298.4,
       "confidence": "high"
      }
     ]
@@ -173243,6 +173374,31 @@
     ],
     "session_id": "chzzk-16882415",
     "unmeasured_count": 0
+   },
+   {
+    "date": "2026-12-31",
+    "platform": "chzzk",
+    "title": "🍋유레카 님님 타료샵샵🍋",
+    "url": "https://chzzk.naver.com/video/16947944",
+    "song_count": 1,
+    "unmatched": 0,
+    "hours": 2.4,
+    "secs": 8549,
+    "sing_ratio": 0.035,
+    "setlist": [
+     {
+      "t": "Connecting",
+      "a": "halyosy",
+      "s": "02:06:52",
+      "u": "https://chzzk.naver.com/video/16947944?currentTime=7611",
+      "x": false,
+      "id": "KbqAMDY3xzy3WPzFV3XP",
+      "g": "VOCALOID",
+      "d": 298
+     }
+    ],
+    "session_id": "chzzk-16947944",
+    "unmeasured_count": 0
    }
   ],
   "unknowns": [
@@ -173292,16 +173448,16 @@
   "meta": {
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "4e6da0168f65cffa",
+   "source_revision": "039759a41039b576",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2026-12-31T12:57:03.834950+00:00",
-   "sessions": 50,
-   "performances": 1340,
-   "songs": 1040,
+   "generated_at": "2027-01-01T00:15:29.220076+00:00",
+   "sessions": 51,
+   "performances": 1341,
+   "songs": 1042,
    "articles": 21,
    "articles_enabled": true,
-   "thumbnails": 1340
+   "thumbnails": 1341
   }
  }
 }
