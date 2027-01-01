@@ -1,7 +1,7 @@
 {
  "schema_version": 1,
- "generated_at": "2027-01-01T00:15:29.220076+00:00",
- "source_revision": "039759a41039b576",
+ "generated_at": "2027-01-01T04:23:04.295244+00:00",
+ "source_revision": "6152eea9bfc8b3fe",
  "annotation_revision": "e600bff17d161753",
  "main": {
   "book": [
@@ -12264,10 +12264,10 @@
       "duration": 275.3,
       "performance_type": "vocal",
       "improvised": false,
-      "url": "https://youtu.be/KamyCvZfz_g?t=2353",
-      "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=2353",
+      "url": "https://youtu.be/KamyCvZfz_g?t=2352",
+      "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=2352",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.644,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -13318,7 +13318,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=1924",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=1924",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.644,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -14979,7 +14979,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=5059",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=5059",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.5,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -15550,7 +15550,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=14881",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=14881",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.644,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -15938,7 +15938,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=9472",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=9472",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.644,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -16306,7 +16306,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=4223",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=4223",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.5,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -16511,7 +16511,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=11866",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=11866",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.644,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -17150,7 +17150,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=7921",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=7921",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.644,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -22658,7 +22658,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=3095",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=3095",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.644,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -22767,7 +22767,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=9812",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=9812",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.5,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -22876,7 +22876,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=16355",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=16355",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.5,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -23255,7 +23255,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=647",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=647",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.5,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -23584,7 +23584,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=8577",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=8577",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.644,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -23915,7 +23915,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=9020",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=9020",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.644,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -24884,15 +24884,15 @@
       "url": "https://youtu.be/cUwOIozYqO4?t=9110",
       "embed": "https://www.youtube.com/embed/cUwOIozYqO4?start=9110",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 2.457,
+      "youtube_offset_seconds": 2.392,
       "youtube_offset_source": "precise_audio_anchors",
-      "youtube_offset_score": 0.983521,
+      "youtube_offset_score": 0.808389,
       "youtube_offset_coverage_ratio": null,
       "youtube_offset_chzzk_anchor": null,
       "youtube_offset_timebase": "youtube_media_minus_chzzk_player",
-      "youtube_offset_anchor_count": 47,
-      "youtube_offset_anchor_spread_seconds": 2.1e-05,
-      "youtube_offset_min_score": 0.911706,
+      "youtube_offset_anchor_count": 5,
+      "youtube_offset_anchor_spread_seconds": 0.0,
+      "youtube_offset_min_score": 0.722268,
       "thumb": "chzzk-16481863-9113.webp"
      },
      {
@@ -25065,7 +25065,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=4492",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=4492",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.5,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -27747,7 +27747,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=6454",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=6454",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.5,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -27834,7 +27834,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=6056",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=6056",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.5,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -27919,7 +27919,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=6992",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=6992",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.644,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -28006,7 +28006,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=15621",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=15621",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.644,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -28091,7 +28091,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=1241",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=1241",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.644,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -29233,7 +29233,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=10515",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=10515",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.5,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -30441,7 +30441,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=10804",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=10804",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.5,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -36558,7 +36558,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=12957",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=12957",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.5,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -36682,7 +36682,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=4796",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=4796",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.5,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -36745,7 +36745,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=12323",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=12323",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.5,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -37793,7 +37793,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=5687",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=5687",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.5,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -50967,7 +50967,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=937",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=937",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.644,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -51043,7 +51043,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=12653",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=12653",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.5,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -51082,7 +51082,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=13826",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=13826",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.5,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -51123,7 +51123,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=14512",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=14512",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.644,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -51162,7 +51162,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=15321",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=15321",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.644,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -51199,7 +51199,7 @@
       "url": "https://youtu.be/KamyCvZfz_g?t=16754",
       "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=16754",
       "embed_kind": "youtube",
-      "youtube_offset_seconds": 3.5,
+      "youtube_offset_seconds": 3.545,
       "youtube_offset_source": "precise_audio_anchors",
       "youtube_offset_score": 0.975199,
       "youtube_offset_coverage_ratio": null,
@@ -53601,10 +53601,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "039759a41039b576",
+   "source_revision": "6152eea9bfc8b3fe",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2027-01-01T00:15:29.220076+00:00",
+   "generated_at": "2027-01-01T04:23:04.295244+00:00",
    "performances": 1341,
    "songs": 1048,
    "articles": 21,
@@ -55048,7 +55048,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/cUwOIozYqO4?t=9110",
-      "youtube_offset_seconds": 2.457
+      "youtube_offset_seconds": 2.392
      },
      {
       "perf_id": "chzzk:16481863#9476",
@@ -57720,7 +57720,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=647",
-      "youtube_offset_seconds": 3.5
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#939",
@@ -57736,7 +57736,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=937",
-      "youtube_offset_seconds": 3.644
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#1243",
@@ -57752,7 +57752,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=1241",
-      "youtube_offset_seconds": 3.644
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#1562",
@@ -57784,7 +57784,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=1924",
-      "youtube_offset_seconds": 3.644
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#2354",
@@ -57794,13 +57794,13 @@
       "g": "VOCALOID",
       "s": 2354,
       "d": 275,
-      "u": "https://youtu.be/KamyCvZfz_g?t=2353",
+      "u": "https://youtu.be/KamyCvZfz_g?t=2352",
       "thumb": "chzzk-16434633-2354.webp",
       "performance_type": "vocal",
       "improvised": false,
       "embed_kind": "youtube",
-      "youtube_url": "https://youtu.be/KamyCvZfz_g?t=2353",
-      "youtube_offset_seconds": 3.644
+      "youtube_url": "https://youtu.be/KamyCvZfz_g?t=2352",
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#2712",
@@ -57832,7 +57832,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=3095",
-      "youtube_offset_seconds": 3.644
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#3434",
@@ -57880,7 +57880,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=4223",
-      "youtube_offset_seconds": 3.5
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#4494",
@@ -57896,7 +57896,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=4492",
-      "youtube_offset_seconds": 3.5
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#4798",
@@ -57912,7 +57912,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=4796",
-      "youtube_offset_seconds": 3.5
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#5061",
@@ -57928,7 +57928,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=5059",
-      "youtube_offset_seconds": 3.5
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#5321",
@@ -57960,7 +57960,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=5687",
-      "youtube_offset_seconds": 3.5
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#6058",
@@ -57976,7 +57976,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=6056",
-      "youtube_offset_seconds": 3.5
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#6456",
@@ -57992,7 +57992,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=6454",
-      "youtube_offset_seconds": 3.5
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#6994",
@@ -58008,7 +58008,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=6992",
-      "youtube_offset_seconds": 3.644
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#7372",
@@ -58040,7 +58040,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=7921",
-      "youtube_offset_seconds": 3.644
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#8233",
@@ -58072,7 +58072,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=8577",
-      "youtube_offset_seconds": 3.644
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#9022",
@@ -58088,7 +58088,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=9020",
-      "youtube_offset_seconds": 3.644
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#9474",
@@ -58104,7 +58104,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=9472",
-      "youtube_offset_seconds": 3.644
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#9814",
@@ -58120,7 +58120,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=9812",
-      "youtube_offset_seconds": 3.5
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#10214",
@@ -58152,7 +58152,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=10515",
-      "youtube_offset_seconds": 3.5
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#10806",
@@ -58168,7 +58168,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=10804",
-      "youtube_offset_seconds": 3.5
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#10948",
@@ -58216,7 +58216,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=11866",
-      "youtube_offset_seconds": 3.644
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#12325",
@@ -58232,7 +58232,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=12323",
-      "youtube_offset_seconds": 3.5
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#12655",
@@ -58248,7 +58248,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=12653",
-      "youtube_offset_seconds": 3.5
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#12959",
@@ -58264,7 +58264,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=12957",
-      "youtube_offset_seconds": 3.5
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#13520",
@@ -58296,7 +58296,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=13826",
-      "youtube_offset_seconds": 3.5
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#14240",
@@ -58328,7 +58328,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=14512",
-      "youtube_offset_seconds": 3.644
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#14883",
@@ -58344,7 +58344,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=14881",
-      "youtube_offset_seconds": 3.644
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#15323",
@@ -58360,7 +58360,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=15321",
-      "youtube_offset_seconds": 3.644
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#15623",
@@ -58376,7 +58376,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=15621",
-      "youtube_offset_seconds": 3.644
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#15867",
@@ -58408,7 +58408,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=16355",
-      "youtube_offset_seconds": 3.5
+      "youtube_offset_seconds": 3.545
      },
      {
       "perf_id": "chzzk:16434633#16756",
@@ -58424,7 +58424,7 @@
       "improvised": false,
       "embed_kind": "youtube",
       "youtube_url": "https://youtu.be/KamyCvZfz_g?t=16754",
-      "youtube_offset_seconds": 3.5
+      "youtube_offset_seconds": 3.545
      }
     ]
    },
@@ -112685,7 +112685,7 @@
     "duration": 152.8,
     "url": "https://youtu.be/KamyCvZfz_g?t=647",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=647",
-    "youtube_offset_seconds": 3.5,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -112720,7 +112720,7 @@
     "duration": 202.0,
     "url": "https://youtu.be/KamyCvZfz_g?t=937",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=937",
-    "youtube_offset_seconds": 3.644,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -112755,7 +112755,7 @@
     "duration": 198.8,
     "url": "https://youtu.be/KamyCvZfz_g?t=1241",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=1241",
-    "youtube_offset_seconds": 3.644,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -112825,7 +112825,7 @@
     "duration": 313.7,
     "url": "https://youtu.be/KamyCvZfz_g?t=1924",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=1924",
-    "youtube_offset_seconds": 3.644,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -112858,9 +112858,9 @@
     "start_time": "00:39:14",
     "song_start": 2354.4,
     "duration": 275.3,
-    "url": "https://youtu.be/KamyCvZfz_g?t=2353",
-    "youtube_url": "https://youtu.be/KamyCvZfz_g?t=2353",
-    "youtube_offset_seconds": 3.644,
+    "url": "https://youtu.be/KamyCvZfz_g?t=2352",
+    "youtube_url": "https://youtu.be/KamyCvZfz_g?t=2352",
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -112870,7 +112870,7 @@
     "youtube_offset_anchor_spread_seconds": 6.2e-05,
     "youtube_offset_min_score": 0.932793,
     "seek_reliable": true,
-    "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=2353",
+    "embed": "https://www.youtube.com/embed/KamyCvZfz_g?start=2352",
     "embed_kind": "youtube",
     "thumb": "chzzk-16434633-2354.webp",
     "session_count": 21,
@@ -112930,7 +112930,7 @@
     "duration": 240.4,
     "url": "https://youtu.be/KamyCvZfz_g?t=3095",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=3095",
-    "youtube_offset_seconds": 3.644,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -113035,7 +113035,7 @@
     "duration": 94.0,
     "url": "https://youtu.be/KamyCvZfz_g?t=4223",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=4223",
-    "youtube_offset_seconds": 3.5,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -113070,7 +113070,7 @@
     "duration": 179.8,
     "url": "https://youtu.be/KamyCvZfz_g?t=4492",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=4492",
-    "youtube_offset_seconds": 3.5,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -113105,7 +113105,7 @@
     "duration": 200.5,
     "url": "https://youtu.be/KamyCvZfz_g?t=4796",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=4796",
-    "youtube_offset_seconds": 3.5,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -113140,7 +113140,7 @@
     "duration": 108.1,
     "url": "https://youtu.be/KamyCvZfz_g?t=5059",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=5059",
-    "youtube_offset_seconds": 3.5,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -113210,7 +113210,7 @@
     "duration": 246.0,
     "url": "https://youtu.be/KamyCvZfz_g?t=5687",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=5687",
-    "youtube_offset_seconds": 3.5,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -113245,7 +113245,7 @@
     "duration": 294.2,
     "url": "https://youtu.be/KamyCvZfz_g?t=6056",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=6056",
-    "youtube_offset_seconds": 3.5,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -113280,7 +113280,7 @@
     "duration": 301.6,
     "url": "https://youtu.be/KamyCvZfz_g?t=6454",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=6454",
-    "youtube_offset_seconds": 3.5,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -113315,7 +113315,7 @@
     "duration": 250.6,
     "url": "https://youtu.be/KamyCvZfz_g?t=6992",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=6992",
-    "youtube_offset_seconds": 3.644,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -113385,7 +113385,7 @@
     "duration": 216.0,
     "url": "https://youtu.be/KamyCvZfz_g?t=7921",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=7921",
-    "youtube_offset_seconds": 3.644,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -113455,7 +113455,7 @@
     "duration": 269.5,
     "url": "https://youtu.be/KamyCvZfz_g?t=8577",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=8577",
-    "youtube_offset_seconds": 3.644,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -113490,7 +113490,7 @@
     "duration": 256.6,
     "url": "https://youtu.be/KamyCvZfz_g?t=9020",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=9020",
-    "youtube_offset_seconds": 3.644,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -113525,7 +113525,7 @@
     "duration": 235.3,
     "url": "https://youtu.be/KamyCvZfz_g?t=9472",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=9472",
-    "youtube_offset_seconds": 3.644,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -113560,7 +113560,7 @@
     "duration": 244.1,
     "url": "https://youtu.be/KamyCvZfz_g?t=9812",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=9812",
-    "youtube_offset_seconds": 3.5,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -113630,7 +113630,7 @@
     "duration": 154.6,
     "url": "https://youtu.be/KamyCvZfz_g?t=10515",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=10515",
-    "youtube_offset_seconds": 3.5,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -113665,7 +113665,7 @@
     "duration": 25.9,
     "url": "https://youtu.be/KamyCvZfz_g?t=10804",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=10804",
-    "youtube_offset_seconds": 3.5,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -113770,7 +113770,7 @@
     "duration": 243.2,
     "url": "https://youtu.be/KamyCvZfz_g?t=11866",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=11866",
-    "youtube_offset_seconds": 3.644,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -113805,7 +113805,7 @@
     "duration": 217.2,
     "url": "https://youtu.be/KamyCvZfz_g?t=12323",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=12323",
-    "youtube_offset_seconds": 3.5,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -113840,7 +113840,7 @@
     "duration": 190.2,
     "url": "https://youtu.be/KamyCvZfz_g?t=12653",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=12653",
-    "youtube_offset_seconds": 3.5,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -113875,7 +113875,7 @@
     "duration": 252.7,
     "url": "https://youtu.be/KamyCvZfz_g?t=12957",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=12957",
-    "youtube_offset_seconds": 3.5,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -113945,7 +113945,7 @@
     "duration": 180.0,
     "url": "https://youtu.be/KamyCvZfz_g?t=13826",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=13826",
-    "youtube_offset_seconds": 3.5,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -114015,7 +114015,7 @@
     "duration": 180.1,
     "url": "https://youtu.be/KamyCvZfz_g?t=14512",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=14512",
-    "youtube_offset_seconds": 3.644,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -114050,7 +114050,7 @@
     "duration": 217.2,
     "url": "https://youtu.be/KamyCvZfz_g?t=14881",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=14881",
-    "youtube_offset_seconds": 3.644,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -114085,7 +114085,7 @@
     "duration": 137.3,
     "url": "https://youtu.be/KamyCvZfz_g?t=15321",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=15321",
-    "youtube_offset_seconds": 3.644,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -114120,7 +114120,7 @@
     "duration": 144.9,
     "url": "https://youtu.be/KamyCvZfz_g?t=15621",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=15621",
-    "youtube_offset_seconds": 3.644,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -114190,7 +114190,7 @@
     "duration": 272.2,
     "url": "https://youtu.be/KamyCvZfz_g?t=16355",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=16355",
-    "youtube_offset_seconds": 3.5,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -114225,7 +114225,7 @@
     "duration": 41.0,
     "url": "https://youtu.be/KamyCvZfz_g?t=16754",
     "youtube_url": "https://youtu.be/KamyCvZfz_g?t=16754",
-    "youtube_offset_seconds": 3.5,
+    "youtube_offset_seconds": 3.545,
     "youtube_offset_source": "precise_audio_anchors",
     "youtube_offset_score": 0.975199,
     "youtube_offset_coverage_ratio": null,
@@ -120525,15 +120525,15 @@
     "duration": 250.0,
     "url": "https://youtu.be/cUwOIozYqO4?t=9110",
     "youtube_url": "https://youtu.be/cUwOIozYqO4?t=9110",
-    "youtube_offset_seconds": 2.457,
+    "youtube_offset_seconds": 2.392,
     "youtube_offset_source": "precise_audio_anchors",
-    "youtube_offset_score": 0.983521,
+    "youtube_offset_score": 0.808389,
     "youtube_offset_coverage_ratio": null,
     "youtube_offset_chzzk_anchor": null,
     "youtube_offset_timebase": "youtube_media_minus_chzzk_player",
-    "youtube_offset_anchor_count": 47,
-    "youtube_offset_anchor_spread_seconds": 2.1e-05,
-    "youtube_offset_min_score": 0.911706,
+    "youtube_offset_anchor_count": 5,
+    "youtube_offset_anchor_spread_seconds": 0.0,
+    "youtube_offset_min_score": 0.722268,
     "seek_reliable": true,
     "embed": "https://www.youtube.com/embed/cUwOIozYqO4?start=9110",
     "embed_kind": "youtube",
@@ -137991,10 +137991,10 @@
    "stats_url": "stats.html",
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "039759a41039b576",
+   "source_revision": "6152eea9bfc8b3fe",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2027-01-01T00:15:29.220076+00:00",
+   "generated_at": "2027-01-01T04:23:04.295244+00:00",
    "performances": 1341,
    "songs": 1048,
    "articles": 21,
@@ -138262,7 +138262,7 @@
       "session_id": "chzzk-16434633",
       "date": "2026-11-30",
       "start_time": "00:39:14",
-      "url": "https://youtu.be/KamyCvZfz_g?t=2353",
+      "url": "https://youtu.be/KamyCvZfz_g?t=2352",
       "duration": 275.3,
       "confidence": "high"
      },
@@ -170410,7 +170410,7 @@
       "t": "호시아이",
       "a": "레프티 몬스터",
       "s": "00:39:14",
-      "u": "https://youtu.be/KamyCvZfz_g?t=2353",
+      "u": "https://youtu.be/KamyCvZfz_g?t=2352",
       "x": false,
       "id": "bTs5HKTIo4vKfJJseFqs",
       "g": "VOCALOID",
@@ -173448,10 +173448,10 @@
   "meta": {
    "schema_version": 2,
    "source": "rekatime",
-   "source_revision": "039759a41039b576",
+   "source_revision": "6152eea9bfc8b3fe",
    "annotation_revision": "e600bff17d161753",
    "playback_status_revision": "6f3f24fc8f09361b",
-   "generated_at": "2027-01-01T00:15:29.220076+00:00",
+   "generated_at": "2027-01-01T04:23:04.295244+00:00",
    "sessions": 51,
    "performances": 1341,
    "songs": 1042,
